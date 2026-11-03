@@ -1,10 +1,98 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-03T13:48:38.106285+00:00",
+  "generated_at": "2026-11-03T14:08:00.517527+00:00",
   "description": "Metadata dan tautan artikel Pertumbuhan Informasi yang lolos uji relevansi MEVO. Teks lengkap tetap berada di sumber asli.",
   "content_policy": "Feed hanya memuat metadata dan tautan. Teks lengkap tidak disalin tanpa izin publikasi.",
-  "count": 763,
+  "count": 810,
   "articles": [
+    {
+      "id": 1273,
+      "title": "Kemendag Dorong Pengembangan Produk Kopi dan Kakao Bernilai Tambah - RRI.co.id",
+      "url": "https://rri.co.id/ekonomi/bisnis/2862569/kemendag-dorong-pengembangan-produk-kopi-dan-kakao-bernilai-tambah",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-11-01"
+    },
+    {
+      "id": 1272,
+      "title": "Bukan Sekadar Selera, 7 Kebiasaan Peminum Kopi Hitam Ini Bisa Menggambarkan Kepribadiannya",
+      "url": "https://www.jawapos.com/kepribadian/2611010260/bukan-sekadar-selera-7-kebiasaan-peminum-kopi-hitam-ini-bisa-menggambarkan-kepribadiannya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-01"
+    },
+    {
+      "id": 1258,
+      "title": "Panduan mengurangi konsumsi kopi untuk jaga kualitas tidur",
+      "url": "https://www.antaranews.com/berita/5825039/panduan-mengurangi-konsumsi-kopi-untuk-jaga-kualitas-tidur",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-01"
+    },
+    {
+      "id": 1262,
+      "title": "Minum Kopi Hangat Bisa Melancarkan BAB? Ini Penjelasan Pakar",
+      "url": "https://www.kompas.com/food/read/2026/10/31/173000175/minum-kopi-hangat-bisa-melancarkan-bab-ini-penjelasan-pakar",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-31"
+    },
+    {
+      "id": 1261,
+      "title": "Kopi, QRIS, dan Geliat Masjid Sejuta Pemuda di Sukabumi",
+      "url": "https://cahaya.kompas.com/aktual/26J31211023790/kopi-qris-dan-geliat-masjid-sejuta-pemuda-di-sukabumi",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-10-31"
+    },
+    {
+      "id": 1271,
+      "title": "Perjalanan Kopi Wanoja Menembus Pasar Arab Saudi",
+      "url": "https://www.detik.com/jabar/berita/d-8730471/perjalanan-kopi-wanoja-menembus-pasar-arab-saudi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-30"
+    },
+    {
+      "id": 1270,
+      "title": "bank bjb Bantu Petani Kopi Jawa Barat Perluas Pasar hingga Arab Saudi",
+      "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8731053/bank-bjb-bantu-petani-kopi-jawa-barat-perluas-pasar-hingga-arab-saudi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-30"
+    },
+    {
+      "id": 1263,
+      "title": "Menilik Perbedaan Preferensi Kopi Orang Jepang dan Orang Indonesia",
+      "url": "https://www.kompas.com/food/read/2026/10/30/195100475/menilik-perbedaan-preferensi-kopi-orang-jepang-dan-orang-indonesia",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-30"
+    },
+    {
+      "id": 1259,
+      "title": "Pemprov Lampung kembangkan klon kopi hasil pengembangan petani lokal",
+      "url": "https://www.antaranews.com/berita/5822139/pemprov-lampung-kembangkan-klon-kopi-hasil-pengembangan-petani-lokal",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-30"
+    },
+    {
+      "id": 1260,
+      "title": "Mengonsumsi kopi hangat bisa bantu perlancar buang air besar",
+      "url": "https://www.antaranews.com/berita/5820487/mengonsumsi-kopi-hangat-bisa-bantu-perlancar-buang-air-besar",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-29"
+    },
+    {
+      "id": 1229,
+      "title": "Kebun Dinas Roe Rawat Kopi Arabika dan Data 2.174 Benih - Dinas Pertanian dan Ketahanan Pangan Provinsi NTT",
+      "url": "https://distankp.nttprov.go.id/kebun-dinas-roe-pemeliharaan-kopi-arabika/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-29"
+    },
     {
       "id": 1145,
       "title": "Tak Hanya Biji Kopi, UMKM Lampung Kini Ekspor Kopi Sangrai",
@@ -62,6 +150,14 @@
       "published_date": "2026-10-27"
     },
     {
+      "id": 1267,
+      "title": "Bertahan Turun-temurun, Kopi Liberika Pagerharjo Kini Punya Nama Resmi",
+      "url": "https://yogyakarta.kompas.com/read/2026/10/26/165420978/bertahan-turun-temurun-kopi-liberika-pagerharjo-kini-punya-nama-resmi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-26"
+    },
+    {
       "id": 1179,
       "title": "Coffee Decoded: Why Does Milk Foam? The Science Behind Your Cappuccino — Specialty Coffee Association",
       "url": "https://sca.coffee/sca-news/coffee-decoded-22-microfoam-milk",
@@ -76,6 +172,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-10-26"
+    },
+    {
+      "id": 1268,
+      "title": "Berhenti Minum Kopi, Ini Perubahan yang Bisa Terjadi pada Tubuh",
+      "url": "https://www.kompas.com/food/read/2026/10/26/063100375/berhenti-minum-kopi-ini-perubahan-yang-bisa-terjadi-pada-tubuh",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-25"
     },
     {
       "id": 1172,
@@ -108,6 +212,22 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-10-23"
+    },
+    {
+      "id": 1269,
+      "title": "Mang Deden, Meracik Masa Depan Kopi Kamojang dengan Panas Bumi",
+      "url": "https://money.kompas.com/read/2026/10/22/215200026/mang-deden-meracik-masa-depan-kopi-kamojang-dengan-panas-bumi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-22"
+    },
+    {
+      "id": 1213,
+      "title": "Kopi Dieng Banjarnegara Pamerkan Produk Unggulan dan Bidik Perluasan Ekspor di Trade Expo Indonesia 2026 - Stapo.id",
+      "url": "https://www.stapo.id/news/kopi-dieng-banjarnegara-pamerkan-produk-unggulan-d/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-22"
     },
     {
       "id": 1173,
@@ -158,12 +278,28 @@
       "published_date": "2026-10-19"
     },
     {
+      "id": 1265,
+      "title": "Mitos Kopi yang Harus Berhenti Dipercaya, Ada Penjelasan Sainsnya",
+      "url": "https://www.kompas.com/food/read/2026/10/18/130000175/mitos-kopi-yang-harus-berhenti-dipercaya-ada-penjelasan-sainsnya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-18"
+    },
+    {
       "id": 1153,
       "title": "Kemendag Dorong Kopi Robusta Spesial untuk Tingkatkan Nilai Ekspor",
       "url": "https://money.kompas.com/read/2026/10/18/202000726/kemendag-dorong-kopi-robusta-spesial-untuk-tingkatkan-nilai-ekspor",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-10-18"
+    },
+    {
+      "id": 1266,
+      "title": "Jangan Buang Ampas Kopi Anda, Ada 6 Manfaat untuk Rumah",
+      "url": "https://www.kompas.com/homey/read/2026/10/17/193833176/jangan-buang-ampas-kopi-anda-ada-6-manfaat-untuk-rumah",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-17"
     },
     {
       "id": 1146,
@@ -1225,6 +1361,14 @@
       "id": 424,
       "title": "Kemendag: TEI momentum perkuat merek kopi Indonesia di pasar global",
       "url": "https://www.antaranews.com/berita/5765093/kemendag-tei-momentum-perkuat-merek-kopi-indonesia-di-pasar-global",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-09-30"
+    },
+    {
+      "id": 1257,
+      "title": "Ministry pushes national branding for Indonesian coffee at TEI 2026 - ANTARA News Jawa Timur",
+      "url": "https://jatim.antaranews.com/berita/1103137/ministry-pushes-national-branding-for-indonesian-coffee-at-tei-2026",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-09-30"
@@ -3390,6 +3534,14 @@
       "published_date": "2026-08-18"
     },
     {
+      "id": 1214,
+      "title": "Greencof Visits Indokom Situbondo - Indokom Coffee",
+      "url": "https://indokom.co.id/story-greencof-visit/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-08-18"
+    },
+    {
       "id": 1136,
       "title": "Pendampingan BI Tingkatkan Produksi dan Pasar Kopi Bon Tugu Ketapanrame",
       "url": "https://kominfo.jatimprov.go.id/berita/pendampingan-bi-tingkatkan-produksi-dan-pasar-kopi-bon-tugu-ketapanrame",
@@ -3449,6 +3601,14 @@
       "id": 639,
       "title": "Java Arabica Coffee Wholesale: 2026 Buyer's Guide",
       "url": "https://www.indonesia-coffee.com/en/articles/java-arabica-coffee-wholesale-2026-buyers-guide-LT4ph1",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-10"
+    },
+    {
+      "id": 1256,
+      "title": "Perkuat Ekosistem Kopi Berkelanjutan, Pemprov Papua Tengah dan SCOPI Tandatangani Kerja Sama Pemberdayaan Petani",
+      "url": "https://papuatengahprov.go.id/2026/08/10/perkuat-ekosistem-kopi-berkelanjutan-pemprov-papua-tengah-dan-scopi-tandatangani-kerja-sama-pemberdayaan-petani/",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-08-10"
@@ -3702,6 +3862,14 @@
       "published_date": "2026-07-20"
     },
     {
+      "id": 1245,
+      "title": "JCFF 2026 Perkuat Diplomasi Dagang Kopi Indonesia, Buyer Timur Tengah Bidik Arabika Ijen untuk Pasar Global",
+      "url": "https://kominfo.jatimprov.go.id/berita/jcff-2026-perkuat-diplomasi-dagang-kopi-indonesia-buyer-timur-tengah-bidik-arabika-ijen-untuk-pasar-global",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-07-19"
+    },
+    {
       "id": 484,
       "title": "How Coffee Became a Global Daily Ritual - Kerta Koffie",
       "url": "https://kertakoffie.com/how-coffee-became-a-global-daily-ritual/",
@@ -3718,6 +3886,14 @@
       "published_date": "2026-07-18"
     },
     {
+      "id": 1246,
+      "title": "111 UMKM Kopi Nusantara Ramaikan JCFF Surabaya 2026",
+      "url": "https://kominfo.jatimprov.go.id/berita/111-umkm-kopi-nusantara-ramaikan-jcff-surabaya-2026",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-07-18"
+    },
+    {
       "id": 979,
       "title": "Roemah Koffie Luncurkan Cublak Suweng, Kopi Premium Perpaduan Gayo dan Temanggung",
       "url": "https://www.merahputih.com/post/read/roemah-koffie-luncurkan-cublak-suweng-kopi-premium-perpaduan-gayo-dan-temanggung",
@@ -3729,6 +3905,22 @@
       "id": 906,
       "title": "Wisata Kebun Kopi: 4 Destinasi Amazing Terbaik 2026",
       "url": "https://blog.kumbaya.id/2026/07/17/wisata-kebun-kopi/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-07-17"
+    },
+    {
+      "id": 1248,
+      "title": "Kopi Titik Koma Berawal dari UMKM, Kini Miliki 47 Cabang di Indonesia",
+      "url": "https://kominfo.jatimprov.go.id/berita/kopi-titik-koma-berawal-dari-umkm-kini-miliki-47-cabang-di-indonesia",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-07-17"
+    },
+    {
+      "id": 1247,
+      "title": "Ijen Lestari Indonesia Andalkan Hilirisasi Kopi, Bidik Pembiayaan untuk Perluas Pasar Ekspor",
+      "url": "https://kominfo.jatimprov.go.id/berita/ijen-lestari-indonesia-andalkan-hilirisasi-kopi-bidik-pembiayaan-untuk-perluas-pasar-ekspor",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-07-17"
@@ -3769,6 +3961,14 @@
       "id": 420,
       "title": "The Coffee Value Assessment is Now Available on Two New Digital Platforms: TheBeanGeek and Quantify CVA — Specialty Coffee Association",
       "url": "https://sca.coffee/sca-news/the-coffee-value-assessment-and-tools-new-digita-platforms",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-07-13"
+    },
+    {
+      "id": 1249,
+      "title": "Pandawa Warung Kopi: Saat Rindu Menjadi Rasa, dan Sydney Menjadi Indonesia",
+      "url": "https://kominfo.jatimprov.go.id/berita/pandawa-warung-kopi-saat-rindu-menjadi-rasa-dan-sydney-menjadi-indonesia",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-07-13"
@@ -4054,6 +4254,14 @@
       "published_date": "2026-04-27"
     },
     {
+      "id": 1239,
+      "title": "Dukung Kopi Bengkulu Naik Kelas dan Tabligh Akbar, Ini Agenda Kunjungan Dua Menteri ke Bengkulu - PEMERINTAH PROVINSI BENGKULU; Dukung Kopi Bengkulu Naik Kelas dan Tabligh Akbar, Ini Agenda Kunjungan Dua Menteri ke Bengkulu",
+      "url": "https://bengkuluprov.go.id/dukung-kopi-bengkulu-naik-kelas-dan-tabligh-akbar-ini-agenda-kunjungan-dua-menteri-ke-bengkulu/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-04-22"
+    },
+    {
       "id": 1009,
       "title": "Kopi Telur ala Vietnam, Nikmat tapi Jangan Berlebihan",
       "url": "https://www.kompas.com/food/read/2026/04/13/203100675/kopi-telur-ala-vietnam-nikmat-tapi-jangan-berlebihan",
@@ -4235,6 +4443,14 @@
       "url": "https://jatim.viva.co.id/kabar/24333-membanggakan-pria-kota-blitar-sabet-juara-2-robusta-di-we-kopi-kolaborasi-season-6",
       "material_type": "growth",
       "relevance": "MIXED",
+      "published_date": "2026-02-07"
+    },
+    {
+      "id": 1240,
+      "title": "Gubernur Bengkulu Dorong Petani Naik Kelas Lewat Program Kopi Merah Putih - PEMERINTAH PROVINSI BENGKULU; Gubernur Bengkulu Dorong Petani Naik Kelas Lewat Program Kopi Merah Putih",
+      "url": "https://bengkuluprov.go.id/gubernur-bengkulu-dorong-petani-naik-kelas-lewat-program-kopi-merah-putih/",
+      "material_type": "growth",
+      "relevance": "CORE",
       "published_date": "2026-02-07"
     },
     {
@@ -4798,6 +5014,14 @@
       "published_date": "2025-10-27"
     },
     {
+      "id": 1241,
+      "title": "Wagub Mian Tinjau Jalan Simpang Air Lang – Desa Pelalo yang Hampir Mulus, Bujuk Petani Kopi Pakai Mobil Avanza - PEMERINTAH PROVINSI BENGKULU; Wagub Mian Tinjau Jalan Simpang Air Lang – Desa Pelalo yang Hampir Mulus, Bujuk Petani Kopi Pakai Mobil Avanza",
+      "url": "https://bengkuluprov.go.id/wagub-mian-tinjau-jalan-simpang-air-lang-desa-pelalo-yang-hampir-mulus-bujuk-petani-kopi-pakai-mobil-avanza/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2025-10-24"
+    },
+    {
       "id": 317,
       "title": "Berita Sawit - KPBN Gelar Lelang Komoditas Kopi, Catat Transaksi Rp 1,34 Miliar - InfoSAWIT",
       "url": "https://www.infosawit.com/2025/10/21/kpbn-gelar-lelang-komoditas-kopi-catat-transaksi-rp-134-miliar/",
@@ -5062,6 +5286,14 @@
       "published_date": "2025-04-11"
     },
     {
+      "id": 1242,
+      "title": "Gubernur Helmi Dorong Sertifikasi Internasional Kopi Bengkulu, Petani Harus Dapat Harga Pantas - PEMERINTAH PROVINSI BENGKULU; Gubernur Helmi Dorong Sertifikasi Internasional Kopi Bengkulu, Petani Harus Dapat Harga Pantas",
+      "url": "https://bengkuluprov.go.id/gubernur-helmi-dorong-sertifikasi-internasional-kopi-bengkulu-petani-harus-dapat-harga-pantas/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-04-11"
+    },
+    {
       "id": 691,
       "title": "Empat Metode Seduh Kopi Paling Populer di Indonesia dan Keunggulannya - WARTAKOPI.COM",
       "url": "https://wartakopi.com/empat-metode-seduh-kopi-paling-populer-di-indonesia-dan-keunggulannya/",
@@ -5174,6 +5406,14 @@
       "published_date": "2025-02-28"
     },
     {
+      "id": 1203,
+      "title": "What is the 5th Wave of coffee?",
+      "url": "https://www.worldcoffeeportal.com/what-is-the-5th-wave-of-coffee/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-02-27"
+    },
+    {
       "id": 376,
       "title": "Berita Sawit - Ketika Planter Sawit Bertemu Kopi, Memunculkan Gagasan dari Hati - InfoSAWIT",
       "url": "https://www.infosawit.com/2025/02/19/ketika-planter-sawit-bertemu-kopi-memunculkan-gagasan-dari-hati/",
@@ -5193,6 +5433,14 @@
       "id": 332,
       "title": "Intip Inovasi Petani Yaman dalam Meningkatkan Cita Rasa Kopi",
       "url": "https://finance.detik.com/foto-bisnis/d-7772113/intip-inovasi-petani-yaman-dalam-meningkatkan-cita-rasa-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-02-11"
+    },
+    {
+      "id": 1243,
+      "title": "Kopi Bengkulu: Lebih dari Sekadar Komoditas, Warisan Budaya yang Harus Dijaga - PEMERINTAH PROVINSI BENGKULU; Kopi Bengkulu: Lebih dari Sekadar Komoditas, Warisan Budaya yang Harus Dijaga",
+      "url": "https://bengkuluprov.go.id/kopi-bengkulu-lebih-dari-sekadar-komoditas-warisan-budaya-yang-harus-dijaga/",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2025-02-11"
@@ -5340,6 +5588,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2024-10-01"
+    },
+    {
+      "id": 1251,
+      "title": "Gubernur Dukung Perkembangan UMKM Kedai Kopi di Kaltara - Dinas Komunikasi, Informatika, Statistik dan Persandian",
+      "url": "https://diskominfo.kaltaraprov.go.id/gubernur-dukung-perkembangan-umkm-kedai-kopi-di-kaltara/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2024-09-18"
     },
     {
       "id": 950,
@@ -5660,6 +5916,30 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2021-12-23"
+    },
+    {
+      "id": 1264,
+      "title": "JIWA Group Obtains Funding, Changing the Local Coffee Industry Landscapet with Grab & Go Concept - Hybrid.co.id",
+      "url": "https://hybrid.co.id/post/jiwa-group-obtains-funding-changing-the-local-coffee-industry-landscapet-with-grab-go-concept/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2021-11-08"
+    },
+    {
+      "id": 1252,
+      "title": "Robusta Super, Kopi Asal Malinau Yang Punya Cita Rasa Menarik - Dinas Komunikasi, Informatika, Statistik dan Persandian",
+      "url": "https://diskominfo.kaltaraprov.go.id/robusta-super-kopi-asal-malinau-yang-punya-cita-rasa-menarik/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2021-10-16"
+    },
+    {
+      "id": 1253,
+      "title": "Kaltara Menyeduh Jadi Ajang Promosi Kopi Lokal - Dinas Komunikasi, Informatika, Statistik dan Persandian",
+      "url": "https://diskominfo.kaltaraprov.go.id/kaltara-menyeduh-jadi-ajang-promosi-kopi-lokal/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2021-10-12"
     },
     {
       "id": 904,
@@ -6002,6 +6282,90 @@
       "url": "https://rmol.id/bisnis/read/2026/09/26/723027/bisnis-seret-starbucks-tutup-250-gerai",
       "material_type": "growth",
       "relevance": "CORE"
+    },
+    {
+      "id": 1255,
+      "title": "Pemprov Papua Dorong Kopi Jadi Komoditas Unggulan Daerah",
+      "url": "https://papua.go.id/view-detail-berita-9799/pemprov-papua-dorong-kopi-jadi-komoditas-unggulan-daerah.html",
+      "material_type": "growth",
+      "relevance": "CORE"
+    },
+    {
+      "id": 1254,
+      "title": "Pemprov Papua Perkuat Pengembangan Kopi sebagai Komoditas Unggulan",
+      "url": "https://papua.go.id/view-detail-berita-9802/pemprov-papua-perkuat-pengembangan-kopi-sebagai-komoditas-unggulan.html",
+      "material_type": "growth",
+      "relevance": "CORE"
+    },
+    {
+      "id": 1236,
+      "title": "Liberika Meranti Disebut Jadi Kopi Masa Depan di Tengah Ancaman Krisis Iklim Global",
+      "url": "https://mediacenter.riau.go.id/read/liberika-meranti-disebut-jadi-kopi-masa-depan-di-tengah-ancaman-krisis-iklim-global",
+      "material_type": "growth",
+      "relevance": "CORE"
+    },
+    {
+      "id": 1230,
+      "title": "Berita BRMP PAPUA TENGAH - Bibit Kopi dan Kakao Disiapkan, Potensi Perkebunan Nabire Menguat",
+      "url": "https://papuatengah.brmp.pertanian.go.id/berita/bibit-kopi-dan-kakao-disiapkan-potensi-perkebunan-nabire-menguat",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 1215,
+      "title": "Cari Lokasi Pengawasan — Dinas Ketahanan Pangan, Kelautan dan Pertanian Provinsi DKI Jakarta",
+      "url": "https://dkpkp.jakarta.go.id/pengawasan-pangan/cari-pengawasan?q=Farmers%20Market%20Pondok%20Kopi",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 1202,
+      "title": "Blue Batak Green Coffee Beans",
+      "url": "https://www.indonesia-coffee.com/en/products/blue-batak-green-coffee-beans",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 1201,
+      "title": "Arabica Bali Kintamani Grade 1 Green Coffee Beans",
+      "url": "https://www.indonesia-coffee.com/en/products/arabica-bali-kintamani-grade-1-green-coffee-beans",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 1200,
+      "title": "Bali, Java, Gayo & Mandheling - Wine Green Arabica Coffee Beans",
+      "url": "https://www.indonesia-coffee.com/en/products/bali-java-gayo-and-mandheling-wine-green-arabica-coffee-beans",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 1199,
+      "title": "Aged (Age) Green Arabica Coffee Beans",
+      "url": "https://www.indonesia-coffee.com/en/products/aged-age-green-arabica-coffee-beans",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 1198,
+      "title": "Sulawesi Kalosi Green Coffee Beans (Toraja Kalosi)",
+      "url": "https://www.indonesia-coffee.com/en/products/sulawesi-kalosi-green-coffee-beans-toraja-kalosi",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 1197,
+      "title": "Sumatra Lintong Green Coffee Beans (Lintong Grade 1)",
+      "url": "https://www.indonesia-coffee.com/en/products/sumatra-lintong-green-coffee-beans-lintong-grade-1",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 1196,
+      "title": "Bali Natural Green Coffee Beans",
+      "url": "https://www.indonesia-coffee.com/en/products/bali-natural-green-coffee-beans",
+      "material_type": "growth",
+      "relevance": "MIXED"
     },
     {
       "id": 1195,
