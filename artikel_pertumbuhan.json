@@ -1,10 +1,98 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T02:34:59.397662+00:00",
+  "generated_at": "2026-12-04T11:49:03.767766+00:00",
   "description": "Metadata dan tautan artikel Pertumbuhan Informasi yang lolos uji relevansi MEVO. Teks lengkap tetap berada di sumber asli.",
   "content_policy": "Feed hanya memuat metadata dan tautan. Teks lengkap tidak disalin tanpa izin publikasi.",
-  "count": 903,
+  "count": 950,
   "articles": [
+    {
+      "id": 1529,
+      "title": "Hubungan antara stres, kopi, dan gerd di usia muda",
+      "url": "https://www.antaranews.com/berita/5837859/hubungan-antara-stres-kopi-dan-gerd-di-usia-muda",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-07"
+    },
+    {
+      "id": 1528,
+      "title": "Minum kopi saat perut kosong? Ini 5 dampaknya bagi tubuh",
+      "url": "https://www.antaranews.com/berita/5837919/minum-kopi-saat-perut-kosong-ini-5-dampaknya-bagi-tubuh",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-07"
+    },
+    {
+      "id": 1535,
+      "title": "Rekomendasi Harga Kopi Arabika 6 November 2026 - Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/11/06/rekomendasi-harga-kopi-arabika-6-november-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-06"
+    },
+    {
+      "id": 1532,
+      "title": "Mau Kopi Lebih Creamy? Ikuti Cara Meracik Kopi Pakai Krimer ala Barista Ini",
+      "url": "https://www.kompas.com/food/read/2026/11/06/153100775/mau-kopi-lebih-creamy-ikuti-cara-meracik-kopi-pakai-krimer-ala-barista-ini",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-06"
+    },
+    {
+      "id": 1531,
+      "title": "5 manfaat kopi untuk kulit, dari atasi jerawat hingga cegah penuaan",
+      "url": "https://www.antaranews.com/berita/5835683/5-manfaat-kopi-untuk-kulit-dari-atasi-jerawat-hingga-cegah-penuaan",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-06"
+    },
+    {
+      "id": 1530,
+      "title": "Pemprov tingkatkan kapasitas petani kopi Arabica Puncak Jaya",
+      "url": "https://www.antaranews.com/berita/5836503/pemprov-tingkatkan-kapasitas-petani-kopi-arabica-puncak-jaya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-06"
+    },
+    {
+      "id": 1523,
+      "title": "BI Papua Barat Latih Petani Kopi Kwau Kenali Mesin Pascapanen Modern - KLIKPAPUA",
+      "url": "https://klikpapua.com/papua-barat/manokwari/bi-papua-barat-latih-petani-kopi-kwau-kenali-mesin-pascapanen-modern.html",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-06"
+    },
+    {
+      "id": 1520,
+      "title": "Bank Indonesia Latih Petani Kopi Kwau Tingkatkan Mutu Arabika - papuadalamberita.com; Bank Indonesia Latih Petani Kopi Kwau Tingkatkan Mutu Arabika",
+      "url": "https://papuadalamberita.com/bank-indonesia-latih-petani-kopi-kwau-tingkatkan-mutu-arabika/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-06"
+    },
+    {
+      "id": 1536,
+      "title": "Rekomendasi Harga Kopi Arabika 5 November 2026 - Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/11/05/rekomendasi-harga-kopi-arabika-5-november-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-05"
+    },
+    {
+      "id": 1533,
+      "title": "Tidak Semua Orang Cocok Minum Kopi, Ini 5 Kelompok yang Perlu Lebih Waspada",
+      "url": "https://www.jawapos.com/lifestyle/2611050472/tidak-semua-orang-cocok-minum-kopi-ini-5-kelompok-yang-perlu-lebih-waspada",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-11-05"
+    },
+    {
+      "id": 1498,
+      "title": "Pascapanen Kopi Robusta di Detubapa Ende - Dinas Pertanian dan Ketahanan Pangan Provinsi NTT",
+      "url": "https://distankp.nttprov.go.id/pascapanen-kopi-robusta-detubapa-ende/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-05"
+    },
     {
       "id": 1467,
       "title": "Kopi yang dikeringkan oleh napas bumi",
@@ -62,6 +150,14 @@
       "published_date": "2026-11-04"
     },
     {
+      "id": 1514,
+      "title": "Petani Kopi Asal Garut Tembus 10 Besar Cup of Excellence Indonesia",
+      "url": "https://infogarut.id/posts/petani-kopi-asal-garut-tembus-10-besar-cup-of-excellence-indonesia",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-03"
+    },
+    {
       "id": 1434,
       "title": "Wisudawan UC Surabaya Buat Platform Digital untuk Hubungkan Petani Kopi dengan Pasar Global",
       "url": "https://www.jawapos.com/pendidikan/2611030352/wisudawan-uc-surabaya-buat-platform-digital-untuk-hubungkan-petani-kopi-dengan-pasar-global",
@@ -108,6 +204,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-11-01"
+    },
+    {
+      "id": 1518,
+      "title": "Koperasi Jadi Penggerak Kopi Papua Pegunungan Tembus Pasar - RRI.co.id",
+      "url": "https://rri.co.id/wamena/regional/2858654/koperasi-jadi-penggerak-kopi-papua-pegunungan-tembus-pasar",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-31"
     },
     {
       "id": 1262,
@@ -3094,6 +3198,14 @@
       "published_date": "2026-09-07"
     },
     {
+      "id": 1505,
+      "title": "Bukan Sekadar Komoditas, Roemah Koffie Dorong Kopi Indonesia Naik Kelas",
+      "url": "https://voi.id/ekonomi/592944/bukan-sekadar-komoditas-roemah-koffie-dorong-kopi-indonesia-naik-kelas",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-09-07"
+    },
+    {
       "id": 1393,
       "title": "Maria Lestari Dorong Kemenparin Perkuat Teknologi Pasca Panen Kopi untuk Petani",
       "url": "https://theacehpost.com/news/maria-lestari-dorong-kemenparin-perkuat-teknologi-pasca-panen-kopi-untuk-petani/index.html",
@@ -3169,6 +3281,14 @@
       "id": 728,
       "title": "Resep Kopi: Panduan Brewing & Kreasi Minuman",
       "url": "https://arutalacoffee.com/blog/resep-kopi-panduan-brewing-kreasi-minuman",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-09-05"
+    },
+    {
+      "id": 1521,
+      "title": "Menteri Rachmat Pambudy Luncurkan Sekolah Kopi Nusantara di INSTIPER, Bidik Masa Depan Kopi Indonesia",
+      "url": "https://news.majalahhortus.com/menteri-rachmat-pambudy-luncurkan-sekolah-kopi-nusantara-di-instiper-bidik-masa-depan-kopi-indonesia/",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-09-05"
@@ -3622,6 +3742,14 @@
       "published_date": "2026-08-24"
     },
     {
+      "id": 1490,
+      "title": "Kacang Hijau Arabika Sulawesi Grosir: Panduan Pembeli 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/sulawesi-arabica-green-beans-wholesale-buyers-guide-2026-i_7QM_",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-08-24"
+    },
+    {
       "id": 360,
       "title": "Kemendag Lepas Ekspor Kopi Jawa Barat Senilai Rp2,64 Miliar ke Inggris",
       "url": "https://www.agrofarm.co.id/2026/08/kemendag-lepas-ekspor-kopi-jawa-barat-senilai-rp264-miliar-ke-inggris/",
@@ -3854,6 +3982,14 @@
       "published_date": "2026-08-17"
     },
     {
+      "id": 1491,
+      "title": "Bali Arabica Biji Hijau Grosir: Panduan Pembeli 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/bali-arabica-green-beans-wholesale-buyers-guide-2026-1FvcQU",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-08-17"
+    },
+    {
       "id": 1447,
       "title": "Coffee Toffee Taman Apsari: Ikon Kopi Lokal di Surabaya",
       "url": "https://arutalacoffee.com/blog/coffee-toffee-taman-apsari-ikon-kopi-lokal-di-surabaya",
@@ -3982,6 +4118,30 @@
       "published_date": "2026-08-14"
     },
     {
+      "id": 1538,
+      "title": "Panduan Kopi Mengandung Kafein: Jenis Biji dan Asal",
+      "url": "https://arutalacoffee.com/blog/panduan-kopi-mengandung-kafein-jenis-biji-dan-asal",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-14"
+    },
+    {
+      "id": 1537,
+      "title": "Jual Kopi: Panduan Memilih Biji Kopi dan Roastery Terbaik",
+      "url": "https://arutalacoffee.com/blog/jual-kopi-panduan-memilih-biji-kopi-dan-roastery-terbaik",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-14"
+    },
+    {
+      "id": 1481,
+      "title": "Kenapa Grinder Kopi yang Tepat Menentukan Rasa Seduhan Kamu Sendiri",
+      "url": "https://arutalacoffee.com/blog/kenapa-grinder-kopi-yang-tepat-menentukan-rasa-seduhan",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-14"
+    },
+    {
       "id": 413,
       "title": "Coffee Decoded: Is Tasting Coffee Good for Your Brain? — Specialty Coffee Association",
       "url": "https://sca.coffee/sca-news/coffee-decoded-11-coffee-smell-and-the-brain",
@@ -4100,6 +4260,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-08-02"
+    },
+    {
+      "id": 1515,
+      "title": "Indonesia Coffee Expo (ICX) Medan Resmi Dibuka, Perkuat Ekosistem Kopi Nasional dari Hulu hingga Hilir - ANTARA News Sumatera Utara",
+      "url": "https://sumut.antaranews.com/berita/667249/indonesia-coffee-expo-icx-medan-resmi-dibuka-perkuat-ekosistem-kopi-nasional-dari-hulu-hingga-hilir",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-07-31"
     },
     {
       "id": 849,
@@ -4382,6 +4550,14 @@
       "published_date": "2026-07-13"
     },
     {
+      "id": 1503,
+      "title": "Dari Aceh hingga Papua, Sakha Coffee Perluas Pasar Kopi Nusantara Bersama #BeliLokal Tokopedia dan TikTok Shop",
+      "url": "https://voi.id/ekonomi/584556/dari-aceh-hingga-papua-sakha-coffee-perluas-pasar-kopi-nusantara-bersama-belilokal-tokopedia-dan-tiktok-shop",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-07-13"
+    },
+    {
       "id": 1249,
       "title": "Pandawa Warung Kopi: Saat Rindu Menjadi Rasa, dan Sydney Menjadi Indonesia",
       "url": "https://kominfo.jatimprov.go.id/berita/pandawa-warung-kopi-saat-rindu-menjadi-rasa-dan-sydney-menjadi-indonesia",
@@ -4502,6 +4678,14 @@
       "published_date": "2026-06-20"
     },
     {
+      "id": 1506,
+      "title": "Mengintip Strategi ‘Rumah Kedua’ Sekata Kopi: Sukses Gaet Komunitas Lewat Konsep 'Homey’",
+      "url": "https://voi.id/ekonomi/581000/mengintip-strategi-rumah-kedua-sekata-kopi-sukses-gaet-komunitas-lewat-konsep-homey",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-06-20"
+    },
+    {
       "id": 1030,
       "title": "Cara Seduh Kopi V60 di Rumah, Hasilkan Rasa Bersih dan Aroma yang Kompleks - RRI.co.id",
       "url": "https://rri.co.id/yogyakarta/hobi/2498696/cara-seduh-kopi-v60-di-rumah-hasilkan-rasa-bersih-dan-aroma-yang-kompleks",
@@ -4598,6 +4782,14 @@
       "published_date": "2026-06-05"
     },
     {
+      "id": 1513,
+      "title": "UMY Berikan Pendampingan Petani Kopi di Grabag",
+      "url": "https://www.umy.ac.id/umy-berikan-pendampingan-petani-kopi-di-grabag/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-06-03"
+    },
+    {
       "id": 1015,
       "title": "Dorong Wisata Edukasi Cangkringan, Kopi Madu Merapi Konsisten Angkat Kesejahteraan Petani Lokal Lereng Sleman",
       "url": "https://mediacenter.slemankab.go.id/2026/06/02/dorong-wisata-edukasi-cangkringan-kopi-madu-merapi-konsisten-angkat-kesejahteraan-petani-lokal-lereng-sleman/",
@@ -4670,6 +4862,14 @@
       "published_date": "2026-05-11"
     },
     {
+      "id": 1500,
+      "title": "Fore Kopi (FORE) Targetkan Tambah 100 Gerai, Bidik Laba Bersih Tumbuh 70% pada 2026",
+      "url": "https://industri.kontan.co.id/news/fore-kopi-fore-targetkan-tambah-100-gerai-bidik-laba-bersih-tumbuh-70-pada-2026",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-05-11"
+    },
+    {
       "id": 967,
       "title": "Wamen Ekraf Dukung Penguatan Gastronomi melalui Inovasi Kopi Fermentasi Lokal",
       "url": "https://ekraf.go.id/news/wamen-ekraf-dukung-penguatan-gastronomi-melalui-inovasi-kopi-fermentasi-lokal",
@@ -4724,6 +4924,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-04-12"
+    },
+    {
+      "id": 1516,
+      "title": "Produsen Kopi Indonesia Targetkan Ekspor 100 Kontainer ke Italia Tahun Ini - RRI.co.id",
+      "url": "https://rri.co.id/bisnis/2320848/produsen-kopi-indonesia-targetkan-ekspor-100-kontainer-ke-italia-tahun-ini",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-04-09"
     },
     {
       "id": 681,
@@ -4921,6 +5129,14 @@
       "id": 712,
       "title": "Indonesian Coffee Export to Egypt: GOEIC & NAFEZA 2026 Guide",
       "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-export-to-egypt-goeic-and-nafeza-2026-guide-O_3MWR",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-02-02"
+    },
+    {
+      "id": 1517,
+      "title": "Video: Efek Banjir, Distribusi & Ekspor Kopi Aceh-Mandailing Terganggu",
+      "url": "https://www.cnbcindonesia.com/news/20260202104748-8-707262/video-efek-banjir-distribusi-ekspor-kopi-aceh-mandailing-terganggu",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-02-02"
@@ -5542,6 +5758,22 @@
       "published_date": "2025-11-05"
     },
     {
+      "id": 1482,
+      "title": "Indonesian Coffee Export to China: GACC CIFER 2025 Guide",
+      "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-export-to-china-gacc-cifer-2025-guide-HMb02_",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2025-11-05"
+    },
+    {
+      "id": 1483,
+      "title": "Indonesian Coffee ICO Certificate of Origin: 2025 Guide",
+      "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-ico-certificate-of-origin-2025-guide-2yq52A",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2025-11-04"
+    },
+    {
       "id": 936,
       "title": "Harga Kopi Arabika Gayo di Bener Meriah Tembus Rp30 Ribu Per Bambu - SATUPENA.CO.ID",
       "url": "https://satupena.co.id/2025/11/03/harga-kopi-arabika-gayo-di-bener-meriah-tembus-rp30-ribu-per-bambu/",
@@ -5558,12 +5790,44 @@
       "published_date": "2025-11-03"
     },
     {
+      "id": 1484,
+      "title": "Indonesian Coffee Air vs Sea Shipping: 2025 Cost Guide",
+      "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-air-vs-sea-shipping-2025-cost-guide-tCL0tf",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2025-11-03"
+    },
+    {
+      "id": 1485,
+      "title": "Indonesian Coffee Suppliers: 12 Essential Red Flags (2025)",
+      "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-suppliers-12-essential-red-flags-2025-ozqy5U",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2025-11-02"
+    },
+    {
+      "id": 1487,
+      "title": "Indonesian Coffee Export to India: FSSAI 2025 Guide",
+      "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-export-to-india-fssai-2025-guide-fSfdiQ",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2025-10-31"
+    },
+    {
       "id": 1010,
       "title": "Kerak Telor Betawi Meriahkan Festival Kopi Merdeka 2025 - RRI.co.id",
       "url": "https://rri.co.id/tanjungpinang/regional/1941616/kerak-telor-betawi-meriahkan-festival-kopi-merdeka-2025",
       "material_type": "growth",
       "relevance": "MIXED",
       "published_date": "2025-10-31"
+    },
+    {
+      "id": 1488,
+      "title": "Indonesian Coffee Export to South Korea: APQA 2025 Guide",
+      "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-export-to-south-korea-apqa-2025-guide-b9ZlSY",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2025-10-30"
     },
     {
       "id": 935,
@@ -5574,12 +5838,28 @@
       "published_date": "2025-10-29"
     },
     {
+      "id": 1489,
+      "title": "Indonesian Coffee Export to Canada: CFIA SFCR 2025 Guide",
+      "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-export-to-canada-cfia-sfcr-2025-guide-KkCVTP",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2025-10-29"
+    },
+    {
       "id": 1094,
       "title": "Pemanfaatan Kulit Kopi sebagai Pakan Ternak di Bali: Peluang dan Tantangan",
       "url": "https://distanpangan.baliprov.go.id/pemanfaatan-kulit-kopi-sebagai-pakan-ternak-di-bali-peluang-dan-tantangan",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2025-10-27"
+    },
+    {
+      "id": 1507,
+      "title": "Mau Seperti Apa Masa Depan Industri Kopi Indonesia di Tengah Perubahan Iklim Global?",
+      "url": "https://voi.id/ekonomi/526974/mau-seperti-apa-masa-depan-industri-kopi-indonesia-di-tengah-perubahan-iklim-global",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-10-24"
     },
     {
       "id": 1241,
@@ -5617,6 +5897,14 @@
       "id": 372,
       "title": "Berita Sawit - KPBN Gelar Tender Perdana Kopi, Tembus Transaksi Rp340 Juta - InfoSAWIT",
       "url": "https://www.infosawit.com/2025/10/14/kpbn-gelar-tender-perdana-kopi-tembus-transaksi-rp340-juta/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-10-14"
+    },
+    {
+      "id": 1519,
+      "title": "Apa Itu Kopi? Sejarah, fakta dan Jenisnya yang Wajib Dikenal",
+      "url": "https://www.kopikini.com/apa-itu-kopi-sejarah-fakta-dan-jenisnya-yang-wajib-dikenal/",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2025-10-14"
@@ -5668,6 +5956,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2025-08-31"
+    },
+    {
+      "id": 1508,
+      "title": "Manfaat Kopi Hitam Tanpa Gula bagi Kesehatan, Sudah Tahu?",
+      "url": "https://voi.id/info-sehat/509561/manfaat-kopi-hitam-tanpa-gula-bagi-kesehatan-sudah-tahu",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-08-29"
     },
     {
       "id": 466,
@@ -5732,6 +6028,22 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2025-07-23"
+    },
+    {
+      "id": 1502,
+      "title": "Kopi Indonesia Berhasil Menembus Negara Swiss, Raup Potensi Transaksi Hingga Rp123 Miliar",
+      "url": "https://ukmindonesia.id/baca-deskripsi-posts/kopi-indonesia-berhasil-menembus-negara-swiss-raup-potensi-transaksi-hingga-rp123-miliar",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-07-19"
+    },
+    {
+      "id": 1501,
+      "title": "Dari Djarum ke Kopi Tubruk Gadjah: Langkah Diversifikasi Robert Budi Hartono",
+      "url": "https://infobrand.id/dari-djarum-ke-kopi-tubruk-gadjah-langkah-diversifikasi-robert-budi-hartono.phtml",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-07-11"
     },
     {
       "id": 957,
@@ -6102,12 +6414,28 @@
       "published_date": "2024-12-19"
     },
     {
+      "id": 1522,
+      "title": "Inovasi Peneliti IPB University Hadirkan Kopi Luwak Nikmat dengan Bantuan Bakteri - IPB University - Indonesia's #1 Agriculture University",
+      "url": "https://www.ipb.ac.id/news/index/2024/12/inovasi-peneliti-ipb-university-hadirkan-kopi-luwak-nikmat-dengan-bantuan-bakteri/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2024-12-17"
+    },
+    {
       "id": 370,
       "title": "Harga Kopi Terbang Tinggi Dalam 50 Tahun Terakhir - AgroIndonesia",
       "url": "https://agroindonesia.co.id/harga-kopi-terbang-tinggi-dalam-50-tahun-terakhir/",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2024-12-05"
+    },
+    {
+      "id": 1524,
+      "title": "Fore Coffee Dukung Industri Kopi Indonesia lewat Inovasi dan Ekspansi",
+      "url": "https://money.kompas.com/read/2024/12/04/154900826/fore-coffee-dukung-industri-kopi-indonesia-lewat-inovasi-dan-ekspansi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2024-12-04"
     },
     {
       "id": 438,
@@ -6174,12 +6502,28 @@
       "published_date": "2024-08-10"
     },
     {
+      "id": 1525,
+      "title": "Maksimalkan Peluang, Inilah Strategi Bisnis Fore Coffee Bisa Terus Berkembang",
+      "url": "https://ukmindonesia.id/baca-deskripsi-posts/maksimalkan-peluang-inilah-strategi-bisnis-fore-coffee-bisa-terus-berkembang",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2024-07-27"
+    },
+    {
       "id": 1448,
       "title": "Cegah Krisis, Peneliti Kembangkan Kopi yang Tahan Perubahan Iklim",
       "url": "https://food.detik.com/info-kuliner/d-7457255/cegah-krisis-peneliti-kembangkan-kopi-yang-tahan-perubahan-iklim",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2024-07-26"
+    },
+    {
+      "id": 1527,
+      "title": "Mau Jadi Eksportir Kopi? Begini Cara Ekspor Produk Kopi ke Luar Negeri",
+      "url": "https://ukmindonesia.id/baca-deskripsi-posts/mau-jadi-eksportir-kopi-begini-cara-ekspor-produk-kopi-ke-luar-negeri",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2024-07-08"
     },
     {
       "id": 334,
@@ -6230,6 +6574,14 @@
       "published_date": "2024-03-03"
     },
     {
+      "id": 1499,
+      "title": "IPB University Lecturers Conduct Research and Visit Liberika Coffee Commodities in Podo Rukun Village - IPB University - Indonesia's #1 Agriculture University",
+      "url": "https://www.ipb.ac.id/news/index/2024/02/ipb-university-lecturers-conduct-research-and-visit-liberika-coffee-commodities-in-podo-rukun-village-2/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2024-02-27"
+    },
+    {
       "id": 1045,
       "title": "Petani Ngada Kembangkan Budidaya dan Wisata Kopi Arabika Organik",
       "url": "https://www.kompas.id/artikel/petani-ngada-kembangkan-budidaya-dan-wisata-kopi-arabika-organik",
@@ -6244,6 +6596,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2023-12-18"
+    },
+    {
+      "id": 1512,
+      "title": "Nestapa Perempuan Petani Kopi Banjarnegara Akibat Perubahan Cuaca - Greenpeace Indonesia - Greenpeace Indonesia; Nestapa Perempuan Petani Kopi Banjarnegara Akibat Perubahan Cuaca - Greenpeace Indonesia",
+      "url": "https://www.greenpeace.org/indonesia/cerita/57554/nestapa-perempuan-petani-kopi-banjarnegara-akibat-perubahan-cuaca/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2023-11-23"
     },
     {
       "id": 972,
@@ -6614,6 +6974,14 @@
       "published_date": "2020-02-27"
     },
     {
+      "id": 1504,
+      "title": "Kedai Kopi di Indonesia Hampir Mencapai 3.000 Gerai",
+      "url": "https://voi.id/berita/925/kedai-kopi-di-indonesia-hampir-mencapai-3-000-gerai",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2019-12-18"
+    },
+    {
       "id": 470,
       "title": "Produksi Kopi Indonesia Bertambah, Harga Bisa Makin Turun - Kerta Koffie",
       "url": "https://kertakoffie.com/produksi-kopi-indonesia-bertambah-harga-bisa-makin-turun/",
@@ -6880,6 +7248,13 @@
       "id": 267,
       "title": "Bisnis Seret, Starbucks Tutup 250 Gerai",
       "url": "https://rmol.id/bisnis/read/2026/09/26/723027/bisnis-seret-starbucks-tutup-250-gerai",
+      "material_type": "growth",
+      "relevance": "CORE"
+    },
+    {
+      "id": 1526,
+      "title": "FGD Persiapan Ekspor Kopi Bengkulu, Karantina Bengkulu Dorong Pengiriman Langsung dari Bengkulu | Badan Karantina Indonesia",
+      "url": "https://karantinaindonesia.go.id/maluku/berita/fgd-persiapan-ekspor-kopi-bengkulu-karantina-bengkulu-dorong-pengiriman-langsung-dari-bengkulu",
       "material_type": "growth",
       "relevance": "CORE"
     },
