@@ -241,30 +241,6 @@
       "id": "event-f46079ba2e654bbc"
     },
     {
-      "name": "Kontes Kopi Spesialti Indonesia (KKSI) ke-18",
-      "start_date": "2026-10-14",
-      "end_date": "2026-10-15",
-      "location": "Trade Expo Indonesia 2026, ICE BSD City, Kabupaten Tangerang, Banten",
-      "country": "Indonesia",
-      "organizer": null,
-      "category": "Coffee-related event",
-      "date_status": "SOURCE_EXTRACTED",
-      "sources": [
-        {
-          "url": "https://rri.co.id/ekonomi/bisnis/2792842/ekspor-kopi-indonesia-cetak-rekor-rp4487-triliun-pada-2025",
-          "kind": "news"
-        },
-        {
-          "url": "https://rri.co.id/ekonomi/bisnis/2791589/tei-2026-satukan-kopi-teh-kakao-mudahkan-pembeli-temukan-produk",
-          "kind": "news"
-        }
-      ],
-      "date_basis": "14-15 Oktober 2026",
-      "note": "Bagian dari Zona KoTeKa pada TEI 2026 (14-18 Oktober, ICE BSD City).",
-      "last_verified_at": "2026-12-04T00:00:00+00:00",
-      "id": "event-ef61497046d7442c"
-    },
-    {
       "name": "ToT Master Trainer — Program Kopi TUMBUH Lestari (SCOPI, Sigi)",
       "start_date": "2026-01-19",
       "end_date": "2026-01-30",
