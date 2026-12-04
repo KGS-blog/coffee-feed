@@ -21,7 +21,8 @@
         }
       ],
       "date_basis": "15 – 17 Mei 2025",
-      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas."
+      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "event-281cfa4a385591d2",
@@ -41,7 +42,8 @@
         }
       ],
       "date_basis": "20-22 September 2025",
-      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas."
+      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "event-128c63eb144ae319",
@@ -61,7 +63,8 @@
         }
       ],
       "date_basis": "2 November 2025",
-      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas."
+      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "event-0ff2a35f6b09a6fc",
@@ -81,7 +84,8 @@
         }
       ],
       "date_basis": "24 Agustus 2026",
-      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas."
+      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "event-5047c6310facd164",
@@ -101,7 +105,8 @@
         }
       ],
       "date_basis": "3-4 September 2026",
-      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas."
+      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "icx-jakarta-2026",
@@ -120,7 +125,8 @@
           "kind": "news"
         }
       ],
-      "note": "Event sudah selesai menurut laporan Stapo, terbit 10 September 2026."
+      "note": "Event sudah selesai menurut laporan Stapo, terbit 10 September 2026.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "event-285bc98604135c9d",
@@ -140,7 +146,8 @@
         }
       ],
       "date_basis": "6 September 2026",
-      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas."
+      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "event-620bde0ce753de58",
@@ -160,7 +167,8 @@
         }
       ],
       "date_basis": "2 hingga 4 Oktober 2026",
-      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas."
+      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "cbe-9-2026",
@@ -179,7 +187,8 @@
           "kind": "official"
         }
       ],
-      "note": "Rundown terperinci belum tersedia; jadwal mengikuti halaman resmi saat diperiksa."
+      "note": "Rundown terperinci belum tersedia; jadwal mengikuti halaman resmi saat diperiksa.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "event-becfb283443bd495",
@@ -199,7 +208,8 @@
         }
       ],
       "date_basis": "9 Oktober 2026",
-      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas."
+      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "event-fca843e543949e57",
@@ -224,7 +234,8 @@
         }
       ],
       "date_basis": "14–18 Oktober 2026",
-      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas."
+      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     }
   ],
   "candidate_count": 168,
@@ -236,7 +247,8 @@
       "source_title": "Indonesia-Coffee.com | PT FoodHub Collective Indonesia Pemasok Kopi Premium Indonesia Cita Rasa Otentik Menghubungkan dunia dengan kekayaan cita…",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "459235cdfdc3eae59be7",
@@ -251,7 +263,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "608aa2b82419ff5b5649",
@@ -260,7 +273,8 @@
       "source_title": "Industri Kopi Indonesia Berpeluang Memperkuat Posisi di Pasar Global Melalui Kualitas dan Keberlanjutan",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "82119e05d5b6b0aeb2a2",
@@ -269,7 +283,8 @@
       "source_title": "Di Balik Kopi Arabika Organik Ngada yang Berkibar",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "533768d4005d6f0eecd7",
@@ -278,7 +293,8 @@
       "source_title": "Buah Manis dari Proses Eksperimental",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "adebf6d228a794d463e1",
@@ -287,7 +303,8 @@
       "source_title": "Dari Lereng Ciremai Identitas Kopi Dijaga, Bersiap Tebar Pesona ke Dunia",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "5166b633a8ec86a0747a",
@@ -296,7 +313,8 @@
       "source_title": "Pemprov Jambi Dorong Kopi Kerinci Masuk Pasar Eropa-Asia, Perkuat Bantuan Petani",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "a91801177bd57070bca4",
@@ -305,7 +323,8 @@
       "source_title": "Kopdes Mulai Ekspor, Kopi dan Arang Tembus Mesir-Tiongkok",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "160da0ef4f6234d1893f",
@@ -320,7 +339,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "d1bf6d4ca17fa6d68e3a",
@@ -329,7 +349,8 @@
       "source_title": "Menteri Bappenas Launching Sekolah Kopi Nusantara",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "03d0ea9ef2abf416ae1d",
@@ -338,7 +359,8 @@
       "source_title": "Berita Sawit - Diva Tanzil Dipercaya Pacu Transformasi Petani Kopi Lewat Stronger Coffee Initiative di Sumatera - InfoSAWIT",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "23bf1377dd0378c6de37",
@@ -347,7 +369,8 @@
       "source_title": "Bank Indonesia Dorong Kopi Lokal Gorontalo Tembus Pasar Ekspor - RRI.co.id",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "a3af162784439624c591",
@@ -362,7 +385,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "ebab6771b587ac436f75",
@@ -371,7 +395,8 @@
       "source_title": "Bank Indonesia Dorong Kopi Lokal Gorontalo Tembus Pasar Ekspor - RRI.co.id",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "b386295b9ce8e566e898",
@@ -380,7 +405,8 @@
       "source_title": "Kementan Perkuat Budidaya Kopi Adaptif Iklim Hadapi Potensi Musim Kering",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "4e75998a2d931bf2fdee",
@@ -389,7 +415,8 @@
       "source_title": "Bupati Kepahiang 'Sekolahkan' Petani Kopi demi Produk Berkualitas",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "c4c6094d05df566a36aa",
@@ -398,7 +425,8 @@
       "source_title": "Kopi Bengkulu Tembus Italia, Pemprov Bidik Pasar Eropa Lebih Luas",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "4516feb100b761866df6",
@@ -407,7 +435,8 @@
       "source_title": "Kopi Java Buana Ciremai: Dari 'Kopi Melinjo' ke Pasar Dunia",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "f8f9cdd1f91dd4152e70",
@@ -416,7 +445,8 @@
       "source_title": "Kopi Java Buana Ciremai: Dari 'Kopi Melinjo' ke Pasar Dunia",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "8c94740a66e97b36b7f4",
@@ -425,7 +455,8 @@
       "source_title": "Kopi Java Buana Ciremai: Dari 'Kopi Melinjo' ke Pasar Dunia",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "940b3d03a4170c8e42a2",
@@ -434,7 +465,8 @@
       "source_title": "Kopi Java Buana Ciremai: Dari 'Kopi Melinjo' ke Pasar Dunia",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "533934e3bf7a9fbe11dd",
@@ -443,7 +475,8 @@
       "source_title": "BTN Perkuat Ekosistem Kopi Agar Naik Kelas Lewat Coffee Expo (ICX) 2026",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "27ecb1f1e293dd67614b",
@@ -452,7 +485,8 @@
       "source_title": "BTN Perkuat Ekosistem Kopi Agar Naik Kelas Lewat Coffee Expo (ICX) 2026",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "085733d70558d0c3b6a0",
@@ -461,7 +495,8 @@
       "source_title": "BTN Perkuat Ekosistem Kopi Agar Naik Kelas Lewat Coffee Expo (ICX) 2026",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "5c5303bca4a1e4fccbd0",
@@ -470,7 +505,8 @@
       "source_title": "Kemendag Lepas Ekspor Kopi Jawa Barat Senilai Rp2,64 Miliar ke Inggris",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "e8358251bb9250bff3ed",
@@ -479,7 +515,8 @@
       "source_title": "Kemendag Lepas Ekspor Kopi Jawa Barat Senilai Rp2,64 Miliar ke Inggris",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "1c7208ba5ff55409feb8",
@@ -488,7 +525,8 @@
       "source_title": "Berita Sawit - KPBN Gelar Tender Perdana Kopi, Tembus Transaksi Rp340 Juta - InfoSAWIT",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "c68e032ce1052e0de76e",
@@ -497,7 +535,8 @@
       "source_title": "Di Kayu Aro, Petani Kerinci Merayakan Kopi yang Mulai Mendunia",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "f726b54a60e60c753d82",
@@ -506,7 +545,8 @@
       "source_title": "Coffee Decoded: Why is Coffee Crema So Important? — Specialty Coffee Association ",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "e58f15270a104a0e9863",
@@ -515,7 +555,8 @@
       "source_title": "Coffee Decoded: Smellwords — Specialty Coffee Association ",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "e821f050481a8bddabd1",
@@ -524,7 +565,8 @@
       "source_title": "Tiga pendiri Jago Coffee terpilih menjadi Endeavor Entrepreneur",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "654fe2f7dcc9ccc974fc",
@@ -533,7 +575,8 @@
       "source_title": "Fore Coffee jadi Favorit 54% Anak Muda Indonesia - GoodStats",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "8bbba4c755816f98893d",
@@ -542,7 +585,8 @@
       "source_title": "KOPEN - Kopi Robusta Temanggung, Kopi Enak dari Pulau Jawa",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "e0c96d400b699be6df7d",
@@ -551,7 +595,8 @@
       "source_title": "Kopi Bandung: Eksplorasi Origin & Tren Seduh",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "b2f223e4b1965f530119",
@@ -560,7 +605,8 @@
       "source_title": "Coffee WiFi & Coffee Subscription untuk Produktivitas",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "4ee6a3ff007779979530",
@@ -569,7 +615,8 @@
       "source_title": "5 Daerah Kopi Arabika Gayo Yang Jarang Diketahui - Kerta Koffie",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "7253be6975c185e097cc",
@@ -578,7 +625,8 @@
       "source_title": "Harga kopi terkoreksi setelah Conab optimistis terhadap produksi Brasil - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "57ee331c979b3353caf3",
@@ -587,7 +635,8 @@
       "source_title": "Strategi Hilirisasi Kopi di Indonesia dalam G25: Meningkatkan Potensi Kopi Nusantara - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "8e6eb747bf1724d1fa6f",
@@ -596,7 +645,8 @@
       "source_title": "Perubahan Harga Kopi Hingga Penghujung Tahun 2026 dan Prospek Selanjutnya - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "4502ec0aeee0e7d1a7b9",
@@ -605,7 +655,8 @@
       "source_title": "Perubahan Harga Kopi Hingga Penghujung Tahun 2026 dan Prospek Selanjutnya - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "05b9b126738cc7da497f",
@@ -614,7 +665,8 @@
       "source_title": "Dinamika Harga Kopi Sepanjang Menuju Akhir Tahun 2026 - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "1173fe022ddaa422ace7",
@@ -623,7 +675,8 @@
       "source_title": "Harga Kopi Tertekan oleh Prospek Peningkatan Produksi Brasil - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "defa1fe4e9c31b75ba89",
@@ -632,7 +685,8 @@
       "source_title": "Kopi Ekselsa Wonosalam Hingga Pasar Internasional - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "fb3962d4c1af67447757",
@@ -641,7 +695,8 @@
       "source_title": "Kopi Ekselsa Wonosalam Hingga Pasar Internasional - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "2956b813d697daaefb97",
@@ -650,7 +705,8 @@
       "source_title": "Garut Yellow Bourbon Jadi Primadona Warung Biji di Detos Coffee & Snack Festival 2026 - Stapo.id",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "2827627748a4dceca4e6",
@@ -659,7 +715,8 @@
       "source_title": "Garut Yellow Bourbon Jadi Primadona Warung Biji di Detos Coffee & Snack Festival 2026 - Stapo.id",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "898a0efb97d53f233451",
@@ -674,7 +731,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "d88f32aa373c079e5e66",
@@ -683,7 +741,8 @@
       "source_title": "Kritik Ekosistem Kopi Depok: Jangan Main Sendiri, Saatnya Kolaborasi Garap Pasar - Stapo.id",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "119579e028cea422c2cd",
@@ -703,7 +762,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "7d080832058fd64d73e2",
@@ -712,7 +772,8 @@
       "source_title": "Nama-Nama Gelas Kopi dan Bentuk Cangkir Barista",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "0ef798bb5b7de9e38f84",
@@ -721,7 +782,8 @@
       "source_title": "Kopi Wonosalam: Perpaduan Alam dan Budaya dalam Setiap Cangkir - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "61ea2f22cfa1151965b0",
@@ -730,7 +792,8 @@
       "source_title": "Kopi Wonosalam: Perpaduan Alam dan Budaya dalam Setiap Cangkir - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "821fe788676ba4423701",
@@ -739,7 +802,8 @@
       "source_title": "Mengapa Kopi Wonosalam Menjadi Favorit Banyak Orang - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "237791d61779889c77c0",
@@ -748,7 +812,8 @@
       "source_title": "Mengapa Kopi Wonosalam Menjadi Favorit Banyak Orang - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "351d581df39e5ea6ac2e",
@@ -757,7 +822,8 @@
       "source_title": "Mengapa Kopi Wonosalam Menjadi Favorit Banyak Orang - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "88e4c2415164159cf9a4",
@@ -766,7 +832,8 @@
       "source_title": "Kopi Wonosalam sebagai Komoditas yang Menguntungkan - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "19f1d447f7bd9119e268",
@@ -775,7 +842,8 @@
       "source_title": "Menjadi Barista Profesional dengan Kopi Wonosalam - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "b5e2da75c4e06994baac",
@@ -784,7 +852,8 @@
       "source_title": "Menjadi Barista Profesional dengan Kopi Wonosalam - KopiTime",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "6416908932ee674f27a5",
@@ -799,7 +868,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "30dca90f5d0fc6e0b278",
@@ -808,7 +878,8 @@
       "source_title": "Tahun Ini Jogja Coffee Week Perkuat Ekosistem Kopi Lewat Bisnis dan Lelang - WARTAKOPI.COM",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "947207e9d14b55809aba",
@@ -817,7 +888,8 @@
       "source_title": "Tahun Ini Jogja Coffee Week Perkuat Ekosistem Kopi Lewat Bisnis dan Lelang - WARTAKOPI.COM",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "bf84611050a5591f16bc",
@@ -826,7 +898,8 @@
       "source_title": "Tahun Ini Jogja Coffee Week Perkuat Ekosistem Kopi Lewat Bisnis dan Lelang - WARTAKOPI.COM",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "d0c3f895c966e7eafd76",
@@ -835,7 +908,8 @@
       "source_title": "Tahun Ini Jogja Coffee Week Perkuat Ekosistem Kopi Lewat Bisnis dan Lelang - WARTAKOPI.COM",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "b615063243da45c85daf",
@@ -844,7 +918,8 @@
       "source_title": "JCW 2026 Perlihatkan Wajah Baru Industri Kopi Nusantara - WARTAKOPI.COM",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "b53473e7adeb0930466f",
@@ -853,7 +928,8 @@
       "source_title": "JCW 2026 Perlihatkan Wajah Baru Industri Kopi Nusantara - WARTAKOPI.COM",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "76cbc7afe15844effa77",
@@ -862,7 +938,8 @@
       "source_title": "Bappenas Siapkan Sekolah Kopi Nusantara, Dorong Kebangkitan Kopi Indonesia - WARTAKOPI.COM",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "9abd821773ce323f7c9d",
@@ -871,7 +948,8 @@
       "source_title": "Brasil Adopsi Coffee Value Assessment: Langkah Baru dalam Standar Penilaian Kopi Spesialti Nasional - WARTAKOPI.COM",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "23dd2440fd878cb10de8",
@@ -880,7 +958,8 @@
       "source_title": "Brasil Adopsi Coffee Value Assessment: Langkah Baru dalam Standar Penilaian Kopi Spesialti Nasional - WARTAKOPI.COM",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "77aa9908db4792723280",
@@ -889,7 +968,8 @@
       "source_title": "Kopi Kenangan Luncurkan Laporan ESG dan Program Barista Inklusif - WARTAKOPI.COM",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "6490fd5f05b094a4066f",
@@ -909,7 +989,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "faae251aea4494afcf1c",
@@ -918,7 +999,8 @@
       "source_title": "SCOPI - Sustainable Coffee Platform of Indonesia",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "43e09db6623d34312532",
@@ -927,7 +1009,8 @@
       "source_title": "SCOPI - Sustainable Coffee Platform of Indonesia",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "d3cf92beea491d82fb01",
@@ -936,7 +1019,8 @@
       "source_title": "SCOPI - Sustainable Coffee Platform of Indonesia",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "8fa6fa45e6dfbff694b2",
@@ -945,7 +1029,8 @@
       "source_title": "Datang ke Jogja Coffee Week, Yuk Rehat di Innfuse Imuno - WARTAKOPI.COM",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "540c4c8c7c6105d5e211",
@@ -954,7 +1039,8 @@
       "source_title": "Digra Coffee: Ruang Kreatif yang Melampaui Budaya Nongkrong di Kota Besar - WARTAKOPI.COM",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "22a29447acb617914c28",
@@ -969,7 +1055,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "43dd264b24772846549f",
@@ -984,7 +1071,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "4f5b0e5c39f9e52c4594",
@@ -993,7 +1081,8 @@
       "source_title": "Meningkatkan Kualitas Kopi Robusta Vietnam: Dari penjualan massal hingga penjualan dengan harga lebih tinggi.",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "f326fb27509984b33929",
@@ -1013,7 +1102,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "029bf4de16f4841f0c7a",
@@ -1033,7 +1123,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "e3d3e8dc1f09baa2b955",
@@ -1042,7 +1133,8 @@
       "source_title": "Cerita kopi di  semarak \"Dieng Culture Festival\" 2026 - ANTARA News Jateng",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "d136a3e945e5a928d84f",
@@ -1051,7 +1143,8 @@
       "source_title": "Cerita kopi di  semarak \"Dieng Culture Festival\" 2026 - ANTARA News Jateng",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "57ee0ce2e10658699257",
@@ -1060,7 +1153,8 @@
       "source_title": "Cerita kopi di  semarak \"Dieng Culture Festival\" 2026 - ANTARA News Jateng",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "b66897f06c09cde7b840",
@@ -1069,7 +1163,8 @@
       "source_title": "Cerita kopi di  semarak \"Dieng Culture Festival\" 2026 - ANTARA News Jateng",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "6b2529279cd8587880a9",
@@ -1078,7 +1173,8 @@
       "source_title": "Cerita kopi di  semarak \"Dieng Culture Festival\" 2026 - ANTARA News Jateng",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "a1d0bc902668e0bc4f9c",
@@ -1087,7 +1183,8 @@
       "source_title": "Cerita kopi di  semarak \"Dieng Culture Festival\" 2026 - ANTARA News Jateng",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "abb5ce517ddb2de5fd0f",
@@ -1096,7 +1193,8 @@
       "source_title": "Cerita kopi di  semarak \"Dieng Culture Festival\" 2026 - ANTARA News Jateng",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "8e448e1f0de42d1dfecd",
@@ -1105,7 +1203,8 @@
       "source_title": "Cerita kopi di  semarak \"Dieng Culture Festival\" 2026 - ANTARA News Jateng",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "3e099796f4c96209c751",
@@ -1114,7 +1213,8 @@
       "source_title": "Cerita kopi di  semarak \"Dieng Culture Festival\" 2026 - ANTARA News Jateng",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "a3d9081d7ffc0f4751f7",
@@ -1123,7 +1223,8 @@
       "source_title": "Dari Pelatihan Hingga Jurnal Ilmiah, Lucia Runggeari Angkat Cerita Kopi Papua Lewat Bahasa Inggris | Jubi Papua",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "1c1880c149e6a02e9175",
@@ -1138,7 +1239,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "694465f5d7d3eeae45d0",
@@ -1147,7 +1249,8 @@
       "source_title": "Barista Indonesia Bawa Cita Rasa Kopi Nusantara ke Kancah Asia Pasifik",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "3a9ce36d30d6f45690c4",
@@ -1156,7 +1259,8 @@
       "source_title": "Barista Indonesia Bawa Cita Rasa Kopi Nusantara ke Kancah Asia Pasifik",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "d288521877f6a3ca5053",
@@ -1165,7 +1269,8 @@
       "source_title": "Barista Indonesia Bawa Cita Rasa Kopi Nusantara ke Kancah Asia Pasifik",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "1fa237ce13759f2180c3",
@@ -1174,7 +1279,8 @@
       "source_title": "Barista Indonesia Bawa Cita Rasa Kopi Nusantara ke Kancah Asia Pasifik",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "2ef5cb119ca025c62003",
@@ -1183,7 +1289,8 @@
       "source_title": "Barista Indonesia Bawa Cita Rasa Kopi Nusantara ke Kancah Asia Pasifik",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "358482cdbe02a71e409e",
@@ -1192,7 +1299,8 @@
       "source_title": "Barista Indonesia Bawa Cita Rasa Kopi Nusantara ke Kancah Asia Pasifik",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "2d7f155d5faec3d9913b",
@@ -1201,7 +1309,8 @@
       "source_title": "Barista Indonesia Bawa Cita Rasa Kopi Nusantara ke Kancah Asia Pasifik",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "274103b5a982da935e5d",
@@ -1210,7 +1319,8 @@
       "source_title": "Barista Indonesia Bawa Cita Rasa Kopi Nusantara ke Kancah Asia Pasifik",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "c02277cba4c336b40a75",
@@ -1219,7 +1329,8 @@
       "source_title": "Barista Indonesia Bawa Cita Rasa Kopi Nusantara ke Kancah Asia Pasifik",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "49e76b77195a94f1d619",
@@ -1228,7 +1339,8 @@
       "source_title": "Barista Indonesia Bawa Cita Rasa Kopi Nusantara ke Kancah Asia Pasifik",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "f53d7234a1e76b3c2fb1",
@@ -1237,7 +1349,8 @@
       "source_title": "Barista Indonesia Bawa Cita Rasa Kopi Nusantara ke Kancah Asia Pasifik",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "5ecfac84c4b5c04ea3a6",
@@ -1277,7 +1390,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "eedda3916a26dc8ceafb",
@@ -1286,7 +1400,8 @@
       "source_title": "Bupati Monadi Tutup Festival Kopi Kerinci 2026, Semangat Masyarakat Jadi Kekuatan Majukan Kopi Kerinci - KerinciSatu",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "b2851bcf08920f0d0578",
@@ -1295,7 +1410,8 @@
       "source_title": "Bupati Monadi Tutup Festival Kopi Kerinci 2026, Semangat Masyarakat Jadi Kekuatan Majukan Kopi Kerinci - KerinciSatu",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "1af6400168aef7cdd518",
@@ -1304,7 +1420,8 @@
       "source_title": "Bupati Monadi Tutup Festival Kopi Kerinci 2026, Semangat Masyarakat Jadi Kekuatan Majukan Kopi Kerinci - KerinciSatu",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "9c8d2c5a71169e77e527",
@@ -1313,7 +1430,8 @@
       "source_title": "Bupati Monadi Tutup Festival Kopi Kerinci 2026, Semangat Masyarakat Jadi Kekuatan Majukan Kopi Kerinci - KerinciSatu",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "1284ae6d5adb6af23f1d",
@@ -1322,7 +1440,8 @@
       "source_title": "Bupati Monadi Tutup Festival Kopi Kerinci 2026, Semangat Masyarakat Jadi Kekuatan Majukan Kopi Kerinci - KerinciSatu",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "577741dd60c7518b30d7",
@@ -1337,7 +1456,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "f69f5f091c7ea5165231",
@@ -1346,7 +1466,8 @@
       "source_title": "Pre-Event Double Decker Coffee Festival sambut puncak Festival Kopi Solo Raya - ANTARA News Jateng",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "f09852f4175f25cebfc1",
@@ -1355,7 +1476,8 @@
       "source_title": "Pre-Event Double Decker Coffee Festival sambut puncak Festival Kopi Solo Raya - ANTARA News Jateng",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "415272ccd77c4da101ee",
@@ -1364,7 +1486,8 @@
       "source_title": "Pre-Event Double Decker Coffee Festival sambut puncak Festival Kopi Solo Raya - ANTARA News Jateng",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "e5c823dd91f37e0c02fd",
@@ -1373,7 +1496,8 @@
       "source_title": "Kopi Lokal Malang Dibawa Keluar dari Lingkaran Komunitas, Pasar Kopi Lokal 2026 Targetkan 4.000 Pengunjung - MalangVoice",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "8dd5cbe924b5ccd1484d",
@@ -1382,7 +1506,8 @@
       "source_title": "Pemprov fasilitasi ekspor kopi asli Papua Pegunungan ke Australia",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "111a00777a2a4e36f76a",
@@ -1391,7 +1516,8 @@
       "source_title": "Kebijakan Green Economy dalam Sektor Perkebunan Kopi Gayo - RRI.co.id",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "111f13b7b38deeaa58b9",
@@ -1400,7 +1526,8 @@
       "source_title": "Harga Kopi Sumatera Utara Meningkat, Tren Coffee Shop Jadi Alasannya",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "dda8d9e5510f2f3885d9",
@@ -1409,7 +1536,8 @@
       "source_title": "Harga Kopi Sumatera Utara Meningkat, Tren Coffee Shop Jadi Alasannya",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "02a46510c683420deb31",
@@ -1418,7 +1546,8 @@
       "source_title": "Begini Proses Pascapanen Kopi Sumatera Utara Sebelum Diekspor ",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "f096e6fd8097743b8872",
@@ -1427,7 +1556,8 @@
       "source_title": "Kopi Robusta Sidikalang Asal Sumatera Utara Mengalami Kenaikan Harga",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "5e97e5dca4c2db103093",
@@ -1436,7 +1566,8 @@
       "source_title": "Kopi Arabika Sridadi Brebes: Dari Cherry Rp10.000 ke Green Bean Rp165.000 - Trubus",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "954dc3e82126c7cf75fb",
@@ -1445,7 +1576,8 @@
       "source_title": "Kopi Arabika Sridadi Brebes: Dari Cherry Rp10.000 ke Green Bean Rp165.000 - Trubus",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "5ef264c917eb22789541",
@@ -1454,7 +1586,8 @@
       "source_title": "Kopi Arabika Sridadi Brebes: Dari Cherry Rp10.000 ke Green Bean Rp165.000 - Trubus",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "c9f7256a34716ce3bf63",
@@ -1463,7 +1596,8 @@
       "source_title": "Kopi Arabika Sridadi Brebes: Dari Cherry Rp10.000 ke Green Bean Rp165.000 - Trubus",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "9945d4d2bcee23e42170",
@@ -1472,7 +1606,8 @@
       "source_title": "Kopi Arabika Sridadi Brebes: Dari Cherry Rp10.000 ke Green Bean Rp165.000 - Trubus",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "1825ddf6208104447ea4",
@@ -1481,7 +1616,8 @@
       "source_title": "Cerita Para Pemuda Tuai Keberkahan Dari Panen Kopi Musiman",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "2e5551453b3e2f39e3e6",
@@ -1490,7 +1626,8 @@
       "source_title": "Hadiri Expo Kopi Papua 2023, Ini Harapan Petani Kopi Asal Pegunungan Bintang - Papua Bangkit",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "bd811a0a4ece4d2e023e",
@@ -1499,7 +1636,8 @@
       "source_title": "Hadiri Expo Kopi Papua 2023, Ini Harapan Petani Kopi Asal Pegunungan Bintang - Papua Bangkit",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "b4db607304c428b4bb2c",
@@ -1508,7 +1646,8 @@
       "source_title": "Hadiri Expo Kopi Papua 2023, Ini Harapan Petani Kopi Asal Pegunungan Bintang - Papua Bangkit",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "f495e4f408e663073ac1",
@@ -1517,7 +1656,8 @@
       "source_title": "Hadiri Expo Kopi Papua 2023, Ini Harapan Petani Kopi Asal Pegunungan Bintang - Papua Bangkit",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "96d328ebd43f3781855e",
@@ -1526,7 +1666,8 @@
       "source_title": "Hadiri Expo Kopi Papua 2023, Ini Harapan Petani Kopi Asal Pegunungan Bintang - Papua Bangkit",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "bd6c91715f38a7508ca1",
@@ -1535,7 +1676,8 @@
       "source_title": "Hadiri Expo Kopi Papua 2023, Ini Harapan Petani Kopi Asal Pegunungan Bintang - Papua Bangkit",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "c5c4b9458bcb45276751",
@@ -1544,7 +1686,8 @@
       "source_title": "Hadiri Expo Kopi Papua 2023, Ini Harapan Petani Kopi Asal Pegunungan Bintang - Papua Bangkit",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "87323d89725a37958d12",
@@ -1553,7 +1696,8 @@
       "source_title": "Hadiri Expo Kopi Papua 2023, Ini Harapan Petani Kopi Asal Pegunungan Bintang - Papua Bangkit",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "38c0bcb53d89ed68e777",
@@ -1562,7 +1706,8 @@
       "source_title": "Hadiri Expo Kopi Papua 2023, Ini Harapan Petani Kopi Asal Pegunungan Bintang - Papua Bangkit",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "fbbbff3900d92d74242f",
@@ -1571,7 +1716,8 @@
       "source_title": "Hadiri Expo Kopi Papua 2023, Ini Harapan Petani Kopi Asal Pegunungan Bintang - Papua Bangkit",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "5b2e1a31c61217cab296",
@@ -1580,7 +1726,8 @@
       "source_title": "Petani Kopi di Desa Telemung Banyuwangi Dikenalkan Metode Honey Process",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "a9d69f7896e106c8e10e",
@@ -1589,7 +1736,8 @@
       "source_title": "Petani Kopi di Desa Telemung Banyuwangi Dikenalkan Metode Honey Process",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "d9b7dd92bc971bfe74ef",
@@ -1598,7 +1746,8 @@
       "source_title": "Daftar 9 Kopi Terbaik di Indonesia Menurut TasteAtlas, Apa Saja?",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "aace2faad838d4395c2c",
@@ -1607,7 +1756,8 @@
       "source_title": "Potensi, Tantangan, dan Peran dalam Industri Kopi di Indonesia | GEOTIMES",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "25dac98a5c780f064728",
@@ -1616,7 +1766,8 @@
       "source_title": "malang-post.com - Kepala Bakorwil Malang Dorong Kopi Amstirdam Naik Kelas Menuju Pasar Global",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "76cc592aaa569303a05e",
@@ -1625,7 +1776,8 @@
       "source_title": "Lapas Samarinda Latih 16 WBP Jadi Barista - Jurnal Borneo",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "8bac467239f67fb01936",
@@ -1634,7 +1786,8 @@
       "source_title": "Barista Beginner Class! Cara Tepat Memulai Karier di Dunia Kopi dari Nol",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "52f978aac0c5f8cff559",
@@ -1643,7 +1796,8 @@
       "source_title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "ad9e1b2f9ec7e7da81af",
@@ -1652,7 +1806,8 @@
       "source_title": "Kolaborasi PT MAS dan Dinas Perkebunan Lahat Gelar Pelatihan Budidaya Kopi Bagi Petani Kopi di Merapi Area",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "4f60d3a90e6e53a89293",
@@ -1667,7 +1822,8 @@
         }
       ],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "0e7b134a1ed0a7bf15a9",
@@ -1676,7 +1832,8 @@
       "source_title": "Kolaborasi PT MAS dan Dinas Perkebunan Lahat Gelar Pelatihan Budidaya Kopi Bagi Petani Kopi di Merapi Area",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "a7ef5911ce99f9d3af5b",
@@ -1685,7 +1842,8 @@
       "source_title": "Kolaborasi PT MAS dan Dinas Perkebunan Lahat Gelar Pelatihan Budidaya Kopi Bagi Petani Kopi di Merapi Area",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "4b7b708042c35a4b5bb5",
@@ -1694,7 +1852,8 @@
       "source_title": "Kolaborasi PT MAS dan Dinas Perkebunan Lahat Gelar Pelatihan Budidaya Kopi Bagi Petani Kopi di Merapi Area",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "7055274e0759879174be",
@@ -1703,7 +1862,8 @@
       "source_title": "Kolaborasi PT MAS dan Dinas Perkebunan Lahat Gelar Pelatihan Budidaya Kopi Bagi Petani Kopi di Merapi Area",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "b1c453f845a6f783eac7",
@@ -1712,7 +1872,8 @@
       "source_title": "Kolaborasi PT MAS dan Dinas Perkebunan Lahat Gelar Pelatihan Budidaya Kopi Bagi Petani Kopi di Merapi Area",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "c219de7d673ef532a2ee",
@@ -1721,7 +1882,8 @@
       "source_title": "Wagub Fatmawati Pacu Toraja Utara Jadi Sentra Kopi Lewat Pelatihan Barista PLUT KUMKM",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "74aac394359b2678812b",
@@ -1730,7 +1892,8 @@
       "source_title": "Wagub Fatmawati Pacu Toraja Utara Jadi Sentra Kopi Lewat Pelatihan Barista PLUT KUMKM",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "e4e4b3ff24bc9c246956",
@@ -1739,7 +1902,8 @@
       "source_title": "DWP DKUPP Kabupaten Probolinggo Tingkatkan Keterampilan Anggota Melalui Pelatihan Barista Kopi",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "eeb1722eea773d678198",
@@ -1748,7 +1912,8 @@
       "source_title": "DWP DKUPP Kabupaten Probolinggo Tingkatkan Keterampilan Anggota Melalui Pelatihan Barista Kopi",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "c7669107244cd4bbe195",
@@ -1757,7 +1922,8 @@
       "source_title": "Cari Inspirasi dan Peluang Usaha Kafe dan Kopi Kekinian, CBE 2026 Digelar di NICE PIK 2",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "30eff17d95df3cc0b87a",
@@ -1766,7 +1932,8 @@
       "source_title": "Cari Inspirasi dan Peluang Usaha Kafe dan Kopi Kekinian, CBE 2026 Digelar di NICE PIK 2",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "49a03ba08f74404e39a2",
@@ -1775,7 +1942,8 @@
       "source_title": "World Coffee Portal",
       "date_candidates": [],
       "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara."
+      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "source-824",
@@ -1784,7 +1952,8 @@
       "source_title": "Main Programs",
       "status": "NEEDS_REVIEW",
       "kind": "organizer_or_calendar",
-      "date_candidates": []
+      "date_candidates": [],
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "source-825",
@@ -1793,7 +1962,8 @@
       "source_title": "Rundown",
       "status": "NEEDS_REVIEW",
       "kind": "organizer_or_calendar",
-      "date_candidates": []
+      "date_candidates": [],
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "source-827",
@@ -1802,7 +1972,8 @@
       "source_title": "Trade Shows Worldwide - PT. Indorich Expo Utama",
       "status": "NEEDS_REVIEW",
       "kind": "organizer_or_calendar",
-      "date_candidates": []
+      "date_candidates": [],
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "source-828",
@@ -1811,7 +1982,8 @@
       "source_title": "Indonesian Coffee Events Calendar — IndoCasa Trading",
       "status": "NEEDS_REVIEW",
       "kind": "organizer_or_calendar",
-      "date_candidates": []
+      "date_candidates": [],
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "source-831",
@@ -1820,7 +1992,8 @@
       "source_title": "Global Exhibition | Discover Global Trade Fairs and Industry Events",
       "status": "NEEDS_REVIEW",
       "kind": "organizer_or_calendar",
-      "date_candidates": []
+      "date_candidates": [],
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "source-832",
@@ -1829,7 +2002,8 @@
       "source_title": "Indonesia Coffee Expo 2026",
       "status": "NEEDS_REVIEW",
       "kind": "organizer_or_calendar",
-      "date_candidates": []
+      "date_candidates": [],
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "source-833",
@@ -1838,7 +2012,8 @@
       "source_title": "Indorich Expo | The Most Trusted International Trade Exhibition · Indorich",
       "status": "NEEDS_REVIEW",
       "kind": "organizer_or_calendar",
-      "date_candidates": []
+      "date_candidates": [],
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "source-834",
@@ -1847,7 +2022,8 @@
       "source_title": "Food & Beverage Indonesia",
       "status": "NEEDS_REVIEW",
       "kind": "organizer_or_calendar",
-      "date_candidates": []
+      "date_candidates": [],
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "source-835",
@@ -1856,21 +2032,24 @@
       "source_title": "Food & Hospitality Indonesia (FHI) | International F&B & Hospitality Trade Show in Jakarta",
       "status": "NEEDS_REVIEW",
       "kind": "organizer_or_calendar",
-      "date_candidates": []
+      "date_candidates": [],
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "event-7d37054015f9907c",
       "source_title": "Jogja Coffee Week 2026",
       "source_url": "https://rri.co.id/yogyakarta/regional/2678632/jogja-coffee-week-ruang-pengembangan-kopi-bernilai-tambah",
       "status": "DATE_CONFLICT",
-      "reason": "Sumber menyebut rentang tanggal berbeda; perlu pemeriksaan."
+      "reason": "Sumber menyebut rentang tanggal berbeda; perlu pemeriksaan.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
       "id": "event-75ad4a54fb63dc72",
       "source_title": "Festival Kopi",
       "source_url": "https://ketik.com/pacitan/wisata-kuliner/ada-1000-cup-kopi-gratis-di-festival-kopi-pacitan-8-9-oktober-kerek-produk-lokal-naik-kelas",
       "status": "DATE_CONFLICT",
-      "reason": "Sumber menyebut rentang tanggal berbeda; perlu pemeriksaan."
+      "reason": "Sumber menyebut rentang tanggal berbeda; perlu pemeriksaan.",
+      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     }
   ],
   "notes": "Tanggal event dipisahkan dari tanggal terbit. Kandidat belum menjadi agenda terkonfirmasi. Jadwal dapat berubah; periksa sumber resmi.",
