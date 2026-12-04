@@ -67,27 +67,6 @@
       "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
-      "id": "event-0ff2a35f6b09a6fc",
-      "name": "Jogja Coffee Week 2026",
-      "start_date": "2026-08-24",
-      "end_date": "2026-08-24",
-      "location": "Yogyakarta, termasuk Jogja Coffee Week (JCW), agar tidak sekadar menjadi sarana promosi bahan baku kopi",
-      "country": null,
-      "organizer": null,
-      "category": "Coffee-related event",
-      "date_status": "SOURCE_EXTRACTED",
-      "sources": [
-        {
-          "url": "https://rri.co.id/yogyakarta/regional/2678632/jogja-coffee-week-ruang-pengembangan-kopi-bernilai-tambah",
-          "document_id": 900,
-          "kind": "growth_article"
-        }
-      ],
-      "date_basis": "24 Agustus 2026",
-      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
-    },
-    {
       "id": "event-5047c6310facd164",
       "name": "Sinara Fest 2026",
       "start_date": "2026-09-03",
@@ -126,27 +105,6 @@
         }
       ],
       "note": "Event sudah selesai menurut laporan Stapo, terbit 10 September 2026.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
-    },
-    {
-      "id": "event-285bc98604135c9d",
-      "name": "Jogja Coffee Week 2026",
-      "start_date": "2026-09-06",
-      "end_date": "2026-09-06",
-      "location": "Yogyakarta maupun di Indonesia",
-      "country": null,
-      "organizer": null,
-      "category": "Coffee-related event",
-      "date_status": "SOURCE_EXTRACTED",
-      "sources": [
-        {
-          "url": "https://rri.co.id/yogyakarta/regional/2678632/jogja-coffee-week-ruang-pengembangan-kopi-bernilai-tambah",
-          "document_id": 900,
-          "kind": "growth_article"
-        }
-      ],
-      "date_basis": "6 September 2026",
-      "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
       "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
@@ -236,6 +194,95 @@
       "date_basis": "14–18 Oktober 2026",
       "note": "Tanggal pelaksanaan diekstrak dari konteks acara; kolom kosong berarti belum disebut secara jelas.",
       "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
+    },
+    {
+      "id": "event-c0d6e8bede2c46f6",
+      "name": "Jogja Coffee Week 2026",
+      "start_date": "2026-09-04",
+      "end_date": "2026-09-06",
+      "location": "Jogja Expo Center (JEC), Yogyakarta",
+      "country": "Indonesia",
+      "organizer": null,
+      "category": "Coffee-related event",
+      "date_status": "SOURCE_EXTRACTED",
+      "sources": [
+        {
+          "url": "https://wartakopi.com/tahun-ini-jogja-coffee-week-perkuat-ekosistem-kopi-lewat-bisnis-dan-lelang/",
+          "kind": "news"
+        },
+        {
+          "url": "https://rri.co.id/yogyakarta/regional/2678632/jogja-coffee-week-ruang-pengembangan-kopi-bernilai-tambah",
+          "kind": "growth_article",
+          "document_id": 900
+        }
+      ],
+      "date_basis": "4–6 September 2026",
+      "note": "JCW 2026: pameran 197 booth, ICBS 5 September, lelang green bean competition 6 September.",
+      "last_verified_at": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "name": "Dieng Culture Festival 2026 — Festival Kopi Dieng",
+      "start_date": "2026-08-28",
+      "end_date": "2026-08-30",
+      "location": "Desa Dieng Kulon, Kecamatan Batur, Kabupaten Banjarnegara, Jawa Tengah",
+      "country": "Indonesia",
+      "organizer": "Panitia DCF 2026 & Masyarakat PGI Kopi Arabika Pegunungan Dieng Banjarnegara",
+      "category": "Coffee-related event",
+      "date_status": "SOURCE_EXTRACTED",
+      "sources": [
+        {
+          "url": "https://jateng.antaranews.com/berita/643381/cerita-kopi-di-semarak-dieng-culture-festival-2026",
+          "kind": "news"
+        }
+      ],
+      "date_basis": "28-30 Agustus 2026",
+      "note": "Festival Kopi Dieng bagian dari Dieng Culture Festival 2026; tema The Dieng Origin Mountain Coffee.",
+      "last_verified_at": "2026-12-04T00:00:00+00:00",
+      "id": "event-f46079ba2e654bbc"
+    },
+    {
+      "name": "Kontes Kopi Spesialti Indonesia (KKSI) ke-18",
+      "start_date": "2026-10-14",
+      "end_date": "2026-10-15",
+      "location": "Trade Expo Indonesia 2026, ICE BSD City, Kabupaten Tangerang, Banten",
+      "country": "Indonesia",
+      "organizer": null,
+      "category": "Coffee-related event",
+      "date_status": "SOURCE_EXTRACTED",
+      "sources": [
+        {
+          "url": "https://rri.co.id/ekonomi/bisnis/2792842/ekspor-kopi-indonesia-cetak-rekor-rp4487-triliun-pada-2025",
+          "kind": "news"
+        },
+        {
+          "url": "https://rri.co.id/ekonomi/bisnis/2791589/tei-2026-satukan-kopi-teh-kakao-mudahkan-pembeli-temukan-produk",
+          "kind": "news"
+        }
+      ],
+      "date_basis": "14-15 Oktober 2026",
+      "note": "Bagian dari Zona KoTeKa pada TEI 2026 (14-18 Oktober, ICE BSD City).",
+      "last_verified_at": "2026-12-04T00:00:00+00:00",
+      "id": "event-ef61497046d7442c"
+    },
+    {
+      "name": "ToT Master Trainer — Program Kopi TUMBUH Lestari (SCOPI, Sigi)",
+      "start_date": "2026-01-19",
+      "end_date": "2026-01-30",
+      "location": "Hybrid: sesi daring + Hotel Khas Palu, Processing Unit Gampiri Bumi Lestari, Desa Dombu, Kabupaten Sigi, Sulawesi Tengah",
+      "country": "Indonesia",
+      "organizer": "Sustainable Coffee Platform of Indonesia (SCOPI)",
+      "category": "Coffee-related event",
+      "date_status": "SOURCE_EXTRACTED",
+      "sources": [
+        {
+          "url": "https://scopi.or.id/id/news/92/detail",
+          "kind": "official"
+        }
+      ],
+      "date_basis": "19-20 Januari 2026 (daring) dan 27-30 Januari 2026 (luring)",
+      "note": "Pelatihan hybrid dua fase untuk calon Master Trainer program Kopi TUMBUH Lestari.",
+      "last_verified_at": "2026-12-04T00:00:00+00:00",
+      "id": "event-8a9fced2d54a481a"
     }
   ],
   "candidate_count": 168,
@@ -338,9 +385,9 @@
           "date_text": "22 September 2026"
         }
       ],
-      "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
+      "status": "NOT_AN_EVENT",
+      "reason": "Berita ekspor kopdes; tanggal adalah tanggal terbit, bukan acara.",
+      "last_verified_at": "2026-12-04T00:00:00+00:00"
     },
     {
       "id": "d1bf6d4ca17fa6d68e3a",
@@ -384,9 +431,9 @@
           "date_text": "9 September 2026"
         }
       ],
-      "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
+      "status": "NOT_AN_EVENT",
+      "reason": "Berita kebijakan ekspor; tanggal adalah tanggal terbit, bukan acara.",
+      "last_verified_at": "2026-12-04T00:00:00+00:00"
     },
     {
       "id": "ebab6771b587ac436f75",
@@ -730,9 +777,9 @@
           "date_text": "4 Oktober 2026"
         }
       ],
-      "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
+      "status": "NOT_AN_EVENT",
+      "reason": "Opini/kritik ekosistem; bukan pengumuman acara.",
+      "last_verified_at": "2026-12-04T00:00:00+00:00"
     },
     {
       "id": "d88f32aa373c079e5e66",
@@ -761,9 +808,9 @@
           "date_text": "2-4 Oktober 2026"
         }
       ],
-      "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
+      "status": "NOT_AN_EVENT",
+      "reason": "Artikel profil usaha; tanggal merujuk Detos Coffee & Snack Festival yang sudah tercatat.",
+      "last_verified_at": "2026-12-04T00:00:00+00:00"
     },
     {
       "id": "7d080832058fd64d73e2",
@@ -851,22 +898,6 @@
       "source_url": "https://kopitime.id/menjadi-barista-profesional-dengan-kopi-wonosalam",
       "source_title": "Menjadi Barista Profesional dengan Kopi Wonosalam - KopiTime",
       "date_candidates": [],
-      "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
-    },
-    {
-      "id": "6416908932ee674f27a5",
-      "document_id": 646,
-      "source_url": "https://wartakopi.com/tahun-ini-jogja-coffee-week-perkuat-ekosistem-kopi-lewat-bisnis-dan-lelang/",
-      "source_title": "Tahun Ini Jogja Coffee Week Perkuat Ekosistem Kopi Lewat Bisnis dan Lelang - WARTAKOPI.COM",
-      "date_candidates": [
-        {
-          "start_date": "2026-09-04",
-          "end_date": "2026-09-06",
-          "date_text": "4–6 September 2026"
-        }
-      ],
       "status": "NEEDS_REVIEW",
       "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
       "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
@@ -972,27 +1003,6 @@
       "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
-      "id": "6490fd5f05b094a4066f",
-      "document_id": 657,
-      "source_url": "https://scopi.or.id/id/news/92/detail",
-      "source_title": "SCOPI - Sustainable Coffee Platform of Indonesia",
-      "date_candidates": [
-        {
-          "start_date": "2026-01-19",
-          "end_date": "2026-01-20",
-          "date_text": "19-20 Januari 2026"
-        },
-        {
-          "start_date": "2026-01-27",
-          "end_date": "2026-01-30",
-          "date_text": "27-30 Januari 2026"
-        }
-      ],
-      "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
-    },
-    {
       "id": "faae251aea4494afcf1c",
       "document_id": 657,
       "source_url": "https://scopi.or.id/id/news/92/detail",
@@ -1043,38 +1053,6 @@
       "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
     },
     {
-      "id": "22a29447acb617914c28",
-      "document_id": 790,
-      "source_url": "https://rri.co.id/ekonomi/bisnis/2792842/ekspor-kopi-indonesia-cetak-rekor-rp4487-triliun-pada-2025",
-      "source_title": "Ekspor Kopi Indonesia Cetak Rekor Rp44,87 triliun pada 2025 - RRI.co.id",
-      "date_candidates": [
-        {
-          "start_date": "2026-10-14",
-          "end_date": "2026-10-15",
-          "date_text": "14-15 Oktober 2026"
-        }
-      ],
-      "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
-    },
-    {
-      "id": "43dd264b24772846549f",
-      "document_id": 791,
-      "source_url": "https://rri.co.id/ekonomi/bisnis/2791589/tei-2026-satukan-kopi-teh-kakao-mudahkan-pembeli-temukan-produk",
-      "source_title": "TEI 2026 Satukan Kopi, Teh, Kakao, Mudahkan Pembeli Temukan Produk - RRI.co.id",
-      "date_candidates": [
-        {
-          "start_date": "2026-10-14",
-          "end_date": "2026-10-15",
-          "date_text": "14-15 Oktober 2026"
-        }
-      ],
-      "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
-    },
-    {
       "id": "4f5b0e5c39f9e52c4594",
       "document_id": 840,
       "source_url": "https://www.vietnam.vn/id/nang-tam-robusta-viet-tu-ban-nhieu-den-ban-co-gia",
@@ -1101,30 +1079,9 @@
           "date_text": "19 September 2026"
         }
       ],
-      "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
-    },
-    {
-      "id": "029bf4de16f4841f0c7a",
-      "document_id": 851,
-      "source_url": "https://jateng.antaranews.com/berita/643381/cerita-kopi-di-semarak-dieng-culture-festival-2026",
-      "source_title": "Cerita kopi di  semarak \"Dieng Culture Festival\" 2026 - ANTARA News Jateng",
-      "date_candidates": [
-        {
-          "start_date": "2026-08-29",
-          "end_date": "2026-08-29",
-          "date_text": "29 Agustus 2026"
-        },
-        {
-          "start_date": "2026-08-28",
-          "end_date": "2026-08-30",
-          "date_text": "28-30 Agustus 2026"
-        }
-      ],
-      "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
+      "status": "NOT_AN_EVENT",
+      "reason": "Esai/cerita; tanggal adalah tanggal publikasi, bukan acara.",
+      "last_verified_at": "2026-12-04T00:00:00+00:00"
     },
     {
       "id": "e3d3e8dc1f09baa2b955",
@@ -1238,9 +1195,9 @@
           "date_text": "14 Juli 2025"
         }
       ],
-      "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
+      "status": "NOT_AN_EVENT",
+      "reason": "Profil tokoh; tanggal 2025 di luar kalender 2026 dan bukan acara.",
+      "last_verified_at": "2026-12-04T00:00:00+00:00"
     },
     {
       "id": "694465f5d7d3eeae45d0",
@@ -1389,9 +1346,9 @@
           "date_text": "27 September 2026"
         }
       ],
-      "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
+      "status": "NOT_AN_EVENT",
+      "reason": "Artikel profil; tanggal yang diekstrak adalah tanggal terbit/ seri artikel, bukan acara.",
+      "last_verified_at": "2026-12-04T00:00:00+00:00"
     },
     {
       "id": "eedda3916a26dc8ceafb",
@@ -1455,9 +1412,9 @@
           "date_text": "19 September 2026"
         }
       ],
-      "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
+      "status": "REVIEWED_SKIPPED",
+      "reason": "Pre-event Double Decker Coffee Festival 19 Sep 2026 (lomba latte art skala kecil); puncak festival belum punya tanggal resmi.",
+      "last_verified_at": "2026-12-04T00:00:00+00:00"
     },
     {
       "id": "f69f5f091c7ea5165231",
@@ -1821,9 +1778,9 @@
           "date_text": "21 Mei 2026"
         }
       ],
-      "status": "NEEDS_REVIEW",
-      "reason": "Periksa nama acara, tanggal pelaksanaan, lokasi dan organizer; tanggal terbit bukan tanggal acara.",
-      "last_verified_at": "2026-10-09T15:00:41.317779+00:00"
+      "status": "REVIEWED_SKIPPED",
+      "reason": "Pelatihan budidaya satu kali PT MAS-Lahat 21 Mei 2026; acara lokal kecil yang sudah lewat.",
+      "last_verified_at": "2026-12-04T00:00:00+00:00"
     },
     {
       "id": "0e7b134a1ed0a7bf15a9",
@@ -2053,5 +2010,5 @@
     }
   ],
   "notes": "Tanggal event dipisahkan dari tanggal terbit. Kandidat belum menjadi agenda terkonfirmasi. Jadwal dapat berubah; periksa sumber resmi.",
-  "updated_at": "2026-10-09T15:00:41.317779+00:00"
+  "updated_at": "2026-12-04T04:09:27.428916+00:00"
 }
