@@ -1,10 +1,34 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T11:49:03.767766+00:00",
+  "generated_at": "2026-12-05T01:39:08.828162+00:00",
   "description": "Metadata dan tautan artikel Pertumbuhan Informasi yang lolos uji relevansi MEVO. Teks lengkap tetap berada di sumber asli.",
   "content_policy": "Feed hanya memuat metadata dan tautan. Teks lengkap tidak disalin tanpa izin publikasi.",
-  "count": 950,
+  "count": 998,
   "articles": [
+    {
+      "id": 1602,
+      "title": "Sering minum kopi? Ini 7 tips agar lebih sehat dan bermanfaat",
+      "url": "https://www.antaranews.com/berita/5839863/sering-minum-kopi-ini-7-tips-agar-lebih-sehat-dan-bermanfaat",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-08"
+    },
+    {
+      "id": 1601,
+      "title": "SCOPI Optimistis Kopi Puncak Jaya Berkembang, Petani Didorong Tingkatkan Kualitas; SCOPI Optimistis Kopi Puncak Jaya Berkembang, Petani Didorong Tingkatkan Kualitas - Koran Papua",
+      "url": "https://koranpapua.id/2026/11/07/scopi-optimistis-kopi-puncak-jaya-berkembang-petani-didorong-tingkatkan-kualitas/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-07"
+    },
+    {
+      "id": 1600,
+      "title": "Festival Kopi 2026 Desa Semang Dorong Hilirisasi Kopi - Dinas Pertanian dan Ketahanan Pangan Provinsi NTT",
+      "url": "https://distankp.nttprov.go.id/festival-kopi-2026-desa-semang/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-07"
+    },
     {
       "id": 1529,
       "title": "Hubungan antara stres, kopi, dan gerd di usia muda",
@@ -20,6 +44,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-11-07"
+    },
+    {
+      "id": 1558,
+      "title": "Musyawarah Desa Semang Sepakati Hibah Alat Pengolahan Kopi",
+      "url": "https://distankp.nttprov.go.id/musyawarah-desa-semang-hibah-alat-pengolahan-kopi/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-06"
     },
     {
       "id": 1535,
@@ -1601,6 +1633,14 @@
       "id": 424,
       "title": "Kemendag: TEI momentum perkuat merek kopi Indonesia di pasar global",
       "url": "https://www.antaranews.com/berita/5765093/kemendag-tei-momentum-perkuat-merek-kopi-indonesia-di-pasar-global",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-09-30"
+    },
+    {
+      "id": 1598,
+      "title": "International Coffee Day & Munas DEKOPI 2026 Resmi Dibuka,  Rusman Heriawan: Momentum Perkuat Ekosistem Kopi Indonesia | Media Perkebunan",
+      "url": "https://mediaperkebunan.id/berita/international-coffee-day-munas-dekopi-2026-resmi-dibuka-rusman-heriawan-momentum-perkuat-ekosistem-kopi-indonesia",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-09-30"
@@ -4118,6 +4158,30 @@
       "published_date": "2026-08-14"
     },
     {
+      "id": 1541,
+      "title": "Rahasia Biji Kopi dan Grinding dalam Permen Kopi Susu",
+      "url": "https://arutalacoffee.com/blog/rahasia-biji-kopi-dan-grinding-dalam-permen-kopi-susu",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-14"
+    },
+    {
+      "id": 1540,
+      "title": "Produk Kapal Api dan Dinamika Coffee Roasters Indonesia",
+      "url": "https://arutalacoffee.com/blog/produk-kapal-api-dan-dinamika-coffee-roasters-indonesia",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-14"
+    },
+    {
+      "id": 1539,
+      "title": "Panduan Memilih Susu untuk Kopi Milk-Based yang Sempurna",
+      "url": "https://arutalacoffee.com/blog/panduan-memilih-susu-untuk-kopi-milk-based-yang-sempurna",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-14"
+    },
+    {
       "id": 1538,
       "title": "Panduan Kopi Mengandung Kafein: Jenis Biji dan Asal",
       "url": "https://arutalacoffee.com/blog/panduan-kopi-mengandung-kafein-jenis-biji-dan-asal",
@@ -4142,9 +4206,113 @@
       "published_date": "2026-08-14"
     },
     {
+      "id": 1544,
+      "title": "Panduan Lengkap Kopi Tubruk: Jenis Biji dan Asal Usulnya",
+      "url": "https://arutalacoffee.com/blog/panduan-lengkap-kopi-tubruk-jenis-biji-dan-asal-usulnya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-13"
+    },
+    {
+      "id": 1543,
+      "title": "Panduan Harga Mesin Kopi Cafe Kecil dan Rekomendasinya",
+      "url": "https://arutalacoffee.com/blog/panduan-harga-mesin-kopi-cafe-kecil-dan-rekomendasinya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-13"
+    },
+    {
+      "id": 1542,
+      "title": "Kopi Botol: Pilihan Hadiah dan Hampers Elegan nan Praktis",
+      "url": "https://arutalacoffee.com/blog/kopi-botol-pilihan-hadiah-dan-hampers-elegan-nan-praktis",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-13"
+    },
+    {
+      "id": 1579,
+      "title": "Nama Latin Kopi: Panduan Lengkap Spesies dan Terminologi",
+      "url": "https://arutalacoffee.com/blog/nama-latin-kopi-panduan-lengkap-spesies-dan-terminologi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-12"
+    },
+    {
+      "id": 1578,
+      "title": "Panduan Kopi Espresso Bubuk untuk Ekstraksi Sempurna",
+      "url": "https://arutalacoffee.com/blog/panduan-kopi-espresso-bubuk-untuk-ekstraksi-sempurna",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-12"
+    },
+    {
+      "id": 1577,
+      "title": "Kopi Aesthetic: Panduan Istilah dan Glosarium Kopi Populer",
+      "url": "https://arutalacoffee.com/blog/kopi-aesthetic-panduan-istilah-dan-glosarium-kopi-populer",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-12"
+    },
+    {
+      "id": 1546,
+      "title": "Kopi Kenangan Latte: Ikon Kebangkitan Kopi Lokal Indonesia",
+      "url": "https://arutalacoffee.com/blog/kopi-kenangan-latte-ikon-kebangkitan-kopi-lokal-indonesia",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-12"
+    },
+    {
+      "id": 1545,
+      "title": "Panduan Lengkap Level Roasting Kopi untuk Penikmat Kopi",
+      "url": "https://arutalacoffee.com/blog/panduan-lengkap-level-roasting-kopi-untuk-penikmat-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-12"
+    },
+    {
       "id": 413,
       "title": "Coffee Decoded: Is Tasting Coffee Good for Your Brain? — Specialty Coffee Association",
       "url": "https://sca.coffee/sca-news/coffee-decoded-11-coffee-smell-and-the-brain",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-11"
+    },
+    {
+      "id": 1584,
+      "title": "Resep Cold Brew: Cara Membuat Kopi Dingin Segar di Rumah",
+      "url": "https://arutalacoffee.com/blog/resep-cold-brew-cara-membuat-kopi-dingin-segar-di-rumah",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-11"
+    },
+    {
+      "id": 1583,
+      "title": "Panduan Kopi Bubuk Asli: Jenis Biji dan Karakteristiknya",
+      "url": "https://arutalacoffee.com/blog/panduan-kopi-bubuk-asli-jenis-biji-dan-karakteristiknya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-11"
+    },
+    {
+      "id": 1582,
+      "title": "Visual Kopi Kenangan dan Tren Coffee Subscription",
+      "url": "https://arutalacoffee.com/blog/visual-kopi-kenangan-dan-tren-coffee-subscription",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-11"
+    },
+    {
+      "id": 1581,
+      "title": "Panduan Rasio V60 untuk Hasil Seduh Kopi yang Sempurna",
+      "url": "https://arutalacoffee.com/blog/panduan-rasio-v60-untuk-hasil-seduh-kopi-yang-sempurna",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-11"
+    },
+    {
+      "id": 1580,
+      "title": "Panduan Memilih Kopi Arabika Terbaik untuk Lidah Anda",
+      "url": "https://arutalacoffee.com/blog/panduan-memilih-kopi-arabika-terbaik-untuk-lidah-anda",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-08-11"
@@ -4155,6 +4323,46 @@
       "url": "https://www.indonesia-coffee.com/en/articles/java-arabica-coffee-wholesale-2026-buyers-guide-LT4ph1",
       "material_type": "growth",
       "relevance": "CORE",
+      "published_date": "2026-08-10"
+    },
+    {
+      "id": 1604,
+      "title": "Rahasia Kopi Susu Tetangga: Resep dan Tren Ikonik 2026",
+      "url": "https://arutalacoffee.com/blog/rahasia-kopi-susu-tetangga-resep-dan-tren-ikonik-2026",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-10"
+    },
+    {
+      "id": 1603,
+      "title": "Mengenal Kopken: Tren Kopi Susu Kekinian di Indonesia",
+      "url": "https://arutalacoffee.com/blog/mengenal-kopken-tren-kopi-susu-kekinian-di-indonesia",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-10"
+    },
+    {
+      "id": 1586,
+      "title": "Panduan Kopi Renceng: Solusi Praktis Kualitas Artisan",
+      "url": "https://arutalacoffee.com/blog/panduan-kopi-renceng-solusi-praktis-kualitas-artisan",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-10"
+    },
+    {
+      "id": 1585,
+      "title": "Ide Nama Coffee Shop untuk Membangun Brand Kopi Ikonik",
+      "url": "https://arutalacoffee.com/blog/ide-nama-coffee-shop-untuk-membangun-brand-kopi-ikonik",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-10"
+    },
+    {
+      "id": 1547,
+      "title": "Kopi Java Arabika Grosir: Panduan Pembeli 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/java-arabica-coffee-wholesale-2026-buyers-guide-LT4ph1",
+      "material_type": "growth",
+      "relevance": "MIXED",
       "published_date": "2026-08-10"
     },
     {
@@ -4313,6 +4521,14 @@
       "id": 416,
       "title": "New Release: 2026 National Coffee Data Trends Specialty Coffee Report — Specialty Coffee Association",
       "url": "https://sca.coffee/sca-news/2026-national-coffee-data-trends-report",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-07-27"
+    },
+    {
+      "id": 1548,
+      "title": "Kopi Robusta Sulawesi Grosir: Panduan Pembeli 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/sulawesi-robusta-coffee-wholesale-buyers-guide-2026-GFUJMe",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-07-27"
@@ -4638,6 +4854,14 @@
       "published_date": "2026-06-29"
     },
     {
+      "id": 1549,
+      "title": "Cara Mendapatkan Kopi Papua: Panduan Pemanggang (2026)",
+      "url": "https://www.indonesia-coffee.com/id/articles/cara-mendapatkan-kopi-papua-pedoman-pemanggang-2026-UN7l-T",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-06-29"
+    },
+    {
       "id": 988,
       "title": "Di Balik Mahalnya Kopi Luwak, Ahli Ingatkan Risiko Penyakit dari Musang",
       "url": "https://lifestyle.kompas.com/read/2026/06/28/110300820/di-balik-mahalnya-kopi-luwak-ahli-ingatkan-risiko-penyakit-dari-musang",
@@ -4667,6 +4891,14 @@
       "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-export-to-turkey-tareks-2026-buyer-guide-efciTC",
       "material_type": "growth",
       "relevance": "CORE",
+      "published_date": "2026-06-22"
+    },
+    {
+      "id": 1550,
+      "title": "Ekspor Kopi Indonesia ke Turki: Panduan Pembeli TAREKS 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/ekspor-kopi-indonesia-ke-turki-pandu-pembeli-tareks-2026-efciTC",
+      "material_type": "growth",
+      "relevance": "MIXED",
       "published_date": "2026-06-22"
     },
     {
@@ -4718,6 +4950,14 @@
       "published_date": "2026-06-15"
     },
     {
+      "id": 1551,
+      "title": "Kode HS & Tarif Kopi Hijau Indonesia: Panduan Pembeli 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/kopi-hijau-indonesia-kode-hs-dan-tarif-2026-panduan-pembeli-nKZAqM",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-06-15"
+    },
+    {
       "id": 1461,
       "title": "Blueberry dan Kopi Bawa Kerja Sama Pertanian Indonesia-China Makin Kuat",
       "url": "https://www.kompas.com/global/read/2026/06/14/190229770/blueberry-dan-kopi-bawa-kerja-sama-pertanian-indonesia-china-makin-kuat",
@@ -4763,6 +5003,14 @@
       "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-fumigation-certificate-2026-cost-guide-6pBK7k",
       "material_type": "growth",
       "relevance": "CORE",
+      "published_date": "2026-06-08"
+    },
+    {
+      "id": 1552,
+      "title": "Sertifikat Fumigasi Kopi Indonesia: Panduan Biaya 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/sertifikat-fumigasi-kopi-indonesia-panduan-biaya-2026-6pBK7k",
+      "material_type": "growth",
+      "relevance": "MIXED",
       "published_date": "2026-06-08"
     },
     {
@@ -4942,6 +5190,14 @@
       "published_date": "2026-04-06"
     },
     {
+      "id": 1553,
+      "title": "Bulk Liners Kopi Indonesia Vs Kantong: Panduan Biaya 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/indonesian-coffee-bulk-liners-vs-bagged-2026-cost-guide-mvgTf0",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-04-06"
+    },
+    {
       "id": 1402,
       "title": "Kabar Buruk! Konflik Timur Tengah Bisa Bikin Harga Kopi Lokal Semarang Ambruk",
       "url": "https://lingkartv.com/konflik-timur-tengah-bikin-harga-kopi-lokal-ambruk/",
@@ -4963,6 +5219,14 @@
       "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-phytosanitary-certificate-2026-essentials-i06ymK",
       "material_type": "growth",
       "relevance": "CORE",
+      "published_date": "2026-03-30"
+    },
+    {
+      "id": 1554,
+      "title": "Sertifikat Kesehatan Tumbuhan Kopi Indonesia: Esensial 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/indonesian-coffee-phytosanitary-certificate-2026-essentials-i06ymK",
+      "material_type": "growth",
+      "relevance": "MIXED",
       "published_date": "2026-03-30"
     },
     {
@@ -4998,6 +5262,38 @@
       "published_date": "2026-03-24"
     },
     {
+      "id": 1588,
+      "title": "Kopi Flores Bajawa: Permata Tersembunyi Kopi Spesialti Indonesia",
+      "url": "https://www.indonesia-coffee.com/id/articles/flores-bajawa-kopi-mutiara-tersembunyi-kopi-spesialti-indonesia-aoy599",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-03-24"
+    },
+    {
+      "id": 1587,
+      "title": "Kopi Aceh Gayo: Panduan Lengkap Seduhan Dataran Tinggi",
+      "url": "https://www.indonesia-coffee.com/id/articles/aceh-gayo-coffee-complete-guide-to-the-highlands-brew-47gjTU",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-03-24"
+    },
+    {
+      "id": 1556,
+      "title": "Kopi Flores Bajawa: Mengapa Permata Tersembunyi Ini Layak Dicari",
+      "url": "https://www.indonesia-coffee.com/id/articles/flores-bajawa-coffee-why-this-hidden-gem-is-worth-seeking-out-AsAPCU",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-03-24"
+    },
+    {
+      "id": 1555,
+      "title": "Mandheling vs Kopi Gayo: Panduan Sumber untuk Pemanggang 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/mandheling-vs-gayo-coffee-roaster-sourcing-guide-2026-tUV_j8",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-03-24"
+    },
+    {
       "id": 1033,
       "title": "Kedai Kopi Menjamur, Produktivitas dan Kesejahteraan Petani Belum Sejalan - Universitas Gadjah Mada",
       "url": "https://ugm.ac.id/id/berita/kedai-kopi-menjamur-produktivitas-dan-kesejahteraan-petani-belum-sejalan/",
@@ -5022,6 +5318,14 @@
       "published_date": "2026-03-09"
     },
     {
+      "id": 1589,
+      "title": "Kopi Private Label Indonesia: Panduan MOQ & Penetapan Harga 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/indonesian-coffee-private-label-moq-and-pricing-2026-guide-9Xfxhf",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-03-09"
+    },
+    {
       "id": 486,
       "title": "Indonesian Green Coffee Exporter: Sourcing Premium Arabica & Robusta from Indonesia - Kerta Koffie",
       "url": "https://kertakoffie.com/indonesian-green-coffee-exporter/",
@@ -5038,6 +5342,14 @@
       "published_date": "2026-03-02"
     },
     {
+      "id": 1590,
+      "title": "Ekspor Kopi Indonesia ke Singapura: Panduan SFA 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/ekspor-kopi-indonesia-ke-singapura-panduan-sfa-2026-xhxEDw",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-03-02"
+    },
+    {
       "id": 709,
       "title": "Indonesian Coffee Grading: SCA Vs SNI 2026 Buyer Guide",
       "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-grading-sca-vs-sni-2026-buyer-guide-bmqLCG",
@@ -5046,11 +5358,27 @@
       "published_date": "2026-02-23"
     },
     {
+      "id": 1591,
+      "title": "Penilaian Kopi Indonesia: SCA Vs SNI Panduan Pembeli 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/penilaian-kopi-indonesia-sca-vs-sni-panduan-pembeli-2026-bmqLCG",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-02-23"
+    },
+    {
       "id": 710,
       "title": "Indonesian Coffee Organic Certification: USDA/EU 2026 Guide",
       "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-organic-certification-usdaeu-2026-guide-vZ_8Ud",
       "material_type": "growth",
       "relevance": "CORE",
+      "published_date": "2026-02-16"
+    },
+    {
+      "id": 1592,
+      "title": "Sertifikasi Organik Kopi Indonesia: Panduan USDA/EU 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/sertifikasi-organik-kopi-indonesia-usda-eu-2026-panduan-vZ_8Ud",
+      "material_type": "growth",
+      "relevance": "MIXED",
       "published_date": "2026-02-16"
     },
     {
@@ -5075,6 +5403,14 @@
       "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-harvest-calendar-2026-sourcing-guide-xeU2V8",
       "material_type": "growth",
       "relevance": "CORE",
+      "published_date": "2026-02-09"
+    },
+    {
+      "id": 1593,
+      "title": "Kalender Panen Kopi Indonesia: Panduan Pengadaan 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/indonesian-coffee-harvest-calendar-2026-sourcing-guide-xeU2V8",
+      "material_type": "growth",
+      "relevance": "MIXED",
       "published_date": "2026-02-09"
     },
     {
@@ -5134,6 +5470,14 @@
       "published_date": "2026-02-02"
     },
     {
+      "id": 1594,
+      "title": "Ekspor Kopi Indonesia ke Mesir: Panduan GOEIC & NAFEZA 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/ekspor-kopi-indonesia-ke-mesir-goeic-dan-nafeza-panduan-2026-O_3MWR",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-02-02"
+    },
+    {
       "id": 1517,
       "title": "Video: Efek Banjir, Distribusi & Ekspor Kopi Aceh-Mandailing Terganggu",
       "url": "https://www.cnbcindonesia.com/news/20260202104748-8-707262/video-efek-banjir-distribusi-ekspor-kopi-aceh-mandailing-terganggu",
@@ -5158,6 +5502,14 @@
       "published_date": "2026-01-26"
     },
     {
+      "id": 1595,
+      "title": "Ekspor Kopi Indonesia ke India: Panduan Pembeli FSSAI 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/indonesian-coffee-export-to-india-fssai-2026-buyer-guide-ZWvldz",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-01-26"
+    },
+    {
       "id": 937,
       "title": "Pertumbuhan Bisnis Kopi di Indonesia Semakin Meningkat : Harga Kopi Naik Drastis di Tahun 2026 - MEDIA SUARA MABES",
       "url": "https://www.suaramabes.com/pertumbuhan-bisnis-kopi-di-indonesia-semakin-meningkat-harga-kopi-naik-drastis-di-tahun-2026/",
@@ -5172,6 +5524,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-01-22"
+    },
+    {
+      "id": 1597,
+      "title": "Menciptakan peluang kesejahteraan petani kopi Indonesia",
+      "url": "https://www.antaranews.com/berita/5361966/menciptakan-peluang-kesejahteraan-petani-kopi-indonesia?page=all",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-01-20"
     },
     {
       "id": 956,
@@ -5195,6 +5555,14 @@
       "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-export-to-uk-ipaffs-and-btom-2026-guide-KfedLI",
       "material_type": "growth",
       "relevance": "CORE",
+      "published_date": "2026-01-19"
+    },
+    {
+      "id": 1596,
+      "title": "Ekspor Kopi Indonesia ke Inggris: Panduan IPAFFS & BTOM 2026",
+      "url": "https://www.indonesia-coffee.com/id/articles/indonesian-coffee-export-to-uk-ipaffs-and-btom-2026-guide-KfedLI",
+      "material_type": "growth",
+      "relevance": "MIXED",
       "published_date": "2026-01-19"
     },
     {
@@ -6038,6 +6406,14 @@
       "published_date": "2025-07-19"
     },
     {
+      "id": 1575,
+      "title": "Berjaya di Jenewa, Kopi Nusantara Raup Potensi Transaksi Rp123 Miliar",
+      "url": "https://industri.kontan.co.id/news/berjaya-di-jenewa-kopi-nusantara-raup-potensi-transaksi-rp123-miliar",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-07-16"
+    },
+    {
       "id": 1501,
       "title": "Dari Djarum ke Kopi Tubruk Gadjah: Langkah Diversifikasi Robert Budi Hartono",
       "url": "https://infobrand.id/dari-djarum-ke-kopi-tubruk-gadjah-langkah-diversifikasi-robert-budi-hartono.phtml",
@@ -6060,6 +6436,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2025-06-02"
+    },
+    {
+      "id": 1574,
+      "title": "Fore Coffee dan Paragon: Ekspansi lokal dan internasional lewat program Indonesia BerdAIa dari Google Cloud",
+      "url": "https://blog.google/intl/id-id/products/cloud/fore-coffee-dan-paragon-ekspansi-lokal-dan-internasional-lewat-program-indonesia-berdaia-dari-google-cloud/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-05-26"
     },
     {
       "id": 941,
