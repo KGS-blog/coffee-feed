@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T01:46:07.262173+00:00",
+  "generated_at": "2026-12-07T02:01:51.221802+00:00",
   "description": "Metadata dan tautan artikel Pertumbuhan Informasi yang lolos uji relevansi MEVO. Teks lengkap tetap berada di sumber asli.",
   "content_policy": "Feed hanya memuat metadata dan tautan. Teks lengkap tidak disalin tanpa izin publikasi.",
-  "count": 1228,
+  "count": 1267,
   "articles": [
     {
       "id": 1850,
@@ -582,6 +582,14 @@
       "published_date": "2026-11-06"
     },
     {
+      "id": 1916,
+      "title": "Kopi Nusantara Tembus Pasar Swiss, Calon Pembeli Minati Permintaan hingga 10 Ton",
+      "url": "https://batamtoday.com/news/kopi-nusantara-tembus-pasar-swiss-calon-pembeli-minati-permintaan-hingga-10-ton",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-05"
+    },
+    {
       "id": 1536,
       "title": "Rekomendasi Harga Kopi Arabika 5 November 2026 - Vibiznews.com",
       "url": "https://vibiznews.com/index.php/2026/11/05/rekomendasi-harga-kopi-arabika-5-november-2026/",
@@ -902,6 +910,14 @@
       "published_date": "2026-10-25"
     },
     {
+      "id": 1911,
+      "title": "KAPPI Perkuat Pembinaan Petani, Dorong Kopi Indonesia Tembus Pasar Global; KAPPI Perkuat Pembinaan Petani, Dorong Kopi Indonesia Tembus Pasar Global - Iconomics",
+      "url": "https://www.theiconomics.com/going-global/kappi-perkuat-pembinaan-petani-dorong-kopi-indonesia-tembus-pasar-global/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-24"
+    },
+    {
       "id": 1390,
       "title": "Dari Kebun ke Pasar, Bagaimana Kopi Indonesia Bersaing?",
       "url": "https://marketing.co.id/dari-kebun-ke-pasar-bagaimana-kopi-indonesia-bersaing/",
@@ -1012,6 +1028,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-10-19"
+    },
+    {
+      "id": 1909,
+      "title": "ACT! Project Mendorong Konsumsi Produk Berkelanjutan di Indonesia - Sumatera News; ACT! Project Mendorong Konsumsi Produk Berkelanjutan di Indonesia",
+      "url": "https://sumateranews.co.id/act-project-mendorong-konsumsi-produk-berkelanjutan-di-indonesia/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-10-18"
     },
     {
       "id": 1401,
@@ -1750,6 +1774,22 @@
       "published_date": "2026-10-06"
     },
     {
+      "id": 1899,
+      "title": "Dari peserta pelatihan hingga pembicara 'inspiratif': Perjalanan menghadirkan keselamatan kerja di perkebunan kopi.",
+      "url": "https://www.vietnam.vn/id/tu-hoc-vien-thanh-nguoi-truyen-lua-hanh-trinh-dua-an-toan-lao-dong-ve-voi-cac-nong-trai-ca-phe",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-10-06"
+    },
+    {
+      "id": 1891,
+      "title": "PINTU Gandeng Kopikina Perluas Edukasi Crypto ke Industri Kopi - Industry.co.id",
+      "url": "https://www.industry.co.id/read/157036/pintu-gandeng-kopikina-perluas-edukasi-crypto-ke-industri-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-06"
+    },
+    {
       "id": 855,
       "title": "Roasting Kopi Manual untuk Pemula, Alat & Caranya",
       "url": "https://kopi.online/roasting-kopi-manual/",
@@ -2201,6 +2241,14 @@
       "id": 432,
       "title": "Harga Kopi Arabika 1 Oktober 2026 Merosot Tertekan Penguatan Dolar AS - Vibiznews.com",
       "url": "https://vibiznews.com/index.php/2026/10/01/harga-kopi-arabika-1-oktober-2026-merosot-tertekan-penguatan-dolar-as/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-10-01"
+    },
+    {
+      "id": 1892,
+      "title": "Asmo Sulsel Gelar “Secangkir Kopi, Sejuta Mimpi”, Edukasi Mahasiswa tentang Bahaya Berkendara Saat Mengantuk - Radar Kendari; Asmo Sulsel Gelar “Secangkir Kopi, Sejuta Mimpi”, Edukasi Mahasiswa tentang Bahaya Berkendara Saat Mengantuk - Radar Kendari",
+      "url": "https://radarkendari.id/asmo-sulsel-gelar-secangkir-kopi-sejuta-mimpi-edukasi-mahasiswa-tentang-bahaya-berkendara-saat-mengantuk/",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-10-01"
@@ -2734,6 +2782,14 @@
       "published_date": "2026-09-25"
     },
     {
+      "id": 1898,
+      "title": "Wabup Tuti Dorong UMKM Kuningan Berani Naik Kelas - RRI.co.id",
+      "url": "https://rri.co.id/cirebon/ekonomi/umkm/2759841/wabup-tuti-dorong-umkm-kuningan-berani-naik-kelas",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-09-25"
+    },
+    {
       "id": 1688,
       "title": "Solo Coffee Party 2026 Naik Kelas, Hadirkan 100 Tenant dan Tiga Kompetisi Nasional - Mettanews.id",
       "url": "https://mettanews.id/solo-coffee-party-2026-naik-kelas-hadirkan-100-tenant-dan-tiga-kompetisi-nasional/",
@@ -3057,6 +3113,14 @@
       "id": 283,
       "title": "Bertani Sejak 2009, Keluarga Ini Sukses Kembangkan Kopi Langka di Garut",
       "url": "https://food.detik.com/info-kuliner/d-8670029/bertani-sejak-2009-keluarga-ini-sukses-kembangkan-kopi-langka-di-garut",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-09-20"
+    },
+    {
+      "id": 1931,
+      "title": "Kenapa Kopi Kadang Bisa Jadi Terlalu Pahit Padahal Tetap Pakai Biji yang Sama?",
+      "url": "https://kopibara.id/kenapa-kopi-terasa-terlalu-pahit-padahal-pakai-biji-yang-sama/",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-09-20"
@@ -3441,6 +3505,14 @@
       "id": 279,
       "title": "Efek Kopi Hitam dan Kopi Manis pada Liver, Cek Perbedaannya",
       "url": "https://www.kompas.com/tren/read/2026/09/14/061500765/efek-kopi-hitam-dan-kopi-manis-pada-liver-cek-perbedaannya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-09-13"
+    },
+    {
+      "id": 1932,
+      "title": "Perbedaan Supplier, Distributor, dan Roastery Kopi",
+      "url": "https://kopibara.id/perbedaan-supplier-distributor-dan-roastery-kopi/",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-09-13"
@@ -3966,6 +4038,14 @@
       "published_date": "2026-09-06"
     },
     {
+      "id": 1933,
+      "title": "Cara Menghitung Kebutuhan Biji Kopi untuk Warung Kopi",
+      "url": "https://kopibara.id/cara-menghitung-kebutuhan-biji-kopi-untuk-warung-kopi/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-09-06"
+    },
+    {
       "id": 1878,
       "title": "Kopi khas Nusantara merambah kawasan Silicon Valley AS",
       "url": "https://www.antaranews.com/berita/5728911/kopi-khas-nusantara-merambah-kawasan-silicon-valley-as",
@@ -4059,6 +4139,14 @@
       "url": "https://rri.co.id/semarang/regional/2707744/perang-timur-tengah-jadi-peluang-komisi-vii-dorong-ekspor-olahan-kopi",
       "material_type": "growth",
       "relevance": "CORE",
+      "published_date": "2026-09-04"
+    },
+    {
+      "id": 1912,
+      "title": "Inovasi Deteksi Mutu Kopi Gayo, Mahasiswa USK dan IPB Raih Bronze Medal di NEIRA 3",
+      "url": "https://usk.ac.id/inovasi-deteksi-mutu-kopi-gayo-mahasiswa-usk-dan-ipb-raih-bronze-medal-di-neira-3/",
+      "material_type": "growth",
+      "relevance": "MIXED",
       "published_date": "2026-09-04"
     },
     {
@@ -4177,6 +4265,14 @@
       "id": 324,
       "title": "Kombinasi Kopi dan Membaca di Pagi Hari, Ini Manfaatnya",
       "url": "https://lifestyle.kompas.com/read/2026/09/01/100600720/kombinasi-kopi-dan-membaca-di-pagi-hari-ini-manfaatnya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-09-01"
+    },
+    {
+      "id": 1900,
+      "title": "Pelatihan Budidaya Kopi Mahasiswa KKN UNS di Gunung Giyanti",
+      "url": "https://jurnalpost.com/mahasiswa-kkn-uns-158-gelar-pelatihan-budidaya-kopi-di-wisata-gunung-giyanti-untuk-tingkatkan-potensi-desa-balesari/97531/",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-09-01"
@@ -4820,6 +4916,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-08-16"
+    },
+    {
+      "id": 1922,
+      "title": "Dosen Unhas Tingkatkan Mutu Kopi Robusta Bulukumba lewat Sains",
+      "url": "https://sulsel.idntimes.com/news/sulawesi-selatan/dosen-unhas-tingkatkan-mutu-kopi-robusta-bulukumba-lewat-sains-00-5qckx-wrsm8f",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-08-15"
     },
     {
       "id": 1860,
@@ -5502,6 +5606,14 @@
       "published_date": "2026-07-24"
     },
     {
+      "id": 1886,
+      "title": "KKN Kolaborasi Bondowoso: Anjangsana ke Sekolah Kopi Raisa, Mahasiswa KKN UNEJ Desa Sumberwringin Mengeksplorasi Pembuatan Teh Cascara",
+      "url": "https://www.kompasiana.com/kkndesasumberwringin8261/6a639033ed6415215471cd92/kkn-kolaborasi-bondowoso-anjangsana-ke-sekolah-kopi-raisa-mahasiswa-kkn-unej-desa-sumberwringin-mengeksplorasi-pembuatan-teh-cascara",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-07-24"
+    },
+    {
       "id": 1398,
       "title": "Kopi Indonesia diminati pembeli global, potensi transaksi US$10,8 juta",
       "url": "https://www.idnfinancials.com/id/news/66524/kopi-indonesia-diminati-pembeli-global-potensi-transaksi-us10-8-juta",
@@ -5604,6 +5716,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-07-20"
+    },
+    {
+      "id": 1887,
+      "title": "Kepala Bappenas Umumin Rencana Pendirian Sekolah Kopi Nusantara",
+      "url": "https://rm.id/baca-berita/internasional/318286/kepala-bappenas-umumin-rencana-pendirian-sekolah-kopi-nusantara",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-07-19"
     },
     {
       "id": 1245,
@@ -5718,6 +5838,14 @@
       "published_date": "2026-07-14"
     },
     {
+      "id": 1889,
+      "title": "Bupati Lambar tekankan inovasi guna tingkatkan daya tarik Sekolah Kopi",
+      "url": "https://www.antaranews.com/berita/5648683/bupati-lambar-tekankan-inovasi-guna-tingkatkan-daya-tarik-sekolah-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-07-14"
+    },
+    {
       "id": 420,
       "title": "The Coffee Value Assessment is Now Available on Two New Digital Platforms: TheBeanGeek and Quantify CVA — Specialty Coffee Association",
       "url": "https://sca.coffee/sca-news/the-coffee-value-assessment-and-tools-new-digita-platforms",
@@ -5814,6 +5942,14 @@
       "published_date": "2026-07-01"
     },
     {
+      "id": 1902,
+      "title": "UNIZAR Bekali Warga Turida Keterampilan Roasting dan Barista untuk Kembangkan Bisnis Kopi Lokal; UNIZAR Bekali Warga Turida Keterampilan Roasting dan Barista untuk Kembangkan Bisnis Kopi Lokal",
+      "url": "https://unizar.ac.id/warga-kelurahan-turida-mendapatkan-pelatihan-roasting-gratis-di-ruang-ite-unizar/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-06-30"
+    },
+    {
       "id": 641,
       "title": "How to Source Papua Coffee: Roaster's Guide (2026)",
       "url": "https://www.indonesia-coffee.com/en/articles/how-to-source-papua-coffee-roasters-guide-2026-UN7l-T",
@@ -5836,6 +5972,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-06-28"
+    },
+    {
+      "id": 1895,
+      "title": "Kelas Barista Dompet Dhuafa untuk Warga Binaan Bapas Jaktim; Dukung Reintegrasi Masyarakat, LPM Dompet Dhuafa dan Bapas Jaktim Bekali Klien Pemasyarakatan Keterampilan Barista",
+      "url": "https://www.dompetdhuafa.org/dukung-reintegrasi-masyarakat-lpm-dompet-dhuafa-dan-bapas-jaktim-bekali-klien-pemasyarakatan-keterampilan-barista/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-06-26"
     },
     {
       "id": 848,
@@ -5884,6 +6028,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-06-20"
+    },
+    {
+      "id": 1901,
+      "title": "Pelatihan Roasting dan Barista UNIZAR Diserbu Peserta, Bekali Generasi Muda Masuk Industri Kopi dan Dunia Wirausaha; Pelatihan Roasting dan Barista UNIZAR Diserbu Peserta, Bekali Generasi Muda Masuk Industri Kopi dan Dunia Wirausaha",
+      "url": "https://unizar.ac.id/pelatihan-roasting-dan-barista-unizar-diserbu-peserta-dorong-lahirnya-wirausaha-muda-di-industri-kopi-lokal/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-06-18"
     },
     {
       "id": 1030,
@@ -5982,6 +6134,14 @@
       "published_date": "2026-06-08"
     },
     {
+      "id": 1928,
+      "title": "Panen Raya Kopi Cianjur 2026 Dorong Kolaborasi Berkelanjutan",
+      "url": "https://jabar.idntimes.com/news/jawa-barat/panen-raya-kopi-cianjur-satukan-budaya-konservasi-dan-kesejahteraan-petani-00-5nshf-3z3xyk",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-06-07"
+    },
+    {
       "id": 1000,
       "title": "Kopi Sanger Membumi Hadirkan Tren Espresso Jalanan di BSD Tangerang Selatan",
       "url": "https://ekbisbanten.com/berita/kopi-sanger-membumi-hadirkan-tren-espresso-jalanan-di-bsd-tangerang-selatan/",
@@ -6076,6 +6236,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-05-21"
+    },
+    {
+      "id": 1896,
+      "title": "Kelas Barista Gratis Khusus Perempuan Dibuka di Jakarta, Ini Syarat dan Cara Daftarnya",
+      "url": "https://ukmindonesia.id/baca-deskripsi-program/kelas-barista-gratis-khusus-perempuan-dibuka-di-jakarta-ini-syarat-dan-cara-daftarnya",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-05-17"
     },
     {
       "id": 1004,
@@ -6302,6 +6470,14 @@
       "published_date": "2026-03-12"
     },
     {
+      "id": 1919,
+      "title": "Vierratale Siap Meriahkan Kopi Good Day DBL Festival 2026!",
+      "url": "https://www.dbl.id/r/29284/vierratale-siap-meriahkan-kopi-good-day-dbl-festival-2026",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-03-10"
+    },
+    {
       "id": 1001,
       "title": "Cerita Unik di Balik Kopi Sanger, Racikan Hemat yang Jadi Ikon Kopi Aceh",
       "url": "https://food.detik.com/info-kuliner/d-8391407/cerita-unik-di-balik-kopi-sanger-racikan-hemat-yang-jadi-ikon-kopi-aceh",
@@ -6494,6 +6670,14 @@
       "published_date": "2026-02-05"
     },
     {
+      "id": 1915,
+      "title": "Aceh: Kisah petani kopi Gayo bertahan hidup usai dihantam banjir dan longsor - BBC News Indonesia",
+      "url": "https://www.bbc.com/indonesia/articles/c89qp8vx3g8o",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-02-03"
+    },
+    {
       "id": 712,
       "title": "Indonesian Coffee Export to Egypt: GOEIC & NAFEZA 2026 Guide",
       "url": "https://www.indonesia-coffee.com/en/articles/indonesian-coffee-export-to-egypt-goeic-and-nafeza-2026-guide-O_3MWR",
@@ -6524,6 +6708,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-01-31"
+    },
+    {
+      "id": 1929,
+      "title": "PT Putra Pulau Indonesia Perkuat Jejak Global melalui Penguatan Kinerja Ekspor Biji Kopi ke Pasar Malaysia",
+      "url": "https://www.kompasiana.com/wahyuarga6718/697c0abec925c415fa3c39f2/pt-putra-pulau-indonesia-perkuat-jejak-global-melalui-penguatan-kinerja-ekspor-biji-kopi-ke-pasar-malaysia",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-01-30"
     },
     {
       "id": 713,
@@ -8126,6 +8318,14 @@
       "published_date": "2025-05-19"
     },
     {
+      "id": 1927,
+      "title": "Penggemar Kopi Luncurkan Bursakopi.com, Buka Ruang Hubungkan Bisnis Dan Konsumen",
+      "url": "https://rm.id/baca-berita/ekonomi-bisnis/265880/penggemar-kopi-luncurkan-bursakopicom-buka-ruang-hubungkan-bisnis-dan-konsumen",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-05-16"
+    },
+    {
       "id": 940,
       "title": "Kopi dan Kelestarian Hutan Gunung Raya; Kopi dan Kelestarian Hutan Gunung Raya",
       "url": "https://mongabay.co.id/2025/05/12/kopi-dan-kelestarian-hutan-gunung-raya/",
@@ -8462,6 +8662,14 @@
       "published_date": "2024-12-17"
     },
     {
+      "id": 1904,
+      "title": "TTG Mesin Roasting Dosen ITN Malang Ciptakan Taste Kopi Sumberdem yang “Ug” Bikin Ketagihan - Institut Teknologi Nasional Malang",
+      "url": "https://www.itn.ac.id/seputar-kampus/ttg-mesin-roasting-dosen-itn-malang-ciptakan-taste-kopi-sumberdem-yang-ug-bikin-ketagihan/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2024-12-11"
+    },
+    {
       "id": 370,
       "title": "Harga Kopi Terbang Tinggi Dalam 50 Tahun Terakhir - AgroIndonesia",
       "url": "https://agroindonesia.co.id/harga-kopi-terbang-tinggi-dalam-50-tahun-terakhir/",
@@ -8502,6 +8710,14 @@
       "published_date": "2024-10-23"
     },
     {
+      "id": 1913,
+      "title": "Masuki Third Wave Tren Konsumsi Kopi, Kemenperin Angkat Produk Spesialti",
+      "url": "https://pressrelease.kontan.co.id/news/masuki-third-wave-tren-konsumsi-kopi-kemenperin-angkat-produk-spesialti",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2024-10-18"
+    },
+    {
       "id": 489,
       "title": "Cara Menikmati Single Origin Coffee: Apa yang Harus Kamu Ketahui? - Kerta Koffie",
       "url": "https://kertakoffie.com/cara-menikmati-single-origin-coffee-apa-yang-harus-kamu-ketahui/",
@@ -8526,12 +8742,28 @@
       "published_date": "2024-10-07"
     },
     {
+      "id": 1923,
+      "title": "Brand Terkenal Mulai Pakai Konsep Starling, Strategi Diversifikasi Bisa Makin Cuan?",
+      "url": "https://ukmindonesia.id/baca-deskripsi-posts/brand-terkenal-mulai-pakai-konsep-starling-strategi-diversifikasi-bisa-makin-cuan",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2024-10-02"
+    },
+    {
       "id": 333,
       "title": "Harga Kopi Robusta di Petani Turun Jadi Rp 55 Ribu/Kg",
       "url": "https://finance.detik.com/foto-bisnis/d-7565409/harga-kopi-robusta-di-petani-turun-jadi-rp-55-ribu-kg",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2024-10-01"
+    },
+    {
+      "id": 1930,
+      "title": "Mengapa durian membuat harga kopi dunia lebih mahal? - BBC News Indonesia",
+      "url": "https://www.bbc.com/indonesia/articles/c98ydj6jwxpo",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2024-09-20"
     },
     {
       "id": 1251,
@@ -8886,6 +9118,14 @@
       "published_date": "2022-10-24"
     },
     {
+      "id": 1897,
+      "title": "Dukung IKM Naik Kelas, Kemenperin Meriahkan Solo Great Sale 2022",
+      "url": "https://pressrelease.kontan.co.id/news/dukung-ikm-naik-kelas-kemenperin-meriahkan-solo-great-sale-2022",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2022-10-14"
+    },
+    {
       "id": 1021,
       "title": "Coffee Roasting Class Bersama Ahli Kopi Dunia, Manuel Diaz",
       "url": "https://timesindonesia.co.id/gaya-hidup/426354/coffee-roasting-class-bersama-ahli-kopi-dunia-manuel-diaz",
@@ -9052,6 +9292,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2020-08-22"
+    },
+    {
+      "id": 1924,
+      "title": "Diversifikasi Pangan Lokal, Ada Cokelat Singkong hingga Siomay Talas",
+      "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-5139447/diversifikasi-pangan-lokal-ada-cokelat-singkong-hingga-siomay-talas",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2020-08-19"
     },
     {
       "id": 695,
@@ -9416,6 +9664,62 @@
       "id": 267,
       "title": "Bisnis Seret, Starbucks Tutup 250 Gerai",
       "url": "https://rmol.id/bisnis/read/2026/09/26/723027/bisnis-seret-starbucks-tutup-250-gerai",
+      "material_type": "growth",
+      "relevance": "CORE"
+    },
+    {
+      "id": 1920,
+      "title": "Budaya Ngopi Sebagai Identitas Manggar: Festival Warung Kopi 2024 HUT Babel Hidupkan Ekosistem Kopi Bangka Belitung",
+      "url": "https://www.babelprov.go.id/siaran_pers/budaya-ngopi-sebagai-identitas-manggar-festival-warung-kopi-2024-hut-babel-hidupkan-ekosistem-kopi",
+      "material_type": "growth",
+      "relevance": "CORE"
+    },
+    {
+      "id": 1918,
+      "title": "Co-Spice UNNES Strengthens Indonesia’s Food Safety Diplomacy at CCPR57 in Beijing – Faculty of Languages and Arts",
+      "url": "https://unnes.ac.id/fbs/2026/09/16/co-spice-unnes-strengthens-indonesias-food-safety-diplomacy-at-ccpr57-in-beijing/",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 1910,
+      "title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "url": "https://kemdiktisaintek.go.id/news/article/unila-hadirkan-strategi-keberlanjutan-pertanian-kopi-robusta-melalui-promosi-doktor",
+      "material_type": "growth",
+      "relevance": "CORE"
+    },
+    {
+      "id": 1908,
+      "title": "Festival Krakatau XXXV Resmi Digelar, Budaya hingga UMKM Lampung Jadi Andalan",
+      "url": "https://kupastuntas.co/2026/08/26/festival-krakatau-xxxv-resmi-digelar-budaya-hingga-umkm-lampung-jadi-andalan",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 1907,
+      "title": "PUI-PT CO-SPICE UNNES DAN NESTRA INDONESIA TEMBUS PASAR EURASIA MELALUI ASTANA COFFEE EXPO 2026 – Faculty of Languages and Arts",
+      "url": "https://unnes.ac.id/fbs/id/2026/09/05/pui-pt-co-spice-unnes-dan-nestra-indonesia-tembus-pasar-eurasia-melalui-astana-coffee-expo-2026-2/",
+      "material_type": "growth",
+      "relevance": "CORE"
+    },
+    {
+      "id": 1905,
+      "title": "PLN UIP3B Sumatera Dorong Kesempatan Setara bagi Srikandi Lewat Pelatihan Barista",
+      "url": "https://analisadaily.com/berita/baca/2026/10/08/1078259/pln-uip3b-sumatera-dorong-kesempatan-setara-bagi-srikandi-lewat-pelatihan-barista/",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 1903,
+      "title": "Portal Jabarprov - Satu Portal untuk Semua Hal Tentang Jawa Barat; Pemkot Bandung Cetak Barista Kompeten untuk Tekan Pengangguran dan Lahirkan Wirausaha Baru",
+      "url": "https://www.jabarprov.go.id/berita/pemkot-bandung-cetak-barista-kompeten-untuk-tekan-pengangguran-dan-lahirkan-wirausaha-bar-21595",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 1894,
+      "title": "BTN Perkuat Ekosistem Kopi agar Naik Kelas",
+      "url": "https://emitennews.com/news/btn-perkuat-ekosistem-kopi-agar-naik-kelas",
       "material_type": "growth",
       "relevance": "CORE"
     },
