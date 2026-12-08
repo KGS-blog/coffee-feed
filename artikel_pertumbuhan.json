@@ -1,10 +1,66 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T02:03:09.366138+00:00",
+  "generated_at": "2026-12-08T02:20:47.606553+00:00",
   "description": "Metadata dan tautan artikel Pertumbuhan Informasi yang lolos uji relevansi MEVO. Teks lengkap tetap berada di sumber asli.",
   "content_policy": "Feed hanya memuat metadata dan tautan. Teks lengkap tidak disalin tanpa izin publikasi.",
-  "count": 1387,
+  "count": 1398,
   "articles": [
+    {
+      "id": 2123,
+      "title": "BBTNBBS: Perlu sinergi bentuk rantai pasok kopi berkelanjutan di TNBBS",
+      "url": "https://lampung.antaranews.com/berita/831683/bbtnbbs-perlu-sinergi-bentuk-rantai-pasok-kopi-berkelanjutan-di-tnbbs",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": 2119,
+      "title": "Strategi Branding Coffee Shop Melalui Kemasan yang Menarik dan Profesional - Kerta Koffie",
+      "url": "https://kertakoffie.com/strategi-branding-coffee-shop-melalui-kemasan-yang-menarik-dan-profesional/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-07"
+    },
+    {
+      "id": 2118,
+      "title": "Rekomendasi Harga Kopi Arabika 7 Desember 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/12/07/rekomendasi-harga-kopi-arabika-7-desember-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-07"
+    },
+    {
+      "id": 2112,
+      "title": "Cara Barista Italia Sajikan Secangkir Kopi Penuh Cita Rasa dan Kesan",
+      "url": "https://www.jawapos.com/lifestyle/2612070122/cara-barista-italia-sajikan-secangkir-kopi-penuh-cita-rasa-dan-kesan",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-07"
+    },
+    {
+      "id": 2111,
+      "title": "Pemerintah Bidik Hilirisasi Kopi dan Tembakau, Potensi Investasi Capai USD 36,1 Miliar",
+      "url": "https://www.jawapos.com/ekonomi/2612070276/pemerintah-bidik-hilirisasi-kopi-dan-tembakau-potensi-investasi-capai-usd-361-miliar",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-12-07"
+    },
+    {
+      "id": 2110,
+      "title": "Ekspor Kopi Indonesia Tembus USD 1 Miliar, Pasar Asia Tenggara jadi Incaran Industri",
+      "url": "https://www.jawapos.com/ekonomi/2612070307/ekspor-kopi-indonesia-tembus-usd-1-miliar-pasar-asia-tenggara-jadi-incaran-industri",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-07"
+    },
+    {
+      "id": 2109,
+      "title": "BRIN inovasi teknik fluidisasi untuk mesin sangrai kopi di Temanggung - ANTARA News",
+      "url": "https://www.antaranews.com/video/5903975/brin-inovasi-teknik-fluidisasi-untuk-mesin-sangrai-kopi-di-temanggung",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-07"
+    },
     {
       "id": 2108,
       "title": "BRIN gandeng petani Temanggung uji coba mesin sangrai kopi",
@@ -492,6 +548,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-11-21"
+    },
+    {
+      "id": 2120,
+      "title": "Malioboro Coffee Night #6 Angkat Perjuangan Petani dan Masa Depan Kopi Nusantara - DPRD DIY",
+      "url": "https://dprd-diy.jogjaprov.go.id/malioboro-coffee-night-6-angkat-perjuangan-petani-dan-masa-depan-kopi-nusantara/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-20"
     },
     {
       "id": 2018,
@@ -9838,12 +9902,36 @@
       "published_date": "2023-05-15"
     },
     {
+      "id": 2115,
+      "title": "Berita Sawit - Indonesia Tawarkan Sawit, Kopi dan kakao Pada Forum Bisnis Indonesia–Mesir - InfoSAWIT",
+      "url": "https://infosawit.com/2023/05/15/indonesia-tawarkan-sawit-kopi-dan-kakao-pada-forum-bisnis-indonesia-mesir/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2023-05-15"
+    },
+    {
       "id": 380,
       "title": "Berita Sawit - FOLUR Untuk Model Rantai Nilai Berkelanjutan Komoditas Sawit, Kopi dan Kakao - InfoSAWIT",
       "url": "https://www.infosawit.com/2023/04/12/folur-untuk-model-rantai-nilai-berkelanjutan-komoditas-sawit-kopi-dan-kakao/",
       "material_type": "growth",
       "relevance": "MIXED",
       "published_date": "2023-04-12"
+    },
+    {
+      "id": 2116,
+      "title": "Berita Sawit - FOLUR Untuk Model Rantai Nilai Berkelanjutan Komoditas Sawit, Kopi dan Kakao - InfoSAWIT",
+      "url": "https://infosawit.com/2023/04/12/folur-untuk-model-rantai-nilai-berkelanjutan-komoditas-sawit-kopi-dan-kakao/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2023-04-12"
+    },
+    {
+      "id": 2117,
+      "title": "Berita Sawit - Dikala Diplomasi Sawit di Kedai Kopi - InfoSAWIT",
+      "url": "https://infosawit.com/2023/03/03/dikala-diplomasi-sawit-di-kedai-kopi/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2023-03-03"
     },
     {
       "id": 447,
