@@ -1,10 +1,26 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T02:01:51.221802+00:00",
+  "generated_at": "2026-12-08T01:19:21.104878+00:00",
   "description": "Metadata dan tautan artikel Pertumbuhan Informasi yang lolos uji relevansi MEVO. Teks lengkap tetap berada di sumber asli.",
   "content_policy": "Feed hanya memuat metadata dan tautan. Teks lengkap tidak disalin tanpa izin publikasi.",
-  "count": 1267,
+  "count": 1298,
   "articles": [
+    {
+      "id": 1983,
+      "title": "Dubes Italia: Pendidikan penting bagi pengembangan industri kopi",
+      "url": "https://www.antaranews.com/berita/5897239/dubes-italia-pendidikan-penting-bagi-pengembangan-industri-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": 1982,
+      "title": "Dubes: Italia siap transfer teknologi tingkatkan daya saing kopi RI",
+      "url": "https://www.antaranews.com/berita/5897647/dubes-italia-siap-transfer-teknologi-tingkatkan-daya-saing-kopi-ri",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-03"
+    },
     {
       "id": 1850,
       "title": "BI NTB mendampingi petani kopi Sajang tingkatkan kualitas dan produksi",
@@ -12,6 +28,30 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-12-03"
+    },
+    {
+      "id": 1941,
+      "title": "Kopi Indonesia Raup Potensi Transaksi USD 10,8 Juta di World of Coffee 2026 Belgia",
+      "url": "https://batamtoday.com/news/kopi-indonesia-raup-potensi-transaksi-usd-108-juta-di-world-of-coffee-2026-belgia",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": 1979,
+      "title": "Peluang Pertanian Kopi di Indonesia, Komoditas Unggulan dengan Pasar Luas - RRI.co.id",
+      "url": "https://rri.co.id/bengkulu/ekonomi/bisnis/2933546/peluang-pertanian-kopi-di-indonesia-komoditas-unggulan-dengan-pasar-luas",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-28"
+    },
+    {
+      "id": 1980,
+      "title": "Dosen Sekolah Vokasi Undip Kembangkan Teknologi Heat Pump untuk Pengeringan Buah Kopi yang Hemat Energi -; Dosen Sekolah Vokasi Undip Kembangkan Teknologi Heat Pump untuk Pengeringan Buah Kopi yang Hemat Energi",
+      "url": "https://jatengdaily.com/2026/dosen-sekolah-vokasi-undip-kembangkan-teknologi-heat-pump-untuk-pengeringan-buah-kopi-yang-hemat-energi/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-19"
     },
     {
       "id": 1810,
@@ -492,6 +532,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-11-08"
+    },
+    {
+      "id": 1975,
+      "title": "Master Trainer SCOPI Optimis Kopi Puncak Jaya Berkembang Lewat Pelatihan Budidaya Berkelanjutan - KabarPapua.co",
+      "url": "https://kabarpapua.co/master-trainer-scopi-optimis-kopi-puncak-jaya-berkembang-lewat-pelatihan-budidaya-berkelanjutan/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-07"
     },
     {
       "id": 1601,
@@ -1108,6 +1156,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-10-16"
+    },
+    {
+      "id": 1938,
+      "title": "ALKO Sumatera Kopi Raih Primaniyarta 2026, Ini Strategi Ekspansi Pasarnya; ALKO Sumatera Kopi Raih Primaniyarta 2026, Ini Strategi Ekspansi Pasarnya",
+      "url": "https://padek.jawapos.com/bisnis/2610150005/alko-sumatera-kopi-raih-primaniyarta-2026-ini-strategi-ekspansi-pasarnya",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-10-15"
     },
     {
       "id": 1708,
@@ -2542,6 +2598,14 @@
       "published_date": "2026-09-28"
     },
     {
+      "id": 1981,
+      "title": "Tentang Kopi Sidikalang",
+      "url": "https://www.kompasiana.com/romsonbanjarnahor3039/6ab9b711ed64154b8457e662/tentang-kopi-sidikalang",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-09-28"
+    },
+    {
       "id": 1023,
       "title": "Faperta UNEJ Beri Pelatihan Kopi dan Ayam Kampung di Slateng - RRI.co.id",
       "url": "https://rri.co.id/jember/regional/2769126/faperta-unej-beri-pelatihan-kopi-dan-ayam-kampung-di-slateng",
@@ -3510,6 +3574,14 @@
       "published_date": "2026-09-13"
     },
     {
+      "id": 1934,
+      "title": "Menjaga Denyut Kalosi: Catatan Pendampingan Koperasi ETIKA Enrekang Sulsel",
+      "url": "https://timesindonesia.co.id/indonesia-positif/608293/menjaga-denyut-kalosi-catatan-pendampingan-koperasi-etika-enrekang-sulsel",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-09-13"
+    },
+    {
       "id": 1932,
       "title": "Perbedaan Supplier, Distributor, dan Roastery Kopi",
       "url": "https://kopibara.id/perbedaan-supplier-distributor-dan-roastery-kopi/",
@@ -3865,6 +3937,14 @@
       "id": 302,
       "title": "Perkuat Daya Saing dan Ekspansi Pasar Global, Kemenperin Pacu Hilirisasi Industri Kopi - AgroIndonesia",
       "url": "https://agroindonesia.co.id/perkuat-daya-saing-dan-ekspansi-pasar-global-kemenperin-pacu-hilirisasi-industri-kopi/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-09-08"
+    },
+    {
+      "id": 1942,
+      "title": "Tifatul Sembiring: Indonesia Harus Jadi Produsen Kopi Dunia yang Lebih Berdaya Saing; Tifatul Sembiring: Indonesia Harus Jadi Produsen Kopi Dunia yang Lebih Berdaya Saing | Fraksi PKS",
+      "url": "https://fraksi.pks.id/2026/09/08/tifatul-sembiring-indonesia-harus-jadi-produsen-kopi-dunia-yang-lebih-berdaya-saing/",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-09-08"
@@ -5854,6 +5934,14 @@
       "published_date": "2026-07-13"
     },
     {
+      "id": 1972,
+      "title": "Perspekstif Industri Kopi: Langkah Awal Universitas Andalas Membangun Kopi Unggulan Nagari Simpang Utara",
+      "url": "https://www.kompasiana.com/daimon86306/6a5461dced64151e9545a322/perspekstif-industri-kopi-langkah-awal-universitas-andalas-membangun-kopi-unggulan-nagari-simpang-utara",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-07-13"
+    },
+    {
       "id": 1503,
       "title": "Dari Aceh hingga Papua, Sakha Coffee Perluas Pasar Kopi Nusantara Bersama #BeliLokal Tokopedia dan TikTok Shop",
       "url": "https://voi.id/ekonomi/584556/dari-aceh-hingga-papua-sakha-coffee-perluas-pasar-kopi-nusantara-bersama-belilokal-tokopedia-dan-tiktok-shop",
@@ -5908,6 +5996,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-07-05"
+    },
+    {
+      "id": 1974,
+      "title": "Daftar Konser dan Festival di Bandung Juli 2026, Cek di Sini!",
+      "url": "https://www.detik.com/jabar/budaya/d-8558679/daftar-konser-dan-festival-di-bandung-juli-2026-cek-di-sini",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-07-04"
     },
     {
       "id": 1846,
@@ -6254,6 +6350,14 @@
       "published_date": "2026-05-16"
     },
     {
+      "id": 1944,
+      "title": "Futures Kopi Robusta Menguat, Rupiah Melemah Buka Peluang Ekspor Indonesia |Republika Online",
+      "url": "https://ekonomi.republika.co.id/berita/tf0fjc416/futures-kopi-robusta-menguat-rupiah-melemah-buka-peluang-ekspor-indonesia",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-05-14"
+    },
+    {
       "id": 1854,
       "title": "Komoditi Ber-DNA Nusantara (61). Kopi  Toraja Kolosi.",
       "url": "https://www.kompasiana.com/syaifulanwar2876/6a05b78fc925c42b1d691c73/komoditi-ber-dna-nusantara-61-kopi-toraja-kolosi",
@@ -6396,6 +6500,14 @@
       "material_type": "growth",
       "relevance": "MIXED",
       "published_date": "2026-03-30"
+    },
+    {
+      "id": 1937,
+      "title": "Pendaftaran 2on2 dan 3X3 Competition di DBL Festival 2026 Dibuka, Ini Syaratnya!",
+      "url": "https://www.dbl.id/r/29371/pendaftaran-2on2-dan-3x3-competition-di-dbl-festival-2026-dibuka-ini-syaratnya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-03-27"
     },
     {
       "id": 686,
@@ -7830,6 +7942,14 @@
       "published_date": "2025-11-08"
     },
     {
+      "id": 1943,
+      "title": "Indonesia Gandeng Korea Selatan Untuk Memasarkan Ekspor Kopi - SWA.co.id",
+      "url": "https://swa.co.id/read/465885/indonesia-gandeng-korea-selatan-untuk-memasarkan-ekspor-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-11-08"
+    },
+    {
       "id": 1781,
       "title": "Label Pribadi Kopi Indonesia: Panduan MOQ & Kemasan 2025",
       "url": "https://www.indonesia-coffee.com/id/articles/label-pribadi-kopi-indonesia-2025-moq-dan-panduan-kemasan-PKYOeC",
@@ -8238,6 +8358,14 @@
       "published_date": "2025-07-23"
     },
     {
+      "id": 1961,
+      "title": "Jenis-Jenis Kopi yang Terkenal di Dunia dan Karakteristiknya",
+      "url": "https://www.kenal.coffee/post/jenis-jenis-kopi-yang-terkenal-di-dunia-dan-karakteristiknya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-07-19"
+    },
+    {
       "id": 1502,
       "title": "Kopi Indonesia Berhasil Menembus Negara Swiss, Raup Potensi Transaksi Hingga Rp123 Miliar",
       "url": "https://ukmindonesia.id/baca-deskripsi-posts/kopi-indonesia-berhasil-menembus-negara-swiss-raup-potensi-transaksi-hingga-rp123-miliar",
@@ -8542,6 +8670,22 @@
       "published_date": "2025-02-19"
     },
     {
+      "id": 1950,
+      "title": "PMO Kopi dan Kakao Nusantara Kementerian BUMN Dukung Riset dan Inovasi",
+      "url": "https://www.metrotvnews.com/read/bJEC4rGV-pmo-kopi-dan-kakao-nusantara-kementerian-bumn-dukung-riset-dan-inovasi",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2025-02-18"
+    },
+    {
+      "id": 1954,
+      "title": "Perjalanan Fore Coffee dan budaya baru dalam tren kopi di Indonesia - East Ventures",
+      "url": "https://east.vc/id/berita/from-portfolios/perjalanan-fore-coffee-dan-budaya-baru-dalam-tren-kopi-di-indonesia",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-02-14"
+    },
+    {
       "id": 369,
       "title": "Aksi ‘Panic Buying’ Terbangkan Harga Kopi Global - AgroIndonesia",
       "url": "https://agroindonesia.co.id/aksi-panic-buying-terbangkan-harga-kopi-global/",
@@ -8564,6 +8708,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2025-02-11"
+    },
+    {
+      "id": 1973,
+      "title": "Fore Coffee Pimpin Pasar Kopi Indonesia dengan Inovasi, Konsistensi Produk Premium yang Terjangkau",
+      "url": "https://infobrand.id/fore-coffee-pimpin-pasar-kopi-indonesia-dengan-inovasi-konsistensi-produk-premium-yang-terjangkau.phtml",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-02-07"
     },
     {
       "id": 539,
@@ -8668,6 +8820,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2024-12-11"
+    },
+    {
+      "id": 1955,
+      "title": "Jurus Fore Coffee Mendominasi Industri Kedai Kopi Indonesia, Buka Gerai 216 Unit - SWA.co.id",
+      "url": "https://swa.co.id/read/453993/jurus-fore-coffee-mendominasi-industri-kedai-kopi-indonesia-buka-gerai-216-unit",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2024-12-09"
     },
     {
       "id": 370,
@@ -8822,6 +8982,14 @@
       "published_date": "2024-07-01"
     },
     {
+      "id": 1951,
+      "title": "Strategi Pemasaran Biji Kopi Jenis Arabica dan Robusta di Pasar Internasional",
+      "url": "https://rm.id/baca-berita/ekonomi-bisnis/225827/strategi-pemasaran-biji-kopi-jenis-arabica-dan-robusta-di-pasar-internasional",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2024-06-27"
+    },
+    {
       "id": 377,
       "title": "Berita Sawit - Italia Tawarkan Solusi Teknis untuk Produk CPO dan Kopi Indonesia yang Terdampak Kebijakan EUDR - InfoSAWIT",
       "url": "https://www.infosawit.com/2024/05/24/italia-tawarkan-solusi-teknis-untuk-produk-cpo-dan-kopi-indonesia-yang-terdampak-kebijakan-eudr/",
@@ -8894,6 +9062,22 @@
       "published_date": "2024-01-15"
     },
     {
+      "id": 1935,
+      "title": "Berkah Kopi Indonesia di Tahun 2023:Produksi Naik, Harga Meningkat & Jadi Juara Dunia",
+      "url": "https://pressrelease.kontan.co.id/news/berkah-kopi-indonesia-di-tahun-2023produksi-naik-harga-meningkat-jadi-juara-dunia",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2023-12-21"
+    },
+    {
+      "id": 1956,
+      "title": "Trend Industri Kopi Masa Depan: Keberlanjutan Bisnis Hingga Keberlanjutan Lingkungan",
+      "url": "https://pressrelease.kontan.co.id/news/trend-industri-kopi-masa-depan-keberlanjutan-bisnis-hingga-keberlanjutan-lingkungan",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2023-12-19"
+    },
+    {
       "id": 847,
       "title": "Perkebunan Kopi di Indonesia, Menjelajahi Aromanya yang Kaya - Kopi Spesial Indonesia",
       "url": "https://specialtycoffee.id/id/articles/coffee-plantation-indonesia/",
@@ -8908,6 +9092,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2023-11-23"
+    },
+    {
+      "id": 1936,
+      "title": "Balai Karantina Denpasar Menetapkan Standart Tinggi untuk Ekspor Biji Kopi",
+      "url": "https://www.kompasiana.com/ervinangel/655b44bfedff761c4b225e53/balai-karantina-denpasar-menetapkan-standart-tinggi-untuk-ekspor-biji-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2023-11-20"
     },
     {
       "id": 972,
@@ -9398,6 +9590,14 @@
       "published_date": "2019-05-10"
     },
     {
+      "id": 1957,
+      "title": "Fore Coffee, Kedai Kopi Ramah Teknologi asal Indonesia",
+      "url": "https://east.vc/id/news/from-portfolios/kedai-kopi-ramah-teknologi",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2019-04-30"
+    },
+    {
       "id": 511,
       "title": "Mengenal 5 Pasca Panen Kopi di Indonesia - Kerta Koffie",
       "url": "https://kertakoffie.com/5-metode-pasca-panen-yang-lazim-di-indonesia/",
@@ -9422,6 +9622,14 @@
       "published_date": "2019-02-09"
     },
     {
+      "id": 1949,
+      "title": "Sekitar 60% dari 124 spesies kopi dunia akan punah, apa yang harus dilakukan? - BBC News Indonesia",
+      "url": "https://www.bbc.com/indonesia/majalah-46904655",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2019-01-17"
+    },
+    {
       "id": 951,
       "title": "Kopi Kintamani Diminati Pasar Luar Negeri, Karena Ini Ekspor Tersendat | BALIPOST.com",
       "url": "https://www.balipost.com/news/2018/09/10/55138/Kopi-Kintamani-Diminati-Pasar-Luar...html",
@@ -9444,6 +9652,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2018-01-22"
+    },
+    {
+      "id": 1952,
+      "title": "Gara-gara penyakit ini, seluruh dunia jadi bisa susah minum kopi - BBC News Indonesia",
+      "url": "https://www.bbc.com/indonesia/vert-fut-42000072",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2017-11-17"
     },
     {
       "id": 47,
@@ -9666,6 +9882,34 @@
       "url": "https://rmol.id/bisnis/read/2026/09/26/723027/bisnis-seret-starbucks-tutup-250-gerai",
       "material_type": "growth",
       "relevance": "CORE"
+    },
+    {
+      "id": 1978,
+      "title": "Kopi Luwak Coffee - Best Gourmet Brands",
+      "url": "https://www.tasteatlas.com/kopi-luwak-coffee",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 1977,
+      "title": "El's Coffee El’s Coffee Kopi Lampung - Best Gourmet Products",
+      "url": "https://www.tasteatlas.com/els-coffee-els-coffee-kopi-lampung",
+      "material_type": "growth",
+      "relevance": "CORE"
+    },
+    {
+      "id": 1958,
+      "title": "Portal Jabarprov - Satu Portal untuk Semua Hal Tentang Jawa Barat; Pempdarov Jabar Dorong Ekspor Kopi, Teh, Kakao Lewat WIITEX 2026 Bandung",
+      "url": "https://jabarprov.go.id/berita/pempdarov-jabar-dorong-ekspor-kopi-teh-kakao-lewat-wiitex-2026-bandung-23427",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 1940,
+      "title": "Budidaya Kopi Berbasis Konservasi, UNSOED Gelar Sosialisasi kepada Petani Kopi Banjarnegara",
+      "url": "https://unsoed.ac.id/berita/budidaya-kopi-berbasis-konservasi-unsoed-gelar-sosialisasi-kepada-petani-kopi-banjarnegara",
+      "material_type": "growth",
+      "relevance": "MIXED"
     },
     {
       "id": 1920,
