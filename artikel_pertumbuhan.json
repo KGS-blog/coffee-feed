@@ -1,10 +1,42 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T01:19:21.104878+00:00",
+  "generated_at": "2026-12-08T01:40:48.607948+00:00",
   "description": "Metadata dan tautan artikel Pertumbuhan Informasi yang lolos uji relevansi MEVO. Teks lengkap tetap berada di sumber asli.",
   "content_policy": "Feed hanya memuat metadata dan tautan. Teks lengkap tidak disalin tanpa izin publikasi.",
-  "count": 1298,
+  "count": 1344,
   "articles": [
+    {
+      "id": 1995,
+      "title": "Indonesia Specialty Coffee Beli Kopi Gayo Aceh Rp5, 89 Juta per Kg di Lelang Cup Of Excellence Indonesia 2026",
+      "url": "https://pojoksatu.id/sumut/indonesia-specialty-coffee-beli-kopi-gayo-aceh-rp5-89-juta-per-kg-di-lelang-cup-of-excellence-indonesia-2026",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": 1992,
+      "title": "Mesin Tua, Aroma Kopi, dan Sejarah Panjang di Semarang",
+      "url": "https://money.kompas.com/read/2026/12/03/191900926/mesin-tua-aroma-kopi-dan-sejarah-panjang-di-semarang",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": 1986,
+      "title": "Waktu terbaik meminum kopi untuk tambah energi tubuh",
+      "url": "https://www.antaranews.com/berita/5895747/waktu-terbaik-meminum-kopi-untuk-tambah-energi-tubuh",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-03"
+    },
+    {
+      "id": 1985,
+      "title": "Dubes dorong penguatan kerja sama industri kopi Indonesia-Italia",
+      "url": "https://www.antaranews.com/berita/5896891/dubes-dorong-penguatan-kerja-sama-industri-kopi-indonesia-italia",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-03"
+    },
     {
       "id": 1983,
       "title": "Dubes Italia: Pendidikan penting bagi pengembangan industri kopi",
@@ -30,12 +62,148 @@
       "published_date": "2026-12-03"
     },
     {
+      "id": 2053,
+      "title": "Berawal dari Ekskul Barista, Siswa SMK Wisata Harmas Depok Kembangkan Bisnis Kopi WIPI - Stapo.id",
+      "url": "https://www.stapo.id/news/bisnis-kopi-wipi/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": 2026,
+      "title": "Nikmati Kopi: Memahami Origin dan Terroir Biji Kopi · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/nikmati-kopi-memahami-origin-dan-terroir-biji-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": 2025,
+      "title": "Panduan Rasio Espresso & Resep Minuman Kopi · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/panduan-rasio-espresso-resep-minuman-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": 2011,
+      "title": "Rekomendasi Harga Kopi Arabika 2 Desember 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/12/02/rekomendasi-harga-kopi-arabika-2-desember-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-02"
+    },
+    {
+      "id": 1998,
+      "title": "Oriental Kopi Dibuka di Jakarta Barat, Bagaimana Menu dan Harganya?",
+      "url": "https://www.kompas.com/food/read/2026/12/02/075300975/oriental-kopi-dibuka-di-jakarta-barat-bagaimana-menu-dan-harganya-",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-12-02"
+    },
+    {
       "id": 1941,
       "title": "Kopi Indonesia Raup Potensi Transaksi USD 10,8 Juta di World of Coffee 2026 Belgia",
       "url": "https://batamtoday.com/news/kopi-indonesia-raup-potensi-transaksi-usd-108-juta-di-world-of-coffee-2026-belgia",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-12-02"
+    },
+    {
+      "id": 2045,
+      "title": "BRITA sets Brighton’s coffee community in motion with inaugural Coffee Run and Water Lab",
+      "url": "https://www.worldcoffeeportal.com/news/brita-sets-brightons-coffee-community-in-motion-with-inaugural-coffee-run-and-water-lab/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-01"
+    },
+    {
+      "id": 2029,
+      "title": "Coffee Supplier Indonesia: Panduan Biji Kopi Terbaik · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/coffee-supplier-indonesia-panduan-biji-kopi-terbaik",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-01"
+    },
+    {
+      "id": 2028,
+      "title": "Panduan Harga Gelas Kopi dan Menu Kafe Populer · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/panduan-harga-gelas-kopi-dan-menu-kafe-populer",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-01"
+    },
+    {
+      "id": 2027,
+      "title": "Resep Kopi Susu Panas Nikmat ala Kafe di Rumah · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/resep-kopi-susu-panas-nikmat-ala-kafe-di-rumah",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-01"
+    },
+    {
+      "id": 2012,
+      "title": "Rekomendasi Harga Kopi Arabika 1 Desember 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/12/01/rekomendasi-harga-kopi-arabika-1-desember-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-01"
+    },
+    {
+      "id": 1990,
+      "title": "Dari Brussels hingga Kebun Kopi di Flores",
+      "url": "https://regional.kompas.com/read/2026/12/01/19300051/dari-brussels-hingga-kebun-kopi-di-flores",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-01"
+    },
+    {
+      "id": 2032,
+      "title": "Pabrik Nescafe dan Coffee Roasters Indonesia · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/pabrik-nescafe-dan-coffee-roasters-indonesia",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-30"
+    },
+    {
+      "id": 2031,
+      "title": "Harga Roti O Terdekat dan Panduan Biji Kopi · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/harga-roti-o-terdekat-dan-panduan-biji-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-30"
+    },
+    {
+      "id": 2013,
+      "title": "Rekomendasi Harga Kopi Arabika 30 November 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/11/30/rekomendasi-harga-kopi-arabika-30-november-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-30"
+    },
+    {
+      "id": 2033,
+      "title": "Panduan Lengkap Manual Coffee Maker & Seduh Kopi · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/panduan-lengkap-manual-coffee-maker-seduh-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-29"
+    },
+    {
+      "id": 2000,
+      "title": "Bisa Ganggu Kesehatan Tulang dan Lambung, Ini 5 Makanan yang Perlu Dihindari saat Minum Kopi",
+      "url": "https://www.jawapos.com/lifestyle/2611280362/bisa-ganggu-kesehatan-tulang-dan-lambung-ini-5-makanan-yang-perlu-dihindari-saat-minum-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-28"
+    },
+    {
+      "id": 1997,
+      "title": "Kopikina Perkenalkan Kopi Nusantara di Seoul Cafe Show 2026",
+      "url": "https://biz.kompas.com/read/2026/11/28/201822628/kopikina-perkenalkan-kopi-nusantara-di-seoul-cafe-show-2026",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-28"
     },
     {
       "id": 1979,
@@ -46,12 +214,140 @@
       "published_date": "2026-11-28"
     },
     {
+      "id": 2014,
+      "title": "Rekomendasi Harga Kopi Arabika 27 November 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/11/27/rekomendasi-harga-kopi-arabika-27-november-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-27"
+    },
+    {
+      "id": 2001,
+      "title": "Persaingan Kian Ketat dan Harga Biji Kopi Terus Melonjak, Coffee Shop Harus Pandai Bersiasat",
+      "url": "https://www.jawapos.com/lifestyle/2611270136/persaingan-kian-ketat-dan-harga-biji-kopi-terus-melonjak-coffee-shop-harus-pandai-bersiasat",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-27"
+    },
+    {
+      "id": 1988,
+      "title": "Berapa Lama Daya Tahan Kopi Hitam, Kopi Susu dan Cold Brew? Ini Batas Basinya",
+      "url": "https://www.kompas.com/food/read/2026/11/27/160000375/berapa-lama-daya-tahan-kopi-hitam-kopi-susu-dan-cold-brew-ini-batas-basinya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-27"
+    },
+    {
+      "id": 2003,
+      "title": "Berkilau di Pasar Ekspor, Kopi Luwak Belum Diikuti Kepercayaan Domestik, Ini Tantangannya",
+      "url": "https://www.jawapos.com/kuliner/2611260227/berkilau-di-pasar-ekspor-kopi-luwak-belum-diikuti-kepercayaan-domestik-ini-tantangannya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-26"
+    },
+    {
+      "id": 1996,
+      "title": "Kopi Dicampur Protein Jadi Tren, Apa Manfaatnya bagi Tubuh?",
+      "url": "https://lifestyle.kompas.com/read/2026/11/26/170200420/kopi-dicampur-protein-jadi-tren-apa-manfaatnya-bagi-tubuh-",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-26"
+    },
+    {
+      "id": 2015,
+      "title": "Rekomendasi Harga Kopi Arabika 25 November 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/11/25/rekomendasi-harga-kopi-arabika-25-november-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-25"
+    },
+    {
+      "id": 2016,
+      "title": "Rekomendasi Harga Kopi Arabika 24 November 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/11/24/rekomendasi-harga-kopi-arabika-24-november-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-24"
+    },
+    {
+      "id": 2004,
+      "title": "Lebih Suka Latte daripada Kopi Hitam? Ini 8 Ciri Kepribadian Unikmu",
+      "url": "https://www.jawapos.com/kepribadian/2611240470/lebih-suka-latte-daripada-kopi-hitam-ini-8-ciri-kepribadian-unikmu",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-24"
+    },
+    {
+      "id": 2023,
+      "title": "Coffee Decoded: Coffee that Tastes Like Potatoes? Explaining Potato Taste Defect — Specialty Coffee Association",
+      "url": "https://sca.coffee/sca-news/coffee-decoded-26-potato-taste-defect",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-23"
+    },
+    {
+      "id": 2017,
+      "title": "Rekomendasi Harga Kopi Arabika 23 November 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/11/23/rekomendasi-harga-kopi-arabika-23-november-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-23"
+    },
+    {
+      "id": 1994,
+      "title": "Starbucks Hadirkan Pengalaman Menikmati Kopi di Ketinggian 35.000 Kaki",
+      "url": "https://biz.kompas.com/read/2026/11/23/133300328/starbucks-hadirkan-pengalaman-menikmati-kopi-di-ketinggian-35000-kaki",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-23"
+    },
+    {
+      "id": 1993,
+      "title": "Kopikina Hadirkan 24 Kopi Pemenang Cup of Excellence 2026",
+      "url": "https://biz.kompas.com/read/2026/11/23/161521628/kopikina-hadirkan-24-kopi-pemenang-cup-of-excellence-2026",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-23"
+    },
+    {
+      "id": 1999,
+      "title": "Kopi Flores Dilirik Pengusaha Polandia, Ada Minat Beli 2 Ton per Bulan",
+      "url": "https://www.detik.com/bali/nusra/d-8762486/kopi-flores-dilirik-pengusaha-polandia-ada-minat-beli-2-ton-per-bulan",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-21"
+    },
+    {
+      "id": 2018,
+      "title": "Rekomendasi Harga Kopi Arabika 20 November 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/11/20/rekomendasi-harga-kopi-arabika-20-november-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-20"
+    },
+    {
+      "id": 2019,
+      "title": "Rekomendasi Harga Kopi Arabika 19 November 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/11/19/rekomendasi-harga-kopi-arabika-19-november-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-19"
+    },
+    {
       "id": 1980,
       "title": "Dosen Sekolah Vokasi Undip Kembangkan Teknologi Heat Pump untuk Pengeringan Buah Kopi yang Hemat Energi -; Dosen Sekolah Vokasi Undip Kembangkan Teknologi Heat Pump untuk Pengeringan Buah Kopi yang Hemat Energi",
       "url": "https://jatengdaily.com/2026/dosen-sekolah-vokasi-undip-kembangkan-teknologi-heat-pump-untuk-pengeringan-buah-kopi-yang-hemat-energi/",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-11-19"
+    },
+    {
+      "id": 2020,
+      "title": "Rekomendasi Harga Kopi Arabika 18 November 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/11/18/rekomendasi-harga-kopi-arabika-18-november-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-18"
     },
     {
       "id": 1810,
@@ -6070,6 +6366,14 @@
       "published_date": "2026-06-28"
     },
     {
+      "id": 1984,
+      "title": "Politeknik Pertanian Negeri Payakumbuh Kembangkan EcoTrace, Inovasi Blockchain untuk Tingkatkan Mutu dan Ketertelusuran Kopi Arabika Sumatera – Beritasumbar.com",
+      "url": "https://beritasumbar.com/politeknik-pertanian-negeri-payakumbuh-kembangkan-ecotrace-inovasi-blockchain-untuk-tingkatkan-mutu-dan-ketertelusuran-kopi-arabika-sumatera/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-06-28"
+    },
+    {
       "id": 1895,
       "title": "Kelas Barista Dompet Dhuafa untuk Warga Binaan Bapas Jaktim; Dukung Reintegrasi Masyarakat, LPM Dompet Dhuafa dan Bapas Jaktim Bekali Klien Pemasyarakatan Keterampilan Barista",
       "url": "https://www.dompetdhuafa.org/dukung-reintegrasi-masyarakat-lpm-dompet-dhuafa-dan-bapas-jaktim-bekali-klien-pemasyarakatan-keterampilan-barista/",
@@ -9882,6 +10186,62 @@
       "url": "https://rmol.id/bisnis/read/2026/09/26/723027/bisnis-seret-starbucks-tutup-250-gerai",
       "material_type": "growth",
       "relevance": "CORE"
+    },
+    {
+      "id": 2041,
+      "title": "Cara Mengimpor Kopi dari Indonesia: 9 Langkah, Dokumen, dan Biaya",
+      "url": "https://www.indonesia-coffee.com/id/how-to-import-coffee-from-indonesia",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 2040,
+      "title": "Roasted Robusta Sidikalang | Wholesale & Export from Indonesia",
+      "url": "https://www.indonesia-coffee.com/en/products/roasted-robusta-sidikalang",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 2039,
+      "title": "Green to Roasted Coffee Calculator: Roast Weight Loss and Cost per Kg",
+      "url": "https://www.indonesia-coffee.com/en/green-to-roasted-coffee-calculator",
+      "material_type": "growth",
+      "relevance": "CORE"
+    },
+    {
+      "id": 2038,
+      "title": "How to Import Coffee from Indonesia: 9 Steps, Documents and Costs",
+      "url": "https://www.indonesia-coffee.com/en/how-to-import-coffee-from-indonesia",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 2037,
+      "title": "Indonesian Robusta Roasted Coffee Beans",
+      "url": "https://www.indonesia-coffee.com/en/p/robusta-roasted-beans",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 2036,
+      "title": "Indonesian Arabica Roasted Coffee Beans",
+      "url": "https://www.indonesia-coffee.com/en/p/arabica-roasted-beans",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 2035,
+      "title": "Indonesian Robusta Green Coffee Beans",
+      "url": "https://www.indonesia-coffee.com/en/p/robusta-green-beans",
+      "material_type": "growth",
+      "relevance": "MIXED"
+    },
+    {
+      "id": 2034,
+      "title": "Indonesian Arabica Green Coffee Beans",
+      "url": "https://www.indonesia-coffee.com/en/p/arabica-green-beans",
+      "material_type": "growth",
+      "relevance": "MIXED"
     },
     {
       "id": 1978,
