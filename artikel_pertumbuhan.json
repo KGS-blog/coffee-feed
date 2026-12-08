@@ -1,10 +1,106 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T01:40:48.607948+00:00",
+  "generated_at": "2026-12-08T02:03:09.366138+00:00",
   "description": "Metadata dan tautan artikel Pertumbuhan Informasi yang lolos uji relevansi MEVO. Teks lengkap tetap berada di sumber asli.",
   "content_policy": "Feed hanya memuat metadata dan tautan. Teks lengkap tidak disalin tanpa izin publikasi.",
-  "count": 1344,
+  "count": 1387,
   "articles": [
+    {
+      "id": 2108,
+      "title": "BRIN gandeng petani Temanggung uji coba mesin sangrai kopi",
+      "url": "https://www.antaranews.com/berita/5904435/brin-gandeng-petani-temanggung-uji-coba-mesin-sangrai-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-07"
+    },
+    {
+      "id": 2107,
+      "title": "Kopi Robusta Wilis dan Durian Kawuk Raja jadi produk unggulan Madiun",
+      "url": "https://www.antaranews.com/berita/5904775/kopi-robusta-wilis-dan-durian-kawuk-raja-jadi-produk-unggulan-madiun",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-12-07"
+    },
+    {
+      "id": 2085,
+      "title": "Dari Aceh hingga Papua, ini 7 kopi khas Indonesia yang mendunia",
+      "url": "https://www.antaranews.com/berita/5901755/dari-aceh-hingga-papua-ini-7-kopi-khas-indonesia-yang-mendunia",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-06"
+    },
+    {
+      "id": 2084,
+      "title": "Pemkab Solok perluas 1.300 hektare lahan kopi Arabika",
+      "url": "https://www.antaranews.com/berita/5902451/pemkab-solok-perluas-1300-hektare-lahan-kopi-arabika",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-06"
+    },
+    {
+      "id": 2083,
+      "title": "Hilirisasi kopi ubah kebiasaan menebang kayu di Malabar",
+      "url": "https://www.antaranews.com/berita/5902535/hilirisasi-kopi-ubah-kebiasaan-menebang-kayu-di-malabar",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-06"
+    },
+    {
+      "id": 2088,
+      "title": "Pakar Ungkap 4 Tren Kopi di Indonesia, Apa Saja?",
+      "url": "https://www.kompas.com/food/read/2026/12/05/080800375/pakar-ungkap-4-tren-kopi-di-indonesia-apa-saja-",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-05"
+    },
+    {
+      "id": 2087,
+      "title": "Kapan Waktu Terbaik Minum Kopi? Ini Kata Ahli",
+      "url": "https://www.kompas.com/food/read/2026/12/05/183731675/kapan-waktu-terbaik-minum-kopi-ini-kata-ahli",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-05"
+    },
+    {
+      "id": 2102,
+      "title": "Indonesia–Italia Perkuat Kolaborasi Kopi, Dari Perdagangan hingga Inovasi Teknologi | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/12/04/indonesia-italia-perkuat-kolaborasi-kopi-dari-perdagangan-hingga-inovasi-teknologi/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 2081,
+      "title": "DistanKP NTT Optimalkan Pemeliharaan Tanaman di Kebun Dinas",
+      "url": "https://distankp.nttprov.go.id/pemeliharaan-tanaman-kebun-dinas-ntt/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 2077,
+      "title": "The Global Coffee Sustainability Summit heads to São Paulo in 2027",
+      "url": "https://www.worldcoffeeportal.com/news/the-global-coffee-sustainability-summit-heads-to-sao-paulo-in-2027/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 2061,
+      "title": "Pelaku Industri Kopi Lokal Memperluas Jejaring ke Pasar Global",
+      "url": "https://industri.kontan.co.id/news/pelaku-industri-kopi-lokal-memperluas-jejaring-ke-pasar-global",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-04"
+    },
+    {
+      "id": 2056,
+      "title": "Swanson Plastics Gandeng ACOM untuk Memperluas Solusi Kemasan Kopi Kedap Udara di Vietnam",
+      "url": "https://www.antaranews.com/berita/5898803/swanson-plastics-gandeng-acom-untuk-memperluas-solusi-kemasan-kopi-kedap-udara-di-vietnam",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-04"
+    },
     {
       "id": 1995,
       "title": "Indonesia Specialty Coffee Beli Kopi Gayo Aceh Rp5, 89 Juta per Kg di Lelang Cup Of Excellence Indonesia 2026",
@@ -180,6 +276,86 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-11-30"
+    },
+    {
+      "id": 2074,
+      "title": "Es Kopi Hitam: Eksplorasi Ragam Profil Rasa Kopi · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/es-kopi-hitam-eksplorasi-ragam-profil-rasa-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-29"
+    },
+    {
+      "id": 2073,
+      "title": "Panduan Lengkap Caffè Mocha dan Resepnya · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/panduan-lengkap-caff-mocha-dan-resepnya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-29"
+    },
+    {
+      "id": 2072,
+      "title": "Kopi Sachet Gula Terpisah: Ragam dan Karakternya · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/kopi-sachet-gula-terpisah-ragam-dan-karakternya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-29"
+    },
+    {
+      "id": 2071,
+      "title": "Panduan Biji Kopi Mentah untuk Roaster Kopi · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/panduan-biji-kopi-mentah-untuk-roaster-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-29"
+    },
+    {
+      "id": 2070,
+      "title": "Panduan Lengkap Kopi Luwak Premium dan Asalnya · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/panduan-lengkap-kopi-luwak-premium-dan-asalnya",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-29"
+    },
+    {
+      "id": 2069,
+      "title": "Kopi Kenangan SMS & Panduan Langganan Kopi · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/kopi-kenangan-sms-panduan-langganan-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-29"
+    },
+    {
+      "id": 2068,
+      "title": "Panduan Meracik Iced Macchiato Segar di Rumah · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/panduan-meracik-iced-macchiato-segar-di-rumah",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-29"
+    },
+    {
+      "id": 2067,
+      "title": "Cafe Hits Terdekat: Panduan Kopi Lokal & Nongkrong · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/cafe-hits-terdekat-panduan-kopi-lokal-nongkrong",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-29"
+    },
+    {
+      "id": 2066,
+      "title": "Logo Kapal Api: Asal Biji Kopi dan Terroir Rasa · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/logo-kapal-api-asal-biji-kopi-dan-terroir-rasa",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-29"
+    },
+    {
+      "id": 2065,
+      "title": "Panduan Takaran Kopi Susu & Resep ala Kafe · Arutala Coffee",
+      "url": "https://arutalacoffee.com/blog/panduan-takaran-kopi-susu-resep-ala-kafe",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-29"
     },
     {
       "id": 2033,
@@ -534,6 +710,14 @@
       "published_date": "2026-11-14"
     },
     {
+      "id": 2060,
+      "title": "Resep Kopi Vietnam Drip ala Cafe, Cuma Butuh 3 Bahan",
+      "url": "https://www.kompas.com/food/read/2026/11/13/075039775/resep-kopi-vietnam-drip-ala-cafe-cuma-butuh-3-bahan",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-13"
+    },
+    {
       "id": 1790,
       "title": "SCAI Tekankan Kolaborasi Hulu-Hilir dan Adaptasi Pasar demi Masa Depan Kopi Spesialti Indonesia - Stapo.id",
       "url": "https://www.stapo.id/news/scai-tekankan-kolaborasi-hulu-hilir-dan-adaptasi-p/",
@@ -652,6 +836,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-11-12"
+    },
+    {
+      "id": 2059,
+      "title": "Kopi Rasa Buah Diprediksi Jadi Tren 2027, Ada Yuzu Americano",
+      "url": "https://www.kompas.com/food/read/2026/11/12/065816275/kopi-rasa-buah-diprediksi-jadi-tren-2027-ada-yuzu-americano",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-11-11"
     },
     {
       "id": 1704,
@@ -1676,6 +1868,14 @@
       "material_type": "growth",
       "relevance": "MIXED",
       "published_date": "2026-10-11"
+    },
+    {
+      "id": 2076,
+      "title": "Bencoolen Fest 2026 Digelar Tiga Hari, BI Bengkulu Bidik UMKM Tembus Pasar Lebih Luas - Sinarfakta.com",
+      "url": "https://www.sinarfakta.com/2026/10/09/bencoolen-fest-2026-digelar-tiga-hari-bi-bengkulu-bidik-umkm-tembus-pasar-lebih-luas/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-10-09"
     },
     {
       "id": 1071,
@@ -3638,6 +3838,14 @@
       "published_date": "2026-09-17"
     },
     {
+      "id": 2080,
+      "title": "International Guest Lecture PRKKA USK Bahas Strategi Konservasi melalui Agroforestri Kopi untuk Keberlanjutan Lanskap - Media Civitas; International Guest Lecture PRKKA USK Bahas Strategi Konservasi melalui Agroforestri Kopi untuk Keberlanjutan Lanskap - Media Civitas",
+      "url": "https://mediacivitas.lkppl.org/2026/09/17/international-guest-lecture-prkka-usk-bahas-strategi-konservasi-melalui-agroforestri-kopi-untuk-keberlanjutan-lanskap/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-09-17"
+    },
+    {
       "id": 615,
       "title": "Apakah Cappucino Termasuk Kopi? Ini Faktanya",
       "url": "https://arutalacoffee.com/blog/apakah-cappucino-termasuk-kopi-ini-faktanya",
@@ -4449,6 +4657,14 @@
       "id": 728,
       "title": "Resep Kopi: Panduan Brewing & Kreasi Minuman",
       "url": "https://arutalacoffee.com/blog/resep-kopi-panduan-brewing-kreasi-minuman",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-09-05"
+    },
+    {
+      "id": 2075,
+      "title": "Apa Itu Jogja Coffee Week 2026? Jadwal, Lokasi, Harga Tiket, dan Daya Tariknya",
+      "url": "https://mediata.id/2026/09/apa-itu-jogja-coffee-week-2026/",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-09-05"
@@ -6726,6 +6942,14 @@
       "published_date": "2026-04-22"
     },
     {
+      "id": 2098,
+      "title": "Mempercepat Pemuliaan untuk Masa Depan Kopi Sumatera Barat yang Berkelanjutan | Sijori Today",
+      "url": "https://sijoritoday.com/2026/04/17/mempercepat-pemuliaan-untuk-masa-depan-kopi-sumatera-barat-yang-berkelanjutan/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-04-16"
+    },
+    {
       "id": 1858,
       "title": "Harga Kopi Dunia Naik, Kedai masih Tahan Harga; Harga Kopi Dunia Naik, Kedai masih Tahan Harga",
       "url": "https://padek.jawapos.com/ekbis/2604130018/harga-kopi-dunia-naik-kedai-masih-tahan-harga",
@@ -7012,6 +7236,22 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-02-14"
+    },
+    {
+      "id": 2090,
+      "title": "Berita Sawit - Diva Tanzil Dipercaya Pacu Transformasi Petani Kopi Lewat Stronger Coffee Initiative di Sumatera - InfoSAWIT",
+      "url": "https://infosawit.com/2026/02/14/diva-tanzil-dipercaya-pacu-transformasi-petani-kopi-lewat-stronger-coffee-initiative-di-sumatera/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-02-14"
+    },
+    {
+      "id": 2101,
+      "title": "Prediksi Produksi Kopi Robusta Tahun 2026 Di KPS Register 45 B Bukit Rigis Akan Menurun Benarkah ?",
+      "url": "https://www.kompasiana.com/rasnasp33058/698c8907c925c448e10b39d2/prediksi-hasil-kopi-tahun-2026-di-kps-register-45-b-bukit-rigis-akan-menurun-bernakah",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-02-13"
     },
     {
       "id": 1005,
@@ -7646,6 +7886,14 @@
       "published_date": "2025-12-17"
     },
     {
+      "id": 2092,
+      "title": "Berita Sawit - Kukar Perkuat Sawit, Kopi, dan Kakao Lewat Kemitraan Pertanian Berkelanjutan - InfoSAWIT",
+      "url": "https://infosawit.com/2025/12/17/kukar-perkuat-sawit-kopi-dan-kakao-lewat-kemitraan-pertanian-berkelanjutan/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2025-12-17"
+    },
+    {
       "id": 1680,
       "title": "Pajak Ekspor Kopi Indonesia & PPN: Panduan Harga 2025",
       "url": "https://www.indonesia-coffee.com/id/articles/pajak-dan-ppn-ekspor-kopi-indonesia-2025-panduan-harga-Q30yPM",
@@ -7820,6 +8068,14 @@
       "material_type": "growth",
       "relevance": "MIXED",
       "published_date": "2025-12-06"
+    },
+    {
+      "id": 2064,
+      "title": "Inovasi Jadi Kunci Daya Saing Kopi Nusantara, BRIN Ajak Daerah Perkuat Kolaborasi",
+      "url": "https://brin.go.id/news/125958/inovasi-jadi-kunci-daya-saing-kopi-nusantara-brin-ajak-daerah-perkuat-kolaborasi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-12-04"
     },
     {
       "id": 1720,
@@ -8494,6 +8750,14 @@
       "published_date": "2025-10-21"
     },
     {
+      "id": 2093,
+      "title": "Berita Sawit - KPBN Gelar Lelang Komoditas Kopi, Catat Transaksi Rp 1,34 Miliar - InfoSAWIT",
+      "url": "https://infosawit.com/2025/10/21/kpbn-gelar-lelang-komoditas-kopi-catat-transaksi-rp-134-miliar/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2025-10-21"
+    },
+    {
       "id": 654,
       "title": "Kopi Satukan Negeri: Starbucks Pecahkan Rekor MURI Inspiratif - WARTAKOPI.COM",
       "url": "https://wartakopi.com/kopi-satukan-negeri-starbucks-pecahkan-rekor-muri-inspiratif/",
@@ -8513,6 +8777,14 @@
       "id": 372,
       "title": "Berita Sawit - KPBN Gelar Tender Perdana Kopi, Tembus Transaksi Rp340 Juta - InfoSAWIT",
       "url": "https://www.infosawit.com/2025/10/14/kpbn-gelar-tender-perdana-kopi-tembus-transaksi-rp340-juta/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-10-14"
+    },
+    {
+      "id": 2094,
+      "title": "Berita Sawit - KPBN Gelar Tender Perdana Kopi, Tembus Transaksi Rp340 Juta - InfoSAWIT",
+      "url": "https://infosawit.com/2025/10/14/kpbn-gelar-tender-perdana-kopi-tembus-transaksi-rp340-juta/",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2025-10-14"
@@ -8569,6 +8841,14 @@
       "id": 373,
       "title": "Berita Sawit - Sembilan Petani Perempuan Siap Bawa Suara Kakao, Kopi, Karet, dan Sawit Indonesia ke Uni Eropa - InfoSAWIT",
       "url": "https://www.infosawit.com/2025/09/06/sembilan-petani-perempuan-siap-bawa-suara-kakao-kopi-karet-dan-sawit-indonesia-ke-uni-eropa/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2025-09-05"
+    },
+    {
+      "id": 2095,
+      "title": "Berita Sawit - Sembilan Petani Perempuan Siap Bawa Suara Kakao, Kopi, Karet, dan Sawit Indonesia ke Uni Eropa - InfoSAWIT",
+      "url": "https://infosawit.com/2025/09/06/sembilan-petani-perempuan-siap-bawa-suara-kakao-kopi-karet-dan-sawit-indonesia-ke-uni-eropa/",
       "material_type": "growth",
       "relevance": "MIXED",
       "published_date": "2025-09-05"
@@ -8902,6 +9182,14 @@
       "published_date": "2025-03-21"
     },
     {
+      "id": 2096,
+      "title": "Berita Sawit - Regulasi EUDR, Jadi Tantangan bagi Petani Kopi dan Sawit Kecil - InfoSAWIT",
+      "url": "https://infosawit.com/2025/03/22/regulasi-eudr-jadi-tantangan-bagi-petani-kopi-dan-sawit-kecil/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2025-03-21"
+    },
+    {
       "id": 624,
       "title": "Tips Seru Mengatur acidity saat menyeduh kopi  - KopiTime",
       "url": "https://kopitime.id/tips-seru-mengatur-acidity-saat-menyeduh-kopi-",
@@ -8958,6 +9246,14 @@
       "published_date": "2025-02-28"
     },
     {
+      "id": 2097,
+      "title": "Berita Sawit - ICOPE 2025 Menguak Tumpang Sari Kopi dan Sawit, Ternyata Dimungkinkan - InfoSAWIT",
+      "url": "https://infosawit.com/2025/02/28/icope-2025-menguak-tumpang-sari-kopi-dan-sawit-ternyata-dimungkinkan/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2025-02-28"
+    },
+    {
       "id": 1203,
       "title": "What is the 5th Wave of coffee?",
       "url": "https://www.worldcoffeeportal.com/what-is-the-5th-wave-of-coffee/",
@@ -8969,6 +9265,14 @@
       "id": 376,
       "title": "Berita Sawit - Ketika Planter Sawit Bertemu Kopi, Memunculkan Gagasan dari Hati - InfoSAWIT",
       "url": "https://www.infosawit.com/2025/02/19/ketika-planter-sawit-bertemu-kopi-memunculkan-gagasan-dari-hati/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2025-02-19"
+    },
+    {
+      "id": 2099,
+      "title": "Berita Sawit - Ketika Planter Sawit Bertemu Kopi, Memunculkan Gagasan dari Hati - InfoSAWIT",
+      "url": "https://infosawit.com/2025/02/19/ketika-planter-sawit-bertemu-kopi-memunculkan-gagasan-dari-hati/",
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2025-02-19"
@@ -9142,6 +9446,14 @@
       "published_date": "2024-12-05"
     },
     {
+      "id": 2106,
+      "title": "Fore Coffee dukung industri kopi tanah air lewat ekspansi dan inovasi",
+      "url": "https://www.antaranews.com/berita/4512425/fore-coffee-dukung-industri-kopi-tanah-air-lewat-ekspansi-dan-inovasi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2024-12-04"
+    },
+    {
       "id": 1524,
       "title": "Fore Coffee Dukung Industri Kopi Indonesia lewat Inovasi dan Ekspansi",
       "url": "https://money.kompas.com/read/2024/12/04/154900826/fore-coffee-dukung-industri-kopi-indonesia-lewat-inovasi-dan-ekspansi",
@@ -9299,6 +9611,14 @@
       "url": "https://www.infosawit.com/2024/05/24/italia-tawarkan-solusi-teknis-untuk-produk-cpo-dan-kopi-indonesia-yang-terdampak-kebijakan-eudr/",
       "material_type": "growth",
       "relevance": "CORE",
+      "published_date": "2024-05-24"
+    },
+    {
+      "id": 2100,
+      "title": "Berita Sawit - Italia Tawarkan Solusi Teknis untuk Produk CPO dan Kopi Indonesia yang Terdampak Kebijakan EUDR - InfoSAWIT",
+      "url": "https://infosawit.com/2024/05/24/italia-tawarkan-solusi-teknis-untuk-produk-cpo-dan-kopi-indonesia-yang-terdampak-kebijakan-eudr/",
+      "material_type": "growth",
+      "relevance": "MIXED",
       "published_date": "2024-05-24"
     },
     {
@@ -9684,6 +10004,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2022-04-15"
+    },
+    {
+      "id": 2105,
+      "title": "Tren Bisnis Kopi: dari \"Hang-out\" ke Aplikasi",
+      "url": "https://news.detik.com/kolom/d-6018690/tren-bisnis-kopi-dari-hang-out-ke-aplikasi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2022-04-06"
     },
     {
       "id": 116,
@@ -10184,6 +10512,20 @@
       "id": 267,
       "title": "Bisnis Seret, Starbucks Tutup 250 Gerai",
       "url": "https://rmol.id/bisnis/read/2026/09/26/723027/bisnis-seret-starbucks-tutup-250-gerai",
+      "material_type": "growth",
+      "relevance": "CORE"
+    },
+    {
+      "id": 2103,
+      "title": "Indonesian Green Coffee Beans: Origins, Grades & MOQ",
+      "url": "https://www.indonesia-coffee.com/en/products/type/green-beans",
+      "material_type": "growth",
+      "relevance": "CORE"
+    },
+    {
+      "id": 2055,
+      "title": "Berita BRMP PAPUA TENGAH - Mitigasi Risiko Penyaluran Benih, BRMP Papua Tengah Kawal Program Kakao dan Kopi",
+      "url": "https://papuatengah.brmp.pertanian.go.id/berita/mitigasi-risiko-penyaluran-benih-brmp-papua-tengah-kawal-program-kakao-dan-kopi",
       "material_type": "growth",
       "relevance": "CORE"
     },
