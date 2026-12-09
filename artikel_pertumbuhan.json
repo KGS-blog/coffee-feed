@@ -1,10 +1,66 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T02:20:47.606553+00:00",
+  "generated_at": "2026-12-09T01:14:31.679759+00:00",
   "description": "Metadata dan tautan artikel Pertumbuhan Informasi yang lolos uji relevansi MEVO. Teks lengkap tetap berada di sumber asli.",
   "content_policy": "Feed hanya memuat metadata dan tautan. Teks lengkap tidak disalin tanpa izin publikasi.",
-  "count": 1398,
+  "count": 1405,
   "articles": [
+    {
+      "id": 2135,
+      "title": "Rekomendasi Harga Kopi Arabika 8 Desember 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/12/08/rekomendasi-harga-kopi-arabika-8-desember-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": 2134,
+      "title": "Pemerintah perkuat hilirisasi kopi untuk tingkatkan nilai tambah",
+      "url": "https://www.antaranews.com/berita/5906603/pemerintah-perkuat-hilirisasi-kopi-untuk-tingkatkan-nilai-tambah",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": 2132,
+      "title": "Pemerintah memperkuat kemitraan hadapi tantangan petani kopi",
+      "url": "https://www.antaranews.com/berita/5906967/pemerintah-memperkuat-kemitraan-hadapi-tantangan-petani-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": 2131,
+      "title": "Forum kopi global dorong transformasi rantai nilai kopi",
+      "url": "https://www.antaranews.com/berita/5907087/forum-kopi-global-dorong-transformasi-rantai-nilai-kopi",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": 2130,
+      "title": "Kemenko Pangan: Ekspor kopi Indonesia topang 1,84 juta tenaga kerja",
+      "url": "https://www.antaranews.com/berita/5907227/kemenko-pangan-ekspor-kopi-indonesia-topang-184-juta-tenaga-kerja",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": 2127,
+      "title": "UNDP: Investasi hijau kunci transformasi industri kopi berkelanjutan",
+      "url": "https://www.antaranews.com/berita/5907891/undp-investasi-hijau-kunci-transformasi-industri-kopi-berkelanjutan",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-12-08"
+    },
+    {
+      "id": 2126,
+      "title": "UNDP mendorong perempuan dan koperasi petani masuk pasar kopi premium",
+      "url": "https://www.antaranews.com/berita/5907979/undp-mendorong-perempuan-dan-koperasi-petani-masuk-pasar-kopi-premium",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-08"
+    },
     {
       "id": 2123,
       "title": "BBTNBBS: Perlu sinergi bentuk rantai pasok kopi berkelanjutan di TNBBS",
