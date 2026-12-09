@@ -1,10 +1,18 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T01:14:31.679759+00:00",
+  "generated_at": "2026-12-09T01:32:26.217082+00:00",
   "description": "Metadata dan tautan artikel Pertumbuhan Informasi yang lolos uji relevansi MEVO. Teks lengkap tetap berada di sumber asli.",
   "content_policy": "Feed hanya memuat metadata dan tautan. Teks lengkap tidak disalin tanpa izin publikasi.",
-  "count": 1405,
+  "count": 1406,
   "articles": [
+    {
+      "id": 2139,
+      "title": "Dari Pembibitan hingga Pengolahan Kopi Deroma, DistanKP NTT Optimalkan Kebun Dinas untuk Mendukung PAD - Dinas Pertanian dan Ketahanan Pangan Provinsi NTT",
+      "url": "https://distankp.nttprov.go.id/pengelolaan-kebun-dinas-ntt-kopi-deroma/",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-12-08"
+    },
     {
       "id": 2135,
       "title": "Rekomendasi Harga Kopi Arabika 8 Desember 2026 | Vibiznews.com",
