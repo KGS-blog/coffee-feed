@@ -1,10 +1,34 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T01:32:26.217082+00:00",
+  "generated_at": "2026-12-10T01:16:30.865221+00:00",
   "description": "Metadata dan tautan artikel Pertumbuhan Informasi yang lolos uji relevansi MEVO. Teks lengkap tetap berada di sumber asli.",
   "content_policy": "Feed hanya memuat metadata dan tautan. Teks lengkap tidak disalin tanpa izin publikasi.",
-  "count": 1406,
+  "count": 1409,
   "articles": [
+    {
+      "id": 2143,
+      "title": "Rekomendasi Harga Kopi Arabika 9 Desember 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/12/09/rekomendasi-harga-kopi-arabika-9-desember-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-09"
+    },
+    {
+      "id": 2142,
+      "title": "Resep Creamy Coffee Chicken, Ayam Saus Krim dengan Sentuhan Kopi yang Unik",
+      "url": "https://www.jawapos.com/kuliner/2612090293/resep-creamy-coffee-chicken-ayam-saus-krim-dengan-sentuhan-kopi-yang-unik",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-12-09"
+    },
+    {
+      "id": 2140,
+      "title": "Perubahan Iklim Bikin Rasa Kopi Jadi Kurang Enak",
+      "url": "https://www.kompas.com/tren/read/2026/12/09/150000265/perubahan-iklim-bikin-rasa-kopi-jadi-kurang-enak",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-09"
+    },
     {
       "id": 2139,
       "title": "Dari Pembibitan hingga Pengolahan Kopi Deroma, DistanKP NTT Optimalkan Kebun Dinas untuk Mendukung PAD - Dinas Pertanian dan Ketahanan Pangan Provinsi NTT",
