@@ -1,10 +1,42 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T01:16:30.865221+00:00",
+  "generated_at": "2026-12-11T01:19:37.222348+00:00",
   "description": "Metadata dan tautan artikel Pertumbuhan Informasi yang lolos uji relevansi MEVO. Teks lengkap tetap berada di sumber asli.",
   "content_policy": "Feed hanya memuat metadata dan tautan. Teks lengkap tidak disalin tanpa izin publikasi.",
-  "count": 1409,
+  "count": 1414,
   "articles": [
+    {
+      "id": 2148,
+      "title": "DistanKP NTT Siapkan 322 Titik Tanam untuk Pengembangan Kopi Arabika di Kebun Dinas Roe - Dinas Pertanian dan Ketahanan Pangan Provinsi NTT",
+      "url": "https://distankp.nttprov.go.id/pengembangan-kopi-arabika-kebun-dinas-roe/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-10"
+    },
+    {
+      "id": 2146,
+      "title": "Rekomendasi Harga Kopi Arabika 10 Desember 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/12/10/rekomendasi-harga-kopi-arabika-10-desember-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-10"
+    },
+    {
+      "id": 2145,
+      "title": "Wamentan Alim Dorong Peningkatan Produktivitas hingga Perkuat Hilirisasi Kopi",
+      "url": "https://www.agrofarm.co.id/2026/12/wamentan-alim-dorong-peningkatan-produktivitas-hingga-perkuat-hilirisasi-kopi/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-10"
+    },
+    {
+      "id": 2144,
+      "title": "Mengapa Langsung Minum Kopi dan Olahraga Pagi Berisiko bagi Jantung?",
+      "url": "https://health.kompas.com/read/26L10084700168/mengapa-langsung-minum-kopi-dan-olahraga-pagi-berisiko-bagi-jantung-",
+      "material_type": "growth",
+      "relevance": "MIXED",
+      "published_date": "2026-12-10"
+    },
     {
       "id": 2143,
       "title": "Rekomendasi Harga Kopi Arabika 9 Desember 2026 | Vibiznews.com",
@@ -10690,6 +10722,13 @@
       "url": "https://rmol.id/bisnis/read/2026/09/26/723027/bisnis-seret-starbucks-tutup-250-gerai",
       "material_type": "growth",
       "relevance": "CORE"
+    },
+    {
+      "id": 2147,
+      "title": "SCOPI - Sustainable Coffee Platform of Indonesia",
+      "url": "https://scopi.or.id/id/news/98/detail",
+      "material_type": "growth",
+      "relevance": "MIXED"
     },
     {
       "id": 2103,
