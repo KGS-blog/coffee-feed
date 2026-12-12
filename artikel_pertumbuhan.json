@@ -1,10 +1,26 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T01:19:37.222348+00:00",
+  "generated_at": "2026-12-12T01:20:02.060793+00:00",
   "description": "Metadata dan tautan artikel Pertumbuhan Informasi yang lolos uji relevansi MEVO. Teks lengkap tetap berada di sumber asli.",
   "content_policy": "Feed hanya memuat metadata dan tautan. Teks lengkap tidak disalin tanpa izin publikasi.",
-  "count": 1414,
+  "count": 1417,
   "articles": [
+    {
+      "id": 2151,
+      "title": "Rekomendasi Harga Kopi Arabika 11 Desember 2026 | Vibiznews.com",
+      "url": "https://vibiznews.com/index.php/2026/12/11/rekomendasi-harga-kopi-arabika-11-desember-2026/",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-11"
+    },
+    {
+      "id": 2149,
+      "title": "Bupati Magelang bidik kopi lokal tembus ekspor",
+      "url": "https://www.antaranews.com/berita/5914999/bupati-magelang-bidik-kopi-lokal-tembus-ekspor",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-11"
+    },
     {
       "id": 2148,
       "title": "DistanKP NTT Siapkan 322 Titik Tanam untuk Pengembangan Kopi Arabika di Kebun Dinas Roe - Dinas Pertanian dan Ketahanan Pangan Provinsi NTT",
@@ -60,6 +76,14 @@
       "material_type": "growth",
       "relevance": "CORE",
       "published_date": "2026-12-09"
+    },
+    {
+      "id": 2150,
+      "title": "Cerita Margo, Disabilitas Perintis Kedai Kopi yang Berdayakan Sesama Difabel",
+      "url": "https://megapolitan.kompas.com/read/2026/12/08/12584241/cerita-margo-disabilitas-perintis-kedai-kopi-yang-berdayakan-sesama",
+      "material_type": "growth",
+      "relevance": "CORE",
+      "published_date": "2026-12-08"
     },
     {
       "id": 2139,
